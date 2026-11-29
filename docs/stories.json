@@ -1,5 +1,77 @@
 [
   {
+    "outlet": "NPR",
+    "title": "Spaniards vote in contentious election that could see far-right gains",
+    "link": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
+    "summary": "Embattled left-wing Prime Minister Pedro Sánchez is fighting for his political survival.",
+    "published": "2026-11-29T09:38:16+00:00",
+    "id": "e7929ef9cec2",
+    "basis": "summary",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 12,
+    "leanWhy": "Only a headline and a short feed summary were available, so this is a thin basis. The wording is mostly neutral election framing, with a mild tilt: \"far-right gains\" and \"embattled\" both cast the story as a threat or a struggle, and the summary labels only Sánchez's ideology.",
+    "signals": [
+      {
+        "type": "Loaded language",
+        "quote": "far-right gains",
+        "why": "The 'far-right' label with 'gains' frames the possible outcome as an ominous shift, a framing common in left-leaning coverage."
+      },
+      {
+        "type": "Framing",
+        "quote": "Embattled left-wing Prime Minister Pedro Sánchez is fighting for his political survival.",
+        "why": "The dramatic 'embattled' framing centers the incumbent's weakness, and the summary tags only his ideology."
+      }
+    ],
+    "confidence": "low",
+    "storyChoice": "neither",
+    "cluster": "e7929ef9cec2",
+    "coverage": 2
+  },
+  {
+    "outlet": "The Guardian",
+    "title": "The Vance v Rubio battle to lead Maga 2.0 is hotting up. One will be bad for the world: the other may be worse | Steve Bloomfield",
+    "link": "https://www.theguardian.com/commentisfree/2026/nov/29/jd-vance-marco-rubio-battle-lead-maga-world-isolationism-imperialism",
+    "summary": "A battle between isolationism and imperialism is under way that could reshape global politics. Both dangerous, each represents a different kind of threat If there is a single moment that demonstrates the difference between the US vice-president, JD Vance, and the secretary of state, Marco Rubio – the two men most…",
+    "published": "2026-11-29T08:00:03+00:00",
+    "id": "dbe65174bd8e",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": true,
+    "lean": -55,
+    "spin": 50,
+    "leanWhy": "This is a columnist piece that frames both leading Republican figures as dangers to the world. It uses loaded language (\"ambush\", \"glee\", \"imperialism\") and a critical view of Trump-era foreign policy that fits left-coded views on alliances, diplomacy and Ukraine. It also treats the Iran war as deeply unpopular and Republican midterm losses as a \"crushing\" defeat.",
+    "signals": [
+      {
+        "type": "Loaded language",
+        "quote": "during the ambush of Volodymyr Zelenskyy in February 2025",
+        "why": "'Ambush' is a charged characterization of the Oval Office meeting, which the piece presents as established fact."
+      },
+      {
+        "type": "Loaded language",
+        "quote": "Vance, the America First devotee, can barely hide his glee as he berates the supposedly ungrateful Ukrainian president.",
+        "why": "This attributes emotion to Vance and uses a mocking tone."
+      },
+      {
+        "type": "Framing",
+        "quote": "One will be bad for the world: the other may be worse",
+        "why": "The thesis headline casts both Republican contenders as threats, which is a strongly negative framing of the right."
+      },
+      {
+        "type": "Loaded language",
+        "quote": "the self-styled “secretary of war”, who is likely to face impeachment in January",
+        "why": "'Self-styled' is dismissive and the impeachment prediction is stated with certainty."
+      }
+    ],
+    "confidence": "high",
+    "storyChoice": "left",
+    "cluster": "dbe65174bd8e",
+    "coverage": 1
+  },
+  {
     "outlet": "Washington Examiner",
     "title": "Blue-state governor tells constituents to set up Trump Accounts for their children",
     "link": "https://www.washingtonexaminer.com/policy/economy/4817028/blue-state-governor-set-up-trump-accounts/",
@@ -111,7 +183,7 @@
     "confidence": "low",
     "storyChoice": "left",
     "cluster": "2e03cbccdfd0",
-    "coverage": 1
+    "coverage": 2
   },
   {
     "outlet": "Washington Examiner",
@@ -197,8 +269,8 @@
     "signals": [],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "c1cb44abc91d",
-    "coverage": 1
+    "cluster": "2e03cbccdfd0",
+    "coverage": 2
   },
   {
     "outlet": "Washington Examiner",
@@ -1663,8 +1735,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "5690a3aebea8",
-    "coverage": 1
+    "cluster": "e7929ef9cec2",
+    "coverage": 2
   },
   {
     "outlet": "Washington Examiner",
@@ -9803,78 +9875,6 @@
     "confidence": "medium",
     "storyChoice": "neither",
     "cluster": "9f59065d79c9",
-    "coverage": 1
-  },
-  {
-    "outlet": "Daily Caller",
-    "title": "ROOKE: Pride, Prejudice, And Parenting",
-    "link": "https://dailycaller.com/2026/11/25/parenting-marriage-women-raising-kids-girls-jane-austen-thanksgiving-thankful-teenagers-topics",
-    "summary": "She desperately wants to get married someday and have lots of children",
-    "published": "2026-11-25T20:03:53+00:00",
-    "id": "139ec2bb9783",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": true,
-    "lean": 22,
-    "spin": 12,
-    "leanWhy": "This is a personal newsletter column that celebrates marriage, motherhood and a daughter's wish for a husband and many children, which fits the traditional-family frame the right commonly uses. It's gentle and anecdotal and makes no direct political argument, so the tilt is mild.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "She desperately wants to get married someday and have lots of children",
-        "why": "Presents early marriage and a large family as the admirable goal, which is a traditional-family framing."
-      },
-      {
-        "type": "Framing",
-        "quote": "I don’t think single, childless people have the skill set to counsel me, a married mother of four",
-        "why": "Gives authority on marriage only to the married and parents, which reflects a values stance on family."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "right",
-    "cluster": "139ec2bb9783",
-    "coverage": 1
-  },
-  {
-    "outlet": "Daily Caller",
-    "title": "Illegal Alien Arrested By ICE After Winning $1 Million Lottery",
-    "link": "https://dailycaller.com/2026/11/25/illegal-immigrant-ice-arrested-million-dollar-lottery-win",
-    "summary": "‘His luck ran out’",
-    "published": "2026-11-25T19:53:49+00:00",
-    "id": "0b401aca4621",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 40,
-    "spin": 35,
-    "leanWhy": "The piece relies almost entirely on ICE's own statement and social media posts, adopts the term \"illegal alien\" in the headline, and uses a mocking \"luck ran out\" tone. It includes no immigrant-side or legal-expert voices, and it links to a related story about a torture case, which implies a crime connection.",
-    "signals": [
-      {
-        "type": "Loaded language",
-        "quote": "Illegal Alien Arrested By ICE After Winning $1 Million Lottery",
-        "why": "The headline uses the term \"illegal alien\" and frames the arrest as a punchline."
-      },
-      {
-        "type": "Framing",
-        "quote": "‘His luck ran out’",
-        "why": "The summary repeats the agency's mocking quip as if it were the story's takeaway."
-      },
-      {
-        "type": "Source selection",
-        "quote": "“Welcome to the ERO Boston lottery!”",
-        "why": "The piece quotes ICE's celebratory post at length and presents it without critical context or any opposing voice."
-      },
-      {
-        "type": "Framing",
-        "quote": "(RELATED: ‘Pure Evil’: State AG Announces Arrest Of 4 Illegal Immigrants In Slaughterhouse Torture Case)",
-        "why": "The link places a violent crime story next to a non-violent arrest, which implies a link between them."
-      }
-    ],
-    "confidence": "high",
-    "storyChoice": "right",
-    "cluster": "0b401aca4621",
     "coverage": 1
   }
 ]
