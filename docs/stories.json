@@ -1,5 +1,98 @@
 [
   {
+    "outlet": "Washington Examiner",
+    "title": "US strikes Iranian vessel attempting to lay mines in Strait of Hormuz, CENTCOM says",
+    "link": "https://www.washingtonexaminer.com/news/world/4817285/us-strikes-iranian-vessel-mines-strait-of-hormuz-centcom/",
+    "summary": "The U.S. military struck an Iranian vessel attempting to lay sea mines in the Strait of Hormuz on Sunday night, according to U.S. Central Command. “American forces observed Iran’s Islamic Revolutionary Guard Corps (IRGC) launch the sea drone, and a U.S.",
+    "published": "2026-11-30T03:48:08+00:00",
+    "id": "ceca157c193f",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 10,
+    "leanWhy": "The excerpt is short, wire-style reporting that attributes the strike to CENTCOM and quotes its statement. It relies only on the U.S. military's account, with no Iranian response or independent verification, which gives a slight tilt toward the U.S. government framing.",
+    "signals": [
+      {
+        "type": "Source selection",
+        "quote": "“American forces observed Iran’s Islamic Revolutionary Guard Corps (IRGC) launch the sea drone, and a U.S. military aircraft launched a precision munition that destroyed the vessel before any sea mines were laid,”",
+        "why": "The only account given is the U.S. military's own statement, with no Iranian or independent perspective in the excerpt."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "neither",
+    "cluster": "ceca157c193f",
+    "coverage": 1
+  },
+  {
+    "outlet": "Daily Caller",
+    "title": "Major European Nation Swings To The Right In Snap Election As Conservatives Oust Socialist Government",
+    "link": "https://dailycaller.com/2026/11/29/spain-election-popular-party-vox-oust-pedro-sanchez-socialist",
+    "summary": "‘We have kicked them all out’",
+    "published": "2026-11-30T02:19:17+00:00",
+    "id": "34bbd702fd72",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 45,
+    "spin": 45,
+    "leanWhy": "The piece reports the Spanish election results accurately, but its celebratory headline, the Abascal quote used as the summary, and the linked \"Migrant Tsunami\" and \"Real Fascists\" article all take a right-coded view. It attributes immigration anger to Sánchez \"opening the door to mass arrivals\" without presenting the other side, and it ends on Trump's welcome of the result.",
+    "signals": [
+      {
+        "type": "Loaded language",
+        "quote": "Europe’s Elites Face Real Fascists On Their Streets After Unleashing Migrant Tsunami And Demonizing Conservatives",
+        "why": "The related-link headline uses charged, alarmist immigration language that matches right-coded framing."
+      },
+      {
+        "type": "Framing",
+        "quote": "‘We have kicked them all out’",
+        "why": "The summary promotes the triumphant slogan of the Vox leader as the story's takeaway."
+      },
+      {
+        "type": "Framing",
+        "quote": "Sánchez had opened the door to mass arrivals in Ceuta",
+        "why": "The text presents the border-security case against Sánchez as fact, with no counterview or context."
+      },
+      {
+        "type": "Source selection",
+        "quote": "“He did a terrible job. He deserves to lose,” Trump said.",
+        "why": "Closing on Trump's endorsement gives the final word to a partisan figure who agrees with the outcome."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "right",
+    "cluster": "34bbd702fd72",
+    "coverage": 6
+  },
+  {
+    "outlet": "Washington Examiner",
+    "title": "DeSantis urges Texas residents to stay following midterm election loss",
+    "link": "https://www.washingtonexaminer.com/news/campaigns/4817277/desantis-texas-residents-not-leave-election-loss/",
+    "summary": "Gov. Ron DeSantis (R-FL) told Texas residents to remain loyal to their home state despite the Republican stronghold electing Democratic lawmakers in the 2026 midterm elections.",
+    "published": "2026-11-30T02:11:28+00:00",
+    "id": "8553fa31ae8a",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 8,
+    "leanWhy": "The excerpt is a short, mostly factual recap of DeSantis's social media statement and the election results, with direct quotes and no editorializing. The framing of Republicans \"poaching\" dismayed residents comes from reports and is only lightly attributed, and the piece offers no Democratic reaction, which is a minor tilt at most.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "Republicans in states near Texas were attempting to poach Lone Star State residents dismayed by the election results",
+        "why": "The 'poach' and 'dismayed' wording gives the story a tone of Republican disarray, though it is attributed to reports."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "left",
+    "cluster": "8553fa31ae8a",
+    "coverage": 1
+  },
+  {
     "outlet": "CBS News",
     "title": "Bipartisan concern over national security ahead of Jensen Huang's testimony",
     "link": "https://www.cbsnews.com/video/bipartisan-concern-national-security-ahead-jensen-huangs-testimony/",
@@ -23,7 +116,7 @@
     "confidence": "low",
     "storyChoice": "neither",
     "cluster": "b0ff923fb9e4",
-    "coverage": 5
+    "coverage": 4
   },
   {
     "outlet": "Washington Examiner",
@@ -48,8 +141,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "right",
-    "cluster": "b3820c65581b",
-    "coverage": 5
+    "cluster": "34bbd702fd72",
+    "coverage": 6
   },
   {
     "outlet": "Daily Caller",
@@ -84,6 +177,25 @@
   },
   {
     "outlet": "CBS News",
+    "title": "11/29/2026: Ukraine's Stolen Children; One in a Million",
+    "link": "https://www.cbsnews.com/video/60minutes-2026-11-29/",
+    "summary": "First, a report on Ukraine's stolen children. Then, an ex-motocross racer finds ways to push himself after being paralyzed from the neck down.",
+    "published": "2026-11-30T00:00:00+00:00",
+    "id": "deaf5552cd65",
+    "basis": "summary",
+    "political": true,
+    "scorable": false,
+    "opinion": false,
+    "lean": null,
+    "spin": null,
+    "signals": [],
+    "leanWhy": "Not enough text was available to judge slant fairly.",
+    "confidence": "low",
+    "cluster": "deaf5552cd65",
+    "coverage": 1
+  },
+  {
+    "outlet": "CBS News",
     "title": "Conservatives, far-right victorious in Spain's election",
     "link": "https://www.cbsnews.com/news/spain-elections-pedro-sanchez-peoples-party-vox/",
     "summary": "For decades, Spain was relatively resistant to the rise of far-right populism seen elsewhere in Europe.",
@@ -110,8 +222,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "right",
-    "cluster": "b3820c65581b",
-    "coverage": 5
+    "cluster": "34bbd702fd72",
+    "coverage": 6
   },
   {
     "outlet": "Washington Examiner",
@@ -220,7 +332,7 @@
     "confidence": "medium",
     "storyChoice": "neither",
     "cluster": "b0ff923fb9e4",
-    "coverage": 5
+    "coverage": 4
   },
   {
     "outlet": "Axios",
@@ -250,8 +362,8 @@
     ],
     "confidence": "low",
     "storyChoice": "right",
-    "cluster": "b3820c65581b",
-    "coverage": 5
+    "cluster": "34bbd702fd72",
+    "coverage": 6
   },
   {
     "outlet": "NPR",
@@ -281,8 +393,34 @@
     ],
     "confidence": "low",
     "storyChoice": "neither",
-    "cluster": "b3820c65581b",
-    "coverage": 5
+    "cluster": "34bbd702fd72",
+    "coverage": 6
+  },
+  {
+    "outlet": "NPR",
+    "title": "Spain's conservative party wins, but will need far-right to govern",
+    "link": "https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives",
+    "summary": "A far-right party is poised to play a key role in deciding who controls Spain's government following what many see as the most contentious election in recent memory.",
+    "published": "2026-11-29T22:23:49+00:00",
+    "id": "e3a728ebe996",
+    "basis": "summary",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 12,
+    "leanWhy": "Only a headline and a short feed summary were available. The headline states the election result and coalition math plainly, and the summary's \"most contentious election\" is attributed to \"many\", which is vague but mild.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "what many see as the most contentious election in recent memory",
+        "why": "Vague attribution to unnamed 'many' adds a dramatic frame without specific sourcing."
+      }
+    ],
+    "confidence": "low",
+    "storyChoice": "neither",
+    "cluster": "34bbd702fd72",
+    "coverage": 6
   },
   {
     "outlet": "Fox",
@@ -358,8 +496,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "right",
-    "cluster": "b3820c65581b",
-    "coverage": 5
+    "cluster": "34bbd702fd72",
+    "coverage": 6
   },
   {
     "outlet": "NBC News",
@@ -389,8 +527,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "b3820c65581b",
-    "coverage": 5
+    "cluster": "34bbd702fd72",
+    "coverage": 6
   },
   {
     "outlet": "Washington Examiner",
@@ -606,7 +744,7 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "19f8b27d4a8c",
+    "cluster": "846221e4ba4f",
     "coverage": 1
   },
   {
@@ -642,8 +780,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "b0ff923fb9e4",
-    "coverage": 5
+    "cluster": "a3ab8517cacb",
+    "coverage": 1
   },
   {
     "outlet": "Washington Examiner",
@@ -704,7 +842,7 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "19f8b27d4a8c",
+    "cluster": "1dbc0959246e",
     "coverage": 1
   },
   {
@@ -1034,7 +1172,7 @@
     "confidence": "medium",
     "storyChoice": "left",
     "cluster": "b0ff923fb9e4",
-    "coverage": 5
+    "coverage": 4
   },
   {
     "outlet": "Daily Caller",
@@ -1265,7 +1403,7 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "19f8b27d4a8c",
+    "cluster": "1dbc0959246e",
     "coverage": 1
   },
   {
@@ -1330,7 +1468,7 @@
     "signals": [],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "78b0cbef38ca",
+    "cluster": "5881c0e88788",
     "coverage": 1
   },
   {
@@ -1402,8 +1540,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "b0ff923fb9e4",
-    "coverage": 5
+    "cluster": "44b196029174",
+    "coverage": 3
   },
   {
     "outlet": "Daily Caller",
@@ -1459,7 +1597,33 @@
     "confidence": "medium",
     "storyChoice": "neither",
     "cluster": "b0ff923fb9e4",
-    "coverage": 5
+    "coverage": 4
+  },
+  {
+    "outlet": "NBC News",
+    "title": "Rep. Ro Khanna says he’ll press Nvidia CEO on how China acquired AI chips during hearings",
+    "link": "https://www.nbcnews.com/politics/congress/ro-khanna-nvidia-ceo-china-acquired-ai-chips-hearings-jensen-huang-rcna611759",
+    "summary": "Rep. Ro Khanna said he plans to question Nvidia CEO Jensen Huang regarding AI chips that were allegedly smuggled into China when he appears to testify before Senate and House committees this week following his firing and subsequent reinstatement to his post earlier this month.",
+    "published": "2026-11-29T15:50:11+00:00",
+    "id": "8648f3118de5",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 12,
+    "leanWhy": "The piece is a straight recap of Khanna's TV interview, with Trump's defense of Huang included alongside it. The sourcing in the excerpt is mostly Democrats (Khanna, Van Hollen), which tilts it very slightly toward the left, but the framing is factual and attributes the allegations.",
+    "signals": [
+      {
+        "type": "Source selection",
+        "quote": "Sen. Chris van Hollen, D-Md., who sits on the Senate Banking Committee, told CBS News’ “Face the Nation” on Sunday",
+        "why": "The excerpt's outside commentary comes mainly from Democratic lawmakers, with Trump the only other voice quoted."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "neither",
+    "cluster": "b0ff923fb9e4",
+    "coverage": 4
   },
   {
     "outlet": "CBS News",
@@ -1721,8 +1885,49 @@
     "signals": [],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "7c9a34fcb2a6",
-    "coverage": 3
+    "cluster": "6b2d531fe1d2",
+    "coverage": 2
+  },
+  {
+    "outlet": "CBS News",
+    "title": "What's in a name? How a trade war became a war of words",
+    "link": "https://www.cbsnews.com/news/whats-in-a-name-how-a-trade-war-became-a-war-of-words/",
+    "summary": "In the midst of his trade war with our northern neighbor, President Trump announced that he was declaring the name of Lake Ontario to be \"Lake America,\" a move that has been derided as legally dubious or \"silly.\"",
+    "published": "2026-11-29T14:16:04+00:00",
+    "id": "b45c077a18d0",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": -22,
+    "spin": 22,
+    "leanWhy": "The piece is mostly explanatory and gives historical context, including Obama and Bush name changes. However, the sources it quotes at length are critics (a local resident calling it \"silly\" and a Seneca leader calling it offensive and legally dubious), and the only supportive voice is a brief Hannity quote, which comes across as flippant. The framing of \"derided as legally dubious or silly\" tilts mildly against Trump.",
+    "signals": [
+      {
+        "type": "Source selection",
+        "quote": "\"My first reaction was, it's kind of silly,\" Gateley said.",
+        "why": "The lead source is a critic and the piece builds its narrative around opposition."
+      },
+      {
+        "type": "Framing",
+        "quote": "a move that has been derided as legally dubious or \"silly.\"",
+        "why": "The summary frames the move through its critics' language and gives no supporter's defense."
+      },
+      {
+        "type": "Source selection",
+        "quote": "\"If that's what I identify with, that's what it should be,\"",
+        "why": "The only supportive voice is a brief, flippant Hannity quote, with no substantive defense of the policy."
+      },
+      {
+        "type": "Framing",
+        "quote": "we've bonded over it.",
+        "why": "It highlights an anecdote of cross-border unity against Trump's move, a sympathetic emotional angle for critics."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "left",
+    "cluster": "b45c077a18d0",
+    "coverage": 1
   },
   {
     "outlet": "CBS News",
@@ -1741,7 +1946,7 @@
     "signals": [],
     "confidence": "low",
     "storyChoice": "left",
-    "cluster": "ac4856238419",
+    "cluster": "b45c077a18d0",
     "coverage": 1
   },
   {
@@ -1762,6 +1967,25 @@
     "confidence": "medium",
     "storyChoice": "neither",
     "cluster": "7da7b2ad7035",
+    "coverage": 1
+  },
+  {
+    "outlet": "CBS News",
+    "title": "11/29: Sunday Morning",
+    "link": "https://www.cbsnews.com/video/112926-sunday-morning/",
+    "summary": "Hosted by Jane Pauley, Featured: President Trump's renaming of landmarks; actor Pedro Pascal; honey traps and espionage; a potential test to diagnose CTE in former football players; the inspiring story of \"Mr. Irrelevant\"; a retrospective of pop artist Roy Lichtenstein; and master basket weaver Jeremy Frey.",
+    "published": "2026-11-29T14:00:00+00:00",
+    "id": "5881c0e88788",
+    "basis": "summary",
+    "political": true,
+    "scorable": false,
+    "opinion": false,
+    "lean": null,
+    "spin": null,
+    "signals": [],
+    "leanWhy": "Not enough text was available to judge slant fairly.",
+    "confidence": "low",
+    "cluster": "5881c0e88788",
     "coverage": 1
   },
   {
@@ -2184,8 +2408,8 @@
     "signals": [],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "7c9a34fcb2a6",
-    "coverage": 3
+    "cluster": "7af586893c36",
+    "coverage": 1
   },
   {
     "outlet": "NPR",
@@ -2204,8 +2428,8 @@
     "signals": [],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "7c9a34fcb2a6",
-    "coverage": 3
+    "cluster": "7af586893c36",
+    "coverage": 1
   },
   {
     "outlet": "Axios",
@@ -2244,8 +2468,8 @@
     "signals": [],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "7c9a34fcb2a6",
-    "coverage": 3
+    "cluster": "6b2d531fe1d2",
+    "coverage": 2
   },
   {
     "outlet": "NBC News",
@@ -2270,8 +2494,8 @@
     ],
     "confidence": "high",
     "storyChoice": "neither",
-    "cluster": "7c9a34fcb2a6",
-    "coverage": 3
+    "cluster": "6b2d531fe1d2",
+    "coverage": 2
   },
   {
     "outlet": "NPR",
@@ -9364,279 +9588,6 @@
     "confidence": "medium",
     "storyChoice": "right",
     "cluster": "91e6c2b58fc4",
-    "coverage": 1
-  },
-  {
-    "outlet": "Axios",
-    "title": "Musk makes $18 billion SpaceX stock pledge for every kid in America",
-    "link": "https://www.axios.com/2026/11/26/musk-spacex-shares-trump-accounts",
-    "summary": "Elon Musk on Wednesday pledged two SpaceX shares for every child in America, doubling an offer he made just last month. Why it matters: The $18 billion-plus giveaway roughly triples Michael Dell's once record-breaking Trump accounts gift .",
-    "published": "2026-11-26T15:54:15+00:00",
-    "id": "97b08faf5691",
-    "basis": "summary",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 12,
-    "leanWhy": "Only a headline and a short feed summary were available. The summary is mostly factual, comparing the pledge with Michael Dell's earlier gift to Trump accounts, though \"giveaway\" and \"record-breaking\" are mildly celebratory and no critics or context appear.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "roughly triples Michael Dell's once record-breaking Trump accounts gift",
-        "why": "The story is framed as a competition of record-breaking philanthropy, which casts the Trump accounts program favorably without any critical context."
-      }
-    ],
-    "confidence": "low",
-    "storyChoice": "right",
-    "cluster": "97b08faf5691",
-    "coverage": 1
-  },
-  {
-    "outlet": "Washington Examiner",
-    "title": "Washington cannot ignore the erosion of Kurdish autonomy",
-    "link": "https://www.washingtonexaminer.com/op-eds/4816156/kurdistan-region-autonomy-baghdad-control/",
-    "summary": "Baghdad does not need to send tanks into Erbil or dissolve the Kurdistan Regional Government to bring the Kurdistan Region increasingly under its control. It can accomplish much of that through economic pressure, administrative centralization, and political leverage.",
-    "published": "2026-11-26T15:00:00+00:00",
-    "id": "61ebaf58d5ab",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": true,
-    "lean": 0,
-    "spin": 30,
-    "leanWhy": "This is an opinion piece with a thesis headline urging Washington to act on Kurdish autonomy. That is a foreign-policy position, but it doesn't map cleanly onto the US left-right divide. The excerpt also criticizes Kurdish leaders' own failures, which balances it. The excerpt is short, so confidence is limited.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "Washington cannot ignore the erosion of Kurdish autonomy",
-        "why": "The thesis headline pushes a policy conclusion and presents the erosion as established fact."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "neither",
-    "cluster": "61ebaf58d5ab",
-    "coverage": 1
-  },
-  {
-    "outlet": "Washington Examiner",
-    "title": "Israel is committing ‘ungenocide’",
-    "link": "https://www.washingtonexaminer.com/op-eds/4816151/is-israel-committing-genocide/",
-    "summary": "Israel is widely — and falsely — accused of genocide. States the U.N. Independent International Commission of Inquiry: “Israel has committed genocide against Palestinians in the Gaza Strip.” The Ayatollah Ali Khamenei, Supreme Leader of Iran, “has accused Israel of carrying out a genocide against Palestinians in…",
-    "published": "2026-11-26T15:00:00+00:00",
-    "id": "5be27dba39fb",
-    "basis": "summary",
-    "political": true,
-    "scorable": true,
-    "opinion": true,
-    "lean": 60,
-    "spin": 60,
-    "leanWhy": "Only the headline and a short feed summary were available. The summary asserts that Israel is \"falsely\" accused of genocide and sets a UN commission's finding next to Iran's Supreme Leader's accusation, which frames the charge as a hostile talking point. That is a right-coded, pro-Israel stance, and the thin text gives low confidence.",
-    "signals": [
-      {
-        "type": "Loaded language",
-        "quote": "widely — and falsely — accused of genocide",
-        "why": "The summary states as fact that the accusation is false, with no attribution."
-      },
-      {
-        "type": "Framing",
-        "quote": "The Ayatollah Ali Khamenei, Supreme Leader of Iran, “has accused Israel",
-        "why": "Putting the UN finding beside Iran's leader ties the accusation to a hostile regime and undercuts its credibility."
-      },
-      {
-        "type": "Headline mismatch",
-        "quote": "Israel is committing ‘ungenocide’",
-        "why": "The coined, scare-quoted term reads as sarcastic or provocative and signals a thesis rather than neutral reporting."
-      }
-    ],
-    "confidence": "low",
-    "storyChoice": "right",
-    "cluster": "5be27dba39fb",
-    "coverage": 1
-  },
-  {
-    "outlet": "Washington Examiner",
-    "title": "Trump is following his conviction on tariffs, not politics",
-    "link": "https://www.washingtonexaminer.com/op-eds/4816147/trump-tariffs-leadership-conviction/",
-    "summary": "On Nov. 25, three weeks after his party lost both houses of Congress, President Donald Trump proposed new tariffs on 14 major trading partners — including China, the European Union, Japan, and India — over what his administration calls structural excess industrial capacity.",
-    "published": "2026-11-26T15:00:00+00:00",
-    "id": "24b4aa7a63a9",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": true,
-    "lean": 55,
-    "spin": 60,
-    "leanWhy": "This is a commentary piece that presents Trump's decision to continue with tariffs after midterm losses as admirable \"leadership\" and \"conviction.\" It compares him to Reagan and does not give weight to the voters' objections, so it favors a pro-Trump view, though it hedges with \"Whatever one thinks of tariffs.\"",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "that is what leadership is supposed to look like: Conviction about the country’s long-term interest rather than obedience to the political wind.",
-        "why": "It casts ignoring voter rebuke as principled leadership, and it treats voter views as mere 'political wind'."
-      },
-      {
-        "type": "Framing",
-        "quote": "Ronald Reagan showed the same steadiness when he held to painful anti-inflation policy through heavy midterm losses in 1982",
-        "why": "The Reagan comparison implies Trump will be vindicated, though the two policies and situations differ."
-      },
-      {
-        "type": "Headline mismatch",
-        "quote": "Trump is following his conviction on tariffs, not politics",
-        "why": "The thesis headline asserts Trump's motive as principle rather than politics, which the text assumes without evidence."
-      },
-      {
-        "type": "Omission",
-        "quote": "Voters blamed tariffs, the war in Iran, and high prices. Trump kept going.",
-        "why": "It acknowledges the voter complaints in one line but does not examine whether they have merit."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "neither",
-    "cluster": "24b4aa7a63a9",
-    "coverage": 1
-  },
-  {
-    "outlet": "Washington Examiner",
-    "title": "A case for optimism for young people post-election",
-    "link": "https://www.washingtonexaminer.com/restoring-america/community-family/4815549/case-for-optimism-young-people/",
-    "summary": "Based on the results of the midterm elections, groups focused on educating young people about the value of freedom have a lot of work to do. Among voters ages 18-29, 66% supported Democratic House candidates.",
-    "published": "2026-11-26T15:00:00+00:00",
-    "id": "2841e429e538",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": true,
-    "lean": 40,
-    "spin": 40,
-    "leanWhy": "The piece treats young voters' heavy Democratic and DSA support as a sign they haven't learned \"the value of freedom\". That is a conservative or libertarian frame, and the excerpt shows no opposing view. The excerpt is short and mostly gives data, but the opening thesis and the headline suggest an opinion piece.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "groups focused on educating young people about the value of freedom have a lot of work to do",
-        "why": "It presents youth support for Democrats as a lack of understanding of freedom, which assumes the right-leaning view is the correct one."
-      },
-      {
-        "type": "Framing",
-        "quote": "More than 70 candidates endorsed by the Democratic Socialists of America won races across the country.",
-        "why": "It stresses socialist gains as a worrying trend, which fits the thesis that young voters need to be taught about freedom."
-      },
-      {
-        "type": "Headline mismatch",
-        "quote": "A case for optimism for young people post-election",
-        "why": "The headline promises optimism, but the opening is a warning about youth voting patterns. That sets up an argument rather than a plain report."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "left",
-    "cluster": "2841e429e538",
-    "coverage": 1
-  },
-  {
-    "outlet": "Washington Examiner",
-    "title": "Middle-class investors shouldn’t be taxed on income they never received",
-    "link": "https://www.washingtonexaminer.com/op-eds/4815443/growth-act-mutual-fund-capital-gains-tax/",
-    "summary": "Every year, millions of Americans who invest in mutual funds are penalized with a tax bill even when they don’t sell a single share. When a mutual fund distributes capital gains, roughly 96% of investors automatically reinvest those distributions.",
-    "published": "2026-11-26T15:00:00+00:00",
-    "id": "faa5cfe80517",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": true,
-    "lean": 30,
-    "spin": 40,
-    "leanWhy": "The thesis headline and the wording (\"penalized,\" \"phantom taxes,\" \"harder than it needs to be\") use the right-coded economic frame of tax burden and government overreach. The excerpt has no opposing view or counterargument, and it makes the case for tax relief. The tax-relief theme has some bipartisan appeal, which keeps the lean moderate.",
-    "signals": [
-      {
-        "type": "Loaded language",
-        "quote": "these phantom taxes are making saving harder than it needs to be",
-        "why": "'Phantom taxes' is an argumentative label that presents the tax treatment as plainly unjust."
-      },
-      {
-        "type": "Framing",
-        "quote": "millions of Americans who invest in mutual funds are penalized with a tax bill",
-        "why": "Calling a tax bill a 'penalty' frames ordinary tax rules as punishment, a tax-burden framing."
-      },
-      {
-        "type": "Headline mismatch",
-        "quote": "Middle-class investors shouldn’t be taxed on income they never received",
-        "why": "The thesis headline asserts a policy conclusion, and the excerpt reads as advocacy, not neutral explanation."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "right",
-    "cluster": "faa5cfe80517",
-    "coverage": 1
-  },
-  {
-    "outlet": "CBS News",
-    "title": "Food banks overwhelmed as people struggle to afford Thanksgiving meals",
-    "link": "https://www.cbsnews.com/video/food-banks-overwhelmed-as-people-struggle-to-afford-thanksgiving-meals/",
-    "summary": "Food banks and resource centers are overwhelmed this season, with nearly 6.5 million fewer Americans receiving food assistance this year. Jason Allen reports.",
-    "published": "2026-11-26T14:39:36+00:00",
-    "id": "649cabae52a4",
-    "basis": "summary",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": -15,
-    "spin": 20,
-    "leanWhy": "Only a headline and a short feed summary were available. The framing stresses overwhelmed food banks and a drop of nearly 6.5 million people receiving food assistance, which fits a left-coded safety-net and inequality frame. The summary gives no cause and no response from officials or other sources.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "Food banks and resource centers are overwhelmed this season",
-        "why": "Leads with distress and strain, which emphasizes need and implies a safety-net shortfall."
-      },
-      {
-        "type": "Omission",
-        "quote": "nearly 6.5 million fewer Americans receiving food assistance this year",
-        "why": "The figure is given with no cause or context, such as policy changes or eligibility, so readers may infer a conclusion."
-      }
-    ],
-    "confidence": "low",
-    "storyChoice": "left",
-    "cluster": "649cabae52a4",
-    "coverage": 1
-  },
-  {
-    "outlet": "Daily Caller",
-    "title": "‘The Monster Comes Out’: Drivers Assaulted And Kidnapped DMV Examiners, Forcing Agency To Take Drastic Measure",
-    "link": "https://dailycaller.com/2026/11/26/dmv-assault-examiners-new-york-driving-csea-protections-workers-failed-tests-attacks",
-    "summary": "‘I had somebody threaten me’",
-    "published": "2026-11-26T14:15:00+00:00",
-    "id": "111d6003d39f",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 18,
-    "spin": 25,
-    "leanWhy": "The piece is mostly sourced reporting on examiner safety, but the sensational headline and emphasis on stricter criminal penalties and failed legislation fit a tough-on-crime frame. The union's own call for harsher penalties is the main voice, and no opposing view, such as concerns about sentencing, appears in the excerpt.",
-    "signals": [
-      {
-        "type": "Loaded language",
-        "quote": "‘The Monster Comes Out’: Drivers Assaulted And Kidnapped DMV Examiners, Forcing Agency To Take Drastic Measure",
-        "why": "The sensational headline generalizes from a few incidents to 'drivers' and calls a changed result-notification schedule a 'drastic measure'."
-      },
-      {
-        "type": "Framing",
-        "quote": "have either failed or expired in the state legislature",
-        "why": "This stresses legislative inaction on harsher felony penalties, which implies lawmakers are neglecting worker safety."
-      },
-      {
-        "type": "Source selection",
-        "quote": "CSEA continues to advocate for stronger workplace safety protections, including increased criminal penalties",
-        "why": "Only the union and examiners are quoted, so the punishment-focused solution goes unchallenged."
-      },
-      {
-        "type": "Framing",
-        "quote": "(RELATED: NYC’s Horse-Drawn Carriage Ban Could Send Hundreds Of Horses On One-Way Trip To Glue Factory)",
-        "why": "The related link, with its loaded wording, signals an editorial slant against a New York City policy."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "right",
-    "cluster": "111d6003d39f",
     "coverage": 1
   }
 ]
