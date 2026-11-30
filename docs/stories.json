@@ -93,6 +93,47 @@
     "coverage": 1
   },
   {
+    "outlet": "Fox",
+    "title": "Suspect in fatal Thanksgiving crash that killed Florida detective received green card during Obama, DHS says",
+    "link": "https://www.foxnews.com/us/suspect-fatal-thanksgiving-crash-killed-florida-detective-received-green-card-during-obama-dhs-says",
+    "summary": "Raul Jonathan Espinoza Martinez, a green card holder with prior DUI arrests, faces charges after allegedly driving the wrong way and killing Detective Alan Smith on Thanksgiving.",
+    "published": "2026-11-30T01:44:22+00:00",
+    "id": "3a4b20e64b5f",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 38,
+    "spin": 35,
+    "leanWhy": "The headline and lead foreground the Obama-era green card, which ties a DUI crash to a Democratic administration and fits a right-coded immigration and crime frame. Sourcing is dominated by DHS and Trump statements, and the closing \"attempted to reach Obama for comment\" line implies Obama bears responsibility, while no immigration advocates or critics of the framing appear.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "was granted permanent residency during the Obama administration",
+        "why": "Puts the partisan timing of the green card in the headline and lead, though the crash and the repeated DUI record are the main facts."
+      },
+      {
+        "type": "Source selection",
+        "quote": "This alien was granted legal status by the Obama Administration",
+        "why": "The Homeland Security Secretary's partisan, loaded quote is repeated at length with no counterweight."
+      },
+      {
+        "type": "Framing",
+        "quote": "Fox News Digital attempted to reach former President Obama for comment.",
+        "why": "Seeking comment from Obama implies he is responsible for a 2009 residency decision, which is a stretch."
+      },
+      {
+        "type": "Omission",
+        "quote": "The Florida Highway Patrol, however, reported that Espinoza Martinez had three prior DUI convictions",
+        "why": "The text notes a discrepancy with DHS's figures, but the repeated state failures (probation, a revoked license) are not framed as such, and the focus stays on federal immigration status."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "right",
+    "cluster": "3a4b20e64b5f",
+    "coverage": 1
+  },
+  {
     "outlet": "CBS News",
     "title": "Bipartisan concern over national security ahead of Jensen Huang's testimony",
     "link": "https://www.cbsnews.com/video/bipartisan-concern-national-security-ahead-jensen-huangs-testimony/",
@@ -116,7 +157,7 @@
     "confidence": "low",
     "storyChoice": "neither",
     "cluster": "b0ff923fb9e4",
-    "coverage": 4
+    "coverage": 3
   },
   {
     "outlet": "Washington Examiner",
@@ -332,7 +373,7 @@
     "confidence": "medium",
     "storyChoice": "neither",
     "cluster": "b0ff923fb9e4",
-    "coverage": 4
+    "coverage": 3
   },
   {
     "outlet": "Axios",
@@ -656,7 +697,7 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "44b196029174",
+    "cluster": "c705a67ab75e",
     "coverage": 3
   },
   {
@@ -713,7 +754,7 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "44b196029174",
+    "cluster": "c705a67ab75e",
     "coverage": 3
   },
   {
@@ -1172,7 +1213,7 @@
     "confidence": "medium",
     "storyChoice": "left",
     "cluster": "b0ff923fb9e4",
-    "coverage": 4
+    "coverage": 3
   },
   {
     "outlet": "Daily Caller",
@@ -1320,7 +1361,7 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "44b196029174",
+    "cluster": "c705a67ab75e",
     "coverage": 3
   },
   {
@@ -1540,7 +1581,7 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "44b196029174",
+    "cluster": "c705a67ab75e",
     "coverage": 3
   },
   {
@@ -1596,8 +1637,8 @@
     "signals": [],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "b0ff923fb9e4",
-    "coverage": 4
+    "cluster": "e6ff82b33bea",
+    "coverage": 1
   },
   {
     "outlet": "NBC News",
@@ -1622,8 +1663,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "b0ff923fb9e4",
-    "coverage": 4
+    "cluster": "e6ff82b33bea",
+    "coverage": 1
   },
   {
     "outlet": "CBS News",
@@ -2425,6 +2466,26 @@
     "lean": 0,
     "spin": 3,
     "leanWhy": "Only a headline and feed summary were available. They report a joint statement from both parties in neutral, attributed terms, with no loaded wording and no tilt toward either side.",
+    "signals": [],
+    "confidence": "medium",
+    "storyChoice": "neither",
+    "cluster": "7af586893c36",
+    "coverage": 1
+  },
+  {
+    "outlet": "NPR",
+    "title": "Israel's Netanyahu and Eisenkot end unity government talks without agreement",
+    "link": "https://www.npr.org/2026/11/29/nx-s1-6057115/netanyahu-eisenkot-meet-to-discuss-forming-unity-government",
+    "summary": "Israeli Prime Minister Benjamin Netanyahu had said he was willing to share power with opposition leader Gadi Eisenkot. But a two-hour meeting on Sunday ended without an agreement.",
+    "published": "2026-11-29T11:46:08+00:00",
+    "id": "cef9db4654a6",
+    "basis": "summary",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 3,
+    "leanWhy": "Only a headline and a short feed summary were available. Both state the outcome of the meeting plainly, with no loaded wording or one-sided sourcing.",
     "signals": [],
     "confidence": "medium",
     "storyChoice": "neither",
@@ -9511,83 +9572,6 @@
     "confidence": "medium",
     "storyChoice": "left",
     "cluster": "e1586d426e68",
-    "coverage": 1
-  },
-  {
-    "outlet": "Fox",
-    "title": "2026's biggest political turkeys: Scandals, gaffes, and other memorable unfortunate moments from this year",
-    "link": "https://www.foxnews.com/politics/2026-biggest-political-turkeys-scandals-gaffes-memorable-unfortunate-moments-year",
-    "summary": "Eric Swalwell's California gubernatorial collapse, Tim Walz's fraud scandal and more: the political figures whose 2026 ended in scandal and defeat.",
-    "published": "2026-11-26T16:00:02+00:00",
-    "id": "91e6c2b58fc4",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 22,
-    "spin": 25,
-    "leanWhy": "The year-end \"turkeys\" list opens with and dwells on Democratic figures (Swalwell, Walz, Crockett) and uses somewhat editorial framing like \"massive fraud scandal\" and \"collapse\". It does include the GOP's midterm losses, and it notes that Swalwell denies the allegations and that no charges have been filed, which tempers the tilt.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "Eric Swalwell's California gubernatorial collapse, Tim Walz's fraud scandal",
-        "why": "The headline and summary lead with Democratic failures as the featured examples of the year's embarrassments."
-      },
-      {
-        "type": "Loaded language",
-        "quote": "amid a massive fraud scandal that is estimated to have cost the state billions",
-        "why": "Strong characterization of the Walz story, stated without attribution for the estimate."
-      },
-      {
-        "type": "Framing",
-        "quote": "leading some pundits to criticize the decision to add him to the ticket",
-        "why": "Uses vague, unnamed pundits to pile on Walz beyond the scandal itself."
-      },
-      {
-        "type": "Framing",
-        "quote": "effectively ended his political career and put him in potential legal jeopardy",
-        "why": "Emphasizes ruin and legal peril before the denial and the lack of charges are repeated."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "right",
-    "cluster": "91e6c2b58fc4",
-    "coverage": 1
-  },
-  {
-    "outlet": "Fox",
-    "title": "2026's biggest political turkeys: Scandals, gaffes and other memorable unfortunate moments from this year",
-    "link": "https://www.foxnews.com/politics/2026-biggest-political-turkeys-scandals-gaffes-memorable-unfortunate-moments-year",
-    "summary": "Eric Swalwell's California gubernatorial collapse, Tim Walz's fraud scandal and more: the political figures whose 2026 ended in scandal and defeat.",
-    "published": "2026-11-26T16:00:02+00:00",
-    "id": "df78b1cb910c",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 22,
-    "spin": 25,
-    "leanWhy": "The year-end \"turkeys\" list leads with and dwells on Democrats (Swalwell, Walz, Crockett), with the headline and summary stressing their scandals and defeats. The excerpt does acknowledge GOP midterm losses and notes that no charges have been filed against Swalwell, which tempers the tilt.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "Eric Swalwell's California gubernatorial collapse, Tim Walz's fraud scandal and more",
-        "why": "The summary opens with Democratic figures' scandals, so the list's emphasis falls on one party."
-      },
-      {
-        "type": "Loaded language",
-        "quote": "massive fraud scandal that is estimated to have cost the state billions",
-        "why": "Strong wording is used for the Walz episode without sourcing for the estimate in the excerpt."
-      },
-      {
-        "type": "Source selection",
-        "quote": "leading some pundits to criticize the decision to add him to the ticket",
-        "why": "Unnamed pundits are cited to pile criticism on Walz."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "right",
-    "cluster": "91e6c2b58fc4",
     "coverage": 1
   }
 ]
