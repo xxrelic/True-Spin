@@ -1,6 +1,332 @@
 [
   {
     "outlet": "CBS News",
+    "title": "Bipartisan concern over national security ahead of Jensen Huang's testimony",
+    "link": "https://www.cbsnews.com/video/bipartisan-concern-national-security-ahead-jensen-huangs-testimony/",
+    "summary": "Nvidia CEO Jensen Huang is scheduled to testify on Capitol Hill this week amid concerns over national security following reports that he had an affair with an alleged Chinese spy. Aaron Navarro reports.",
+    "published": "2026-11-30T00:27:00+00:00",
+    "id": "b0ff923fb9e4",
+    "basis": "summary",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 25,
+    "leanWhy": "Only a headline and short feed summary were available. The \"bipartisan concern\" framing is neutral on party lines, but the summary leans on \"reports\" of an affair with an \"alleged Chinese spy\" without sourcing, which pushes a national-security implication.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "following reports that he had an affair with an alleged Chinese spy",
+        "why": "Links the testimony to an unverified, salacious claim, which suggests a security problem beyond what the summary supports."
+      }
+    ],
+    "confidence": "low",
+    "storyChoice": "neither",
+    "cluster": "b0ff923fb9e4",
+    "coverage": 5
+  },
+  {
+    "outlet": "Washington Examiner",
+    "title": "Trump calls Sanchez’s election loss ‘great news’ as conservative bloc looks to take power",
+    "link": "https://www.washingtonexaminer.com/news/world/4817238/trump-sanchez-election-loss-great-news/",
+    "summary": "President Donald Trump said Sunday he was pleased with the results of Spain’s parliamentary elections just before Prime Minister Pedro Sanchez admitted defeat, handing the country’s conservative bloc a significant and expected victory.",
+    "published": "2026-11-30T00:16:24+00:00",
+    "id": "b3820c65581b",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 10,
+    "leanWhy": "This is a straight news recap of the Spanish election result. It includes Trump's quotes and the vote figures, and it labels Vox \"far-right\" without pushing a conclusion. The headline leads with Trump's reaction, which gives it a mild tilt, and no Sanchez or left-leaning voices appear in the excerpt.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "Trump calls Sanchez’s election loss ‘great news’",
+        "why": "The headline centers Trump's reaction rather than the result itself, which gives the story a mildly US-partisan angle."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "right",
+    "cluster": "b3820c65581b",
+    "coverage": 5
+  },
+  {
+    "outlet": "Daily Caller",
+    "title": "What AI’s Builders Think About Humanity’s Odds For Extinction",
+    "link": "https://dailycaller.com/2026/11/29/ai-engineers-humanity-extinction-odds",
+    "summary": "‘Coin flip’",
+    "published": "2026-11-30T00:01:28+00:00",
+    "id": "26a3ccc489f8",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 22,
+    "leanWhy": "The piece is mostly a roundup of AI-safety insiders' warnings, with skeptics (Princeton and Stanford academics) given space and no partisan framing. AI risk is a cross-cutting theme, and the lean is neither left nor right, though the alarming \"coin flip\" headline and the many doom quotes tilt the emphasis toward the alarmist side.",
+    "signals": [
+      {
+        "type": "Headline mismatch",
+        "quote": "‘Coin flip’",
+        "why": "The summary highlights one researcher's 50% extinction estimate as the hook, although the article also says other experts find doom implausible."
+      },
+      {
+        "type": "Source selection",
+        "quote": "Twelve former and current employees of frontier AI labs",
+        "why": "Most quoted voices are AI-lab insiders warning of danger, and the skeptics get fewer, shorter quotes."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "neither",
+    "cluster": "26a3ccc489f8",
+    "coverage": 1
+  },
+  {
+    "outlet": "CBS News",
+    "title": "Conservatives, far-right victorious in Spain's election",
+    "link": "https://www.cbsnews.com/news/spain-elections-pedro-sanchez-peoples-party-vox/",
+    "summary": "For decades, Spain was relatively resistant to the rise of far-right populism seen elsewhere in Europe.",
+    "published": "2026-11-29T23:57:17+00:00",
+    "id": "1a69b5225f99",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 12,
+    "leanWhy": "This is mostly a straight election recap. It quotes the winners, Sánchez and Trump, and attributes the outcome to discontent over housing, immigration and corruption. The \"far-right\" label and the Franco-era context add a faint left-leaning tilt, and the framing of Sánchez as an anti-Trump figure is mildly slanted either way.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "For decades, Spain was relatively resistant to the rise of far-right populism seen elsewhere in Europe.",
+        "why": "The summary frames the result as the end of Spanish resistance to a far-right trend, which carries a mildly negative, alarm-tinged tone."
+      },
+      {
+        "type": "Framing",
+        "quote": "first to feature a far-right, nationalist party in power for the first time since dictator Francisco Franco's death in 1975",
+        "why": "The historical comparison to Franco adds a tone of concern about Vox's role in government."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "right",
+    "cluster": "b3820c65581b",
+    "coverage": 5
+  },
+  {
+    "outlet": "Washington Examiner",
+    "title": "Great American Christmas Market to open this week on National Mall to honor farmers",
+    "link": "https://www.washingtonexaminer.com/news/white-house/4817210/great-american-christmas-market-national-mall/",
+    "summary": "U.S. Department of Agriculture Secretary Brooke Rollins posted about the Great American Christmas Market on Friday, an initiative meant to honor the country’s agricultural producers. The Great American Christmas Market begins this week on the National Mall and is expected to feature farmers from around the nation.",
+    "published": "2026-11-29T23:05:33+00:00",
+    "id": "f4599440a213",
+    "basis": "summary",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 8,
+    "leanWhy": "Only the headline and a short feed summary were available. The framing relays the administration's stated purpose (honoring farmers) without critical context or other voices, a mild tilt toward the administration's own account.",
+    "signals": [
+      {
+        "type": "Source selection",
+        "quote": "Secretary Brooke Rollins posted about the Great American Christmas Market on Friday",
+        "why": "The announcement is framed through the Secretary's own post, with no independent or critical voices."
+      }
+    ],
+    "confidence": "low",
+    "storyChoice": "right",
+    "cluster": "f4599440a213",
+    "coverage": 1
+  },
+  {
+    "outlet": "NBC News",
+    "title": "Here’s the biggest news you missed this weekend",
+    "link": "https://www.nbcnews.com/news/us-news/weekend-rundown-november-29-rcna611671",
+    "summary": "Rep. Ro Khanna, D-Calif., said that he plans to question Nvidia leader Jensen Huang on AI chips that were allegedly smuggled into China when the CEO appears before Senate and House committees this week.",
+    "published": "2026-11-29T23:00:40+00:00",
+    "id": "288a377c4b69",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 8,
+    "leanWhy": "This is a news roundup that mostly reports interview statements, with Khanna's framing (the issue is China, not personal conduct) leading the item and Haley's views summarized briefly. The tone is mostly factual and attributed, with only a slight tilt from giving the Democratic lawmaker's framing the most space.",
+    "signals": [
+      {
+        "type": "Source selection",
+        "quote": "“The issue is not Jensen’s personal conduct. The issue is, Did China steal our most advanced chips?”",
+        "why": "The Democratic lawmaker's framing gets extended quoting with no response from Huang or other parties."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "neither",
+    "cluster": "288a377c4b69",
+    "coverage": 1
+  },
+  {
+    "outlet": "Axios",
+    "title": "Under pressure from U.S., Israel approves Gaza peace force deployment",
+    "link": "https://www.axios.com/2026/11/29/israel-approves-deployment-gaza-international-force",
+    "summary": "The Israeli security cabinet decided Sunday to allow an initial deployment of the International Stabilization Force (ISF) into Gaza, the Israeli prime minister's office said.",
+    "published": "2026-11-29T22:32:09+00:00",
+    "id": "7aae8e786bca",
+    "basis": "summary",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 10,
+    "leanWhy": "Only a headline and a short feed summary were available. The summary is a plain wire-style statement attributed to the PM's office. The headline's \"Under pressure from U.S.\" is a mild framing choice, but it is not clearly tilted toward either side.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "Under pressure from U.S., Israel approves Gaza peace force deployment",
+        "why": "Attributing the decision to U.S. pressure frames Israel as acting reluctantly, a mild interpretive choice."
+      }
+    ],
+    "confidence": "low",
+    "storyChoice": "neither",
+    "cluster": "7aae8e786bca",
+    "coverage": 1
+  },
+  {
+    "outlet": "Washington Examiner",
+    "title": "Himes hints at priorities for Huang hearings",
+    "link": "https://www.washingtonexaminer.com/policy/finance-and-economy/4817196/himes-hints-priorities-huang-hearings/",
+    "summary": "Rep. Jim Himes (D-CT), the top Democrat on the House Intelligence Committee, hinted at what embattled Nvidia CEO Jensen Huang can expect from lawmakers ahead of two hearings on Capitol Hill this week. “I’m a lot less interested in Jensen Huang than I am in Alice Huang,” he said while speaking with CNN’s Jake Tapper.",
+    "published": "2026-11-29T22:25:06+00:00",
+    "id": "e7fcf242197e",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 15,
+    "leanWhy": "The excerpt is short and mostly relays a Democratic lawmaker's TV remarks about upcoming hearings, with no opposing voice. The word \"embattled\" and reliance on a single source add a faint tilt, but the piece mostly reports what was said.",
+    "signals": [
+      {
+        "type": "Loaded language",
+        "quote": "embattled Nvidia CEO Jensen Huang",
+        "why": "\"Embattled\" presumes Huang is under siege, which frames him negatively before any facts are given."
+      },
+      {
+        "type": "Source selection",
+        "quote": "“I’m a lot less interested in Jensen Huang than I am in Alice Huang,”",
+        "why": "Only one Democratic lawmaker is quoted, so his framing of Alice Huang as an information \"bridge\" goes unchallenged and without context."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "neither",
+    "cluster": "b0ff923fb9e4",
+    "coverage": 5
+  },
+  {
+    "outlet": "Axios",
+    "title": "Spain ousts Europe's leading left-wing voice",
+    "link": "https://www.axios.com/2026/11/29/spain-election-sanchez-far-right-europe-firewall",
+    "summary": "Spanish voters defeated Prime Minister Pedro Sánchez on Sunday and set the far right on course to help govern for the first time since Francisco Franco's dictatorship.",
+    "published": "2026-11-29T22:24:13+00:00",
+    "id": "9738dbfb7ee8",
+    "basis": "summary",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": -15,
+    "spin": 20,
+    "leanWhy": "Only a headline and feed summary were available. The summary's emphasis on the far right helping govern \"for the first time since Francisco Franco's dictatorship\" is a framing that casts the result in alarming historical terms, a mild tilt toward left-coded concerns. The headline \"Europe's leading left-wing voice\" is a descriptive label, though it magnifies Sánchez's significance.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "first time since Francisco Franco's dictatorship",
+        "why": "Links the far right's role to a dictatorship, a historical frame that stresses threat to democratic norms."
+      },
+      {
+        "type": "Loaded language",
+        "quote": "Europe's leading left-wing voice",
+        "why": "Elevates Sánchez to a continental figure, which dramatizes his defeat as a blow to the left."
+      }
+    ],
+    "confidence": "low",
+    "storyChoice": "right",
+    "cluster": "b3820c65581b",
+    "coverage": 5
+  },
+  {
+    "outlet": "NPR",
+    "title": "Voters in Spain cast ballots in hotly contested elections",
+    "link": "https://www.npr.org/2026/11/29/nx-s1-6054932/spain-elections",
+    "summary": "A far-right party is poised to play a key role in deciding who controls Spain's government following what many see as the most contentious election in recent memory.",
+    "published": "2026-11-29T22:23:49+00:00",
+    "id": "638cf6f81696",
+    "basis": "summary",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 12,
+    "leanWhy": "Only a headline and a short feed summary were available. The wording is mostly neutral election framing, though the label \"far-right\" and \"most contentious election\" add slight emphasis on alarm. This is a mild tilt and the text is thin, so confidence is low.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "A far-right party is poised to play a key role",
+        "why": "Foregrounds the far-right party's role, a mildly alarm-tinged emphasis common in left-leaning framing, though it is also a factual descriptor."
+      },
+      {
+        "type": "Loaded language",
+        "quote": "what many see as the most contentious election in recent memory",
+        "why": "Vague attribution to 'many' amplifies drama without a named source."
+      }
+    ],
+    "confidence": "low",
+    "storyChoice": "neither",
+    "cluster": "b3820c65581b",
+    "coverage": 5
+  },
+  {
+    "outlet": "Fox",
+    "title": "Shapiro vows to put abortion rights in Pennsylvania’s Constitution as critics push back",
+    "link": "https://www.foxnews.com/politics/shapiro-vows-put-abortion-rights-pennsylvania-constitution-critics-push-back",
+    "summary": "Pennsylvania Gov. Josh Shapiro says a Democratic trifecta will let him codify abortion rights in the state Constitution, drawing pushback from critics.",
+    "published": "2026-11-29T21:57:13+00:00",
+    "id": "33aabb44eaef",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 28,
+    "spin": 30,
+    "leanWhy": "The piece frames Shapiro's pledge through critics: the headline stresses pushback, and the only named source is a Live Action official who calls the pledge \"an embarrassment\" and gets lengthy space. It also dwells on what Shapiro did not specify, such as the 24-week cutoff, and quotes an anonymous social media commenter, while no abortion-rights supporter beyond Shapiro and a bill sponsor is heard.",
+    "signals": [
+      {
+        "type": "Source selection",
+        "quote": "called Shapiro’s pledge \"an embarrassment\" and warned it could cost Democrats at the ballot box",
+        "why": "The only outside voice with a name is an anti-abortion advocate, with several quoted passages and no named supporter to balance."
+      },
+      {
+        "type": "Framing",
+        "quote": "Shapiro did not say in the posts how an amendment would affect Pennsylvania’s current 24-week cutoff.",
+        "why": "Emphasizing omissions and later-abortion questions follows a right-coded line of critique."
+      },
+      {
+        "type": "Source selection",
+        "quote": "\"Please explain what rights women have lost?….I’ll wait,\" one commenter wrote.",
+        "why": "An anonymous social media comment is used as evidence of critics' pushback, which adds weight to one side."
+      },
+      {
+        "type": "Headline mismatch",
+        "quote": "as critics push back",
+        "why": "The headline puts the criticism up front, though the main news is the governor's pledge after Democrats won the Senate."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "right",
+    "cluster": "33aabb44eaef",
+    "coverage": 1
+  },
+  {
+    "outlet": "CBS News",
     "title": "Spain election early results show lead for conservatives, far-right",
     "link": "https://www.cbsnews.com/news/spain-elections-pedro-sanchez-peoples-party-vox/",
     "summary": "For decades, Spain was relatively resistant to the rise of far-right populism seen elsewhere in Europe.",
@@ -32,8 +358,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "right",
-    "cluster": "e32fc0fd9738",
-    "coverage": 2
+    "cluster": "b3820c65581b",
+    "coverage": 5
   },
   {
     "outlet": "NBC News",
@@ -63,8 +389,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "e32fc0fd9738",
-    "coverage": 2
+    "cluster": "b3820c65581b",
+    "coverage": 5
   },
   {
     "outlet": "Washington Examiner",
@@ -316,8 +642,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "a3ab8517cacb",
-    "coverage": 4
+    "cluster": "b0ff923fb9e4",
+    "coverage": 5
   },
   {
     "outlet": "Washington Examiner",
@@ -378,7 +704,7 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "1dbc0959246e",
+    "cluster": "19f8b27d4a8c",
     "coverage": 1
   },
   {
@@ -636,7 +962,7 @@
     "confidence": "medium",
     "storyChoice": "right",
     "cluster": "a14ac0c49fba",
-    "coverage": 3
+    "coverage": 2
   },
   {
     "outlet": "Daily Caller",
@@ -707,8 +1033,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "a3ab8517cacb",
-    "coverage": 4
+    "cluster": "b0ff923fb9e4",
+    "coverage": 5
   },
   {
     "outlet": "Daily Caller",
@@ -939,7 +1265,7 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "1dbc0959246e",
+    "cluster": "19f8b27d4a8c",
     "coverage": 1
   },
   {
@@ -1076,8 +1402,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "a3ab8517cacb",
-    "coverage": 4
+    "cluster": "b0ff923fb9e4",
+    "coverage": 5
   },
   {
     "outlet": "Daily Caller",
@@ -1132,8 +1458,8 @@
     "signals": [],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "a3ab8517cacb",
-    "coverage": 4
+    "cluster": "b0ff923fb9e4",
+    "coverage": 5
   },
   {
     "outlet": "CBS News",
@@ -1169,7 +1495,7 @@
     "confidence": "medium",
     "storyChoice": "left",
     "cluster": "8d78cb422e2b",
-    "coverage": 2
+    "coverage": 1
   },
   {
     "outlet": "NBC News",
@@ -1514,8 +1840,8 @@
     ],
     "confidence": "high",
     "storyChoice": "left",
-    "cluster": "a3ab8517cacb",
-    "coverage": 4
+    "cluster": "5fc51dbdd9c0",
+    "coverage": 1
   },
   {
     "outlet": "The Guardian",
@@ -1618,7 +1944,7 @@
     "confidence": "medium",
     "storyChoice": "right",
     "cluster": "a14ac0c49fba",
-    "coverage": 3
+    "coverage": 2
   },
   {
     "outlet": "NBC News",
@@ -2081,8 +2407,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "a3ab8517cacb",
-    "coverage": 4
+    "cluster": "e067dc56d031",
+    "coverage": 1
   },
   {
     "outlet": "Washington Examiner",
@@ -2323,8 +2649,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "right",
-    "cluster": "a14ac0c49fba",
-    "coverage": 3
+    "cluster": "2982cee16b41",
+    "coverage": 1
   },
   {
     "outlet": "NBC News",
@@ -2354,8 +2680,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "8d78cb422e2b",
-    "coverage": 2
+    "cluster": "3e9d447fdf4e",
+    "coverage": 1
   },
   {
     "outlet": "CBS News",
@@ -2924,8 +3250,8 @@
     "signals": [],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "72785a23582f",
-    "coverage": 2
+    "cluster": "445b0d912c82",
+    "coverage": 3
   },
   {
     "outlet": "Daily Caller",
@@ -3364,8 +3690,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "72785a23582f",
-    "coverage": 2
+    "cluster": "445b0d912c82",
+    "coverage": 3
   },
   {
     "outlet": "Daily Caller",
@@ -4021,8 +4347,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "3a1bd08486ff",
-    "coverage": 1
+    "cluster": "445b0d912c82",
+    "coverage": 3
   },
   {
     "outlet": "Axios",
@@ -7895,8 +8221,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "3a1bd08486ff",
-    "coverage": 1
+    "cluster": "103cac68708b",
+    "coverage": 2
   },
   {
     "outlet": "Fox",
@@ -8590,7 +8916,7 @@
     "confidence": "medium",
     "storyChoice": "neither",
     "cluster": "103cac68708b",
-    "coverage": 1
+    "coverage": 2
   },
   {
     "outlet": "CBS News",
@@ -9311,370 +9637,6 @@
     "confidence": "medium",
     "storyChoice": "right",
     "cluster": "111d6003d39f",
-    "coverage": 1
-  },
-  {
-    "outlet": "The Guardian",
-    "title": "‘These families will be essentially homeless’: Flatbush groups condemn response to building collapse",
-    "link": "https://www.theguardian.com/us-news/2026/nov/26/flatbush-brooklyn-nyc-building-collapse-response-homeless",
-    "summary": "Advocacy groups say displaced families were sent to ‘subpar hotels’ until 30 November, with no housing plans in place afterward Flatbush community leaders are in an uproar on behalf of those who have been displaced in the aftermath of an apartment building collapse in Brooklyn earlier this month.",
-    "published": "2026-11-26T14:00:36+00:00",
-    "id": "f5ef04ce6cc9",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": -15,
-    "spin": 20,
-    "leanWhy": "The piece leads with and relies on advocacy groups' criticism of the city's response, and the quoted voices are almost all community organizers. City officials get only brief, factual mentions with no real rebuttal. The framing is mild and the facts are mostly attributed, so the tilt is subtle.",
-    "signals": [
-      {
-        "type": "Headline framing",
-        "quote": "‘These families will be essentially homeless’",
-        "why": "The headline leads with an advocacy group's most alarming characterization as its framing."
-      },
-      {
-        "type": "Source selection",
-        "quote": "“There is complete disorganization and lack of transparency with the displaced tenants,”",
-        "why": "Critics are quoted at length, while city officials are not quoted responding to the complaints."
-      },
-      {
-        "type": "Loaded language",
-        "quote": "“It is a ticking timebomb until there are actual solutions,”",
-        "why": "Dramatic rhetoric from the advocacy side is included without a counterweight."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "right",
-    "cluster": "f5ef04ce6cc9",
-    "coverage": 1
-  },
-  {
-    "outlet": "NPR",
-    "title": "North Korea's Kim vows to build more nuclear weapons after ignoring Trump's overture",
-    "link": "https://www.npr.org/2026/11/26/g-s1-155955/north-korea-kim-nuclear-weapons-trump",
-    "summary": "Leader Kim Jong Un reportedly visited facilities that produce nuclear ingredients and called for building more nuclear weapons to cope with threats from the U.S. and South Korea.",
-    "published": "2026-11-26T13:31:28+00:00",
-    "id": "705a64db92e9",
-    "basis": "summary",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 12,
-    "leanWhy": "Only a headline and short feed summary were available. The text reports Kim's vow with the hedge \"reportedly\" and attributes his stated reason to threats from the U.S. and South Korea. The phrase \"ignoring Trump's overture\" slightly frames the story around Trump's diplomacy failing, but it is mild.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "after ignoring Trump's overture",
-        "why": "The headline links Kim's move to a rebuffed Trump outreach, which implies his diplomacy failed, though the link is not shown in the text."
-      }
-    ],
-    "confidence": "low",
-    "storyChoice": "neither",
-    "cluster": "705a64db92e9",
-    "coverage": 1
-  },
-  {
-    "outlet": "CBS News",
-    "title": "No lead detected in Iowa air after Army's detonation, EPA says",
-    "link": "https://www.cbsnews.com/video/no-lead-detected-in-iowa-air-after-armys-detonation-epa-says/",
-    "summary": "No lead has been detected in the air near the Army's controlled blast site in Iowa, where they detonated nearly five tons of lead explosives on Wednesday, according to the Environmental Protection Agency. Some locals remain concerned. Ian Lee reports.",
-    "published": "2026-11-26T13:24:00+00:00",
-    "id": "3a1bd08486ff",
-    "basis": "summary",
-    "political": true,
-    "scorable": false,
-    "opinion": false,
-    "lean": null,
-    "spin": null,
-    "signals": [],
-    "leanWhy": "Not enough text was available to judge slant fairly.",
-    "confidence": "low",
-    "cluster": "3a1bd08486ff",
-    "coverage": 1
-  },
-  {
-    "outlet": "Fox",
-    "title": "Trump, NATO chief push Russia to avoid any actions that would 'expand the war' with Ukraine",
-    "link": "https://www.foxnews.com/politics/trump-nato-chief-push-russia-avoid-actions-expand-war-ukraine",
-    "summary": "President Donald Trump and NATO chief Mark Rutte, who met Wednesday night at Mar-a-Lago, urged Russia to avoid actions that might expand the Ukraine war.",
-    "published": "2026-11-26T13:16:51+00:00",
-    "id": "58da21893848",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 8,
-    "leanWhy": "The piece is mostly a straight recap of a joint statement, Rutte's post, Kremlin comments and Ukrainian casualty reports, with attribution throughout. The slight tilt is that it repeats the \"outstanding meeting\" and \"record setting achievements\" language from Trump's own statement without outside comment.",
-    "signals": [
-      {
-        "type": "Source selection",
-        "quote": "what was described as an \"outstanding meeting.\"",
-        "why": "It relays the principals' own positive characterization without independent assessment."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "neither",
-    "cluster": "58da21893848",
-    "coverage": 1
-  },
-  {
-    "outlet": "The Guardian",
-    "title": "Rescuers blocked from a fire. A child killed on the way to school. Miles-long trains are upending US lives",
-    "link": "https://www.theguardian.com/us-news/2026/nov/26/freight-trains-blocking-streets-disrupting-life",
-    "summary": "Communities say big railroad companies won’t act and that lawmakers moving too slowly to address a major problem The drive from the Lockland fire station to a house fire on Patterson Avenue should have taken no more than 45 seconds .",
-    "published": "2026-11-26T13:00:35+00:00",
-    "id": "620257fcffd6",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": -22,
-    "spin": 30,
-    "leanWhy": "The piece is built around local officials and victims criticizing a large railroad company and slow lawmakers, a corporate-accountability and pro-regulation frame that fits the left-coded anti-corporate view. The company's side is not visible in the excerpt, and the emotional lead (a death) plus a mayor's blunt quotes dominate, though the anti-corporate theme also appeals across the spectrum.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "Communities say big railroad companies won’t act and that lawmakers moving too slowly to address a major problem",
-        "why": "The summary adopts the complainants' framing of corporate inaction and legislative failure as the central premise."
-      },
-      {
-        "type": "Source selection",
-        "quote": "Frankly, [Norfolk Southern] don’t give a crap. If they did, they would do something about it.",
-        "why": "The mayor's strongly worded accusation is quoted with no company response visible in the excerpt."
-      },
-      {
-        "type": "Loaded language",
-        "quote": "a $73bn public company with a long line of environmental and other charges against it",
-        "why": "Emphasizes the company's size and past charges, which colors the reader's view of it."
-      },
-      {
-        "type": "Headline mismatch",
-        "quote": "Rescuers blocked from a fire. A child killed on the way to school.",
-        "why": "The emotive, dramatic headline stresses the harm and implies a pattern of causation."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "left",
-    "cluster": "620257fcffd6",
-    "coverage": 1
-  },
-  {
-    "outlet": "Fox",
-    "title": "A look at how the Trumps spend their Thanksgiving holiday through the years",
-    "link": "https://www.foxnews.com/politics/look-trumps-spend-thanksgiving-holiday-through-years",
-    "summary": "Donald Trump marks his sixth Thanksgiving as president with the White House turkey pardon, after past holidays at Mar-a-Lago and Bagram Airfield.",
-    "published": "2026-11-26T13:00:30+00:00",
-    "id": "0414b9c4ff23",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 18,
-    "spin": 15,
-    "leanWhy": "The piece is a mostly factual holiday recap, but it frames Trump's holidays around honoring troops and quotes his praise of them without any critical context. A gratuitous aside credits Biden with ending the Afghanistan war in a pointed way, and \"famously\" adds mild flattery.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "honoring those who can't be at home for the uniquely American holiday due to service to the country",
-        "why": "Presents Trump's holiday habits in a uniformly warm, patriotic light."
-      },
-      {
-        "type": "Loaded language",
-        "quote": "Trump famously took a secret trip to Bagram Airfield",
-        "why": "'Famously' adds a flattering gloss to the trip."
-      },
-      {
-        "type": "Framing",
-        "quote": "which not even two years later in August 2021 was brought to an end by then-President Joe Biden",
-        "why": "Unneeded aside invokes Biden and the Afghanistan withdrawal, nudging a partisan contrast."
-      },
-      {
-        "type": "Source selection",
-        "quote": "toughest, strongest, best, and bravest warriors on the face of the Earth",
-        "why": "Only Trump's own words are quoted, with no outside voices or critical context."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "right",
-    "cluster": "0414b9c4ff23",
-    "coverage": 1
-  },
-  {
-    "outlet": "Washington Examiner",
-    "title": "JD Vance’s new Yalta: The doctrine of four empires",
-    "link": "https://www.washingtonexaminer.com/op-eds/4806572/vance-foreign-policy-spheres-of-influence-yalta/",
-    "summary": "At Yalta in February 1945, Franklin Roosevelt and Winston Churchill assigned Eastern Europe to Joseph Stalin’s sphere of influence, accepting a postwar settlement based on great-power spheres rather than universal principles.",
-    "published": "2026-11-26T13:00:00+00:00",
-    "id": "3cd79d450b18",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": true,
-    "lean": -40,
-    "spin": 65,
-    "leanWhy": "The piece is an opinion essay that likens Vance's stated views to the Yalta settlement and asserts he is \"effectively\" dividing the world among four empires. It reads as a critique of a Republican figure from a pro-alliance, universal-principles viewpoint, and it gives no Vance or administration voice in the excerpt.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "JD Vance’s new Yalta: The doctrine of four empires",
-        "why": "The headline casts Vance's views as a Yalta-style betrayal and labels them a 'doctrine', which is a thesis rather than a neutral description."
-      },
-      {
-        "type": "Loaded language",
-        "quote": "effectively dividing the globe into four distinct empires",
-        "why": "The writer infers a sweeping plan from Vance's public statements on several topics and presents that inference as fact."
-      },
-      {
-        "type": "Loaded language",
-        "quote": "Iran absorbs the Middle East as a radical jihadi Persian empire",
-        "why": "The charged wording is attributed to Vance's 'framework', yet it is the author's own characterization and is not backed by a quotation."
-      },
-      {
-        "type": "Source selection",
-        "quote": "through his public statements on industrial capacity, regional policing, and strategic prioritization",
-        "why": "No specific quotes or Vance responses are given, so the framework is the author's reading and not Vance's own words."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "left",
-    "cluster": "3cd79d450b18",
-    "coverage": 1
-  },
-  {
-    "outlet": "NBC News",
-    "title": "Trump Administration Defends Iowa Detonation, Unveils New Tariffs",
-    "link": "https://www.today.com/video/trump-administration-defends-iowa-detonation-unveils-new-tariffs-274221125815",
-    "summary": "The White House is calling the controversial detonation of old explosives in Iowa a success, saying there is no health impact. This comes as the Trump administration reignites fears over a new trade war, proposing sweeping tariffs targeting 11 countries, the European Union and China.",
-    "published": "2026-11-26T12:33:42+00:00",
-    "id": "334edb041031",
-    "basis": "summary",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": -15,
-    "spin": 20,
-    "leanWhy": "Only a headline and feed summary were available. Words like \"controversial\" and \"reignites fears over a new trade war\" and \"sweeping tariffs\" lean mildly critical of the administration, and the White House's claim of \"no health impact\" is given only as its own assertion, with no other sources quoted.",
-    "signals": [
-      {
-        "type": "Loaded language",
-        "quote": "reignites fears over a new trade war",
-        "why": "Presents the tariffs through the frame of alarm and escalation rather than neutrally."
-      },
-      {
-        "type": "Framing",
-        "quote": "controversial detonation of old explosives",
-        "why": "Labels the event controversial without saying who objects or why."
-      },
-      {
-        "type": "Loaded language",
-        "quote": "sweeping tariffs",
-        "why": "Intensifier that emphasizes breadth and implies overreach."
-      }
-    ],
-    "confidence": "low",
-    "storyChoice": "left",
-    "cluster": "334edb041031",
-    "coverage": 1
-  },
-  {
-    "outlet": "NPR",
-    "title": "Storms disrupt Thanksgiving travel. And, FCC violated ABC's free speech, judge says",
-    "link": "https://www.npr.org/2026/11/26/g-s1-155950/up-first-newsletter-thanksgiving-weather-travel-trump-tariffs-iowa-detonation-fcc-free-speech",
-    "summary": "The East Coast's weather is a major concern this holiday, as it could lead to coastal flooding. And, the judge says the FCC can't punish ABC for satire Trump doesn't like.",
-    "published": "2026-11-26T12:24:29+00:00",
-    "id": "88edb547882a",
-    "basis": "summary",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": -15,
-    "spin": 15,
-    "leanWhy": "Only a headline and feed summary are available. The summary describes the ruling as the FCC being barred from punishing ABC for \"satire Trump doesn't like,\" which frames the case around Trump's personal displeasure and the free-speech violation. That framing leans slightly left.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "the judge says the FCC can't punish ABC for satire Trump doesn't like",
-        "why": "It casts the dispute as Trump's personal dislike of satire, not the regulatory grounds the FCC may have cited."
-      }
-    ],
-    "confidence": "low",
-    "storyChoice": "left",
-    "cluster": "88edb547882a",
-    "coverage": 1
-  },
-  {
-    "outlet": "Fox",
-    "title": "Secret Pentagon UFO hunt drew blueprints for hidden Nevada bunker to store ‘exotic’ materials",
-    "link": "https://www.foxnews.com/us/secret-pentagon-ufo-hunt-drew-blueprints-hidden-nevada-bunker-store-exotic-materials",
-    "summary": "Declassified Pentagon records reveal Bigelow Aerospace planned a secret underground vault in Nevada to store recovered UAP hardware and samples.",
-    "published": "2026-11-26T12:00:48+00:00",
-    "id": "77eae9bbace4",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 25,
-    "leanWhy": "The piece is a largely factual recap of declassified Pentagon records, with sensational, dramatic framing (\"fortress,\" \"not drawn from science fiction\") but no clear partisan argument. It does stress the Democratic senators behind the earmark and Bigelow's tie to Reid, a mild tilt, and it notes the release came from the Trump administration.",
-    "signals": [
-      {
-        "type": "Loaded language",
-        "quote": "The blueprint was not drawn from science fiction.",
-        "why": "Dramatic framing heightens intrigue beyond the documented plans, which were never built per the text."
-      },
-      {
-        "type": "Framing",
-        "quote": "founded by longtime Reid supporter Robert Bigelow",
-        "why": "Emphasizes the link between the sole bidder and a Democratic senator, implying favoritism without evidence in the excerpt."
-      },
-      {
-        "type": "Framing",
-        "quote": "Behind closed doors, however, contractor Bigelow Aerospace Advanced Space Studies (BAASS) was preparing",
-        "why": "Secrecy-laden narrative framing pushes a conspiratorial tone."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "right",
-    "cluster": "77eae9bbace4",
-    "coverage": 1
-  },
-  {
-    "outlet": "The Guardian",
-    "title": "Suit alleges Louisiana land deal between SpaceX and ExxonMobil violates open meetings law",
-    "link": "https://www.theguardian.com/us-news/2026/nov/26/louisiana-spacex-exxonmobil-land-deal-lawsuit",
-    "summary": "Suit says parish board was manipulated to allow deal to go through and settlement agreement hidden from public After ending a lawsuit over ExxonMobil ’s damage to wetlands, Louisiana officials moved quickly to approve a deal giving SpaceX access to 125,000 acres (50,600 hectares) of marsh formerly owned by the oil…",
-    "published": "2026-11-26T12:00:33+00:00",
-    "id": "cacc672b402e",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": -30,
-    "spin": 30,
-    "leanWhy": "The piece reports a lawsuit and includes a brief denial from the parish's lawyer, but the sourcing is mostly plaintiff-side voices and an energy-advocacy group that frame the deal as corporate subsidies and harm to wetlands. The anti-corporate, transparency and environmental framing dominates, with no supporters of the deal quoted.",
-    "signals": [
-      {
-        "type": "Source selection",
-        "quote": "We’re helping two of the biggest corporations in the world to make even more money than they’re already making,",
-        "why": "An advocacy group's anti-corporate framing is given prominent space without a pro-deal voice in response."
-      },
-      {
-        "type": "Framing",
-        "quote": "letting out-of-state corporations take our resources and hurt our citizens",
-        "why": "The plaintiff's attorney's charged framing is quoted without counterweight beyond a single denial."
-      },
-      {
-        "type": "Framing",
-        "quote": "record $27.5bn tax incentive package",
-        "why": "Emphasizes the size of the subsidy and sets a critical tone for the deal."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "left",
-    "cluster": "cacc672b402e",
     "coverage": 1
   }
 ]
