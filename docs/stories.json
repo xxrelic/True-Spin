@@ -1,6 +1,904 @@
 [
   {
     "outlet": "Fox",
+    "title": "Flock Safety slashes 28% of workforce as backlash against surveillance cameras mounts",
+    "link": "https://www.foxnews.com/politics/flock-safety-slashes-28-percent-workforce-backlash-surveillance-cameras-mounts",
+    "summary": "Flock Safety is slashing 28% of its workforce while doubling down on drones, its fastest-growing product line, even as some cities move to sever ties.",
+    "published": "2026-12-03T02:22:28+00:00",
+    "id": "a292613e1a7f",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 12,
+    "leanWhy": "The story is mostly straight business and policy reporting. It frames surveillance as a bipartisan privacy concern (the theme of privacy and surveillance), quoting Republicans and Sanders and giving the company's defense and its new privacy measures. The emphasis on backlash and the privacy-abuse examples is a mild tilt against the company, but not toward either party.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "capping a turbulent year for the surveillance technology giant",
+        "why": "The framing stresses the company's troubles and the backlash, which mildly colors the layoff news."
+      },
+      {
+        "type": "Source selection",
+        "quote": "Rep. Greg Steube, R-Fla., invoked George Orwell's dystopian novel \"1984\"",
+        "why": "The piece uses vivid critic imagery and an officer-misuse example, though it balances them with company statements."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "neither",
+    "cluster": "a292613e1a7f",
+    "coverage": 2
+  },
+  {
+    "outlet": "Washington Examiner",
+    "title": "Pentagon delays DC helicopter flights amid FAA safety standoff",
+    "link": "https://www.washingtonexaminer.com/policy/defense/4805462/pentagon-delay-dc-helicopter-flights-faa/",
+    "summary": "The U.S. Army will not resume helicopter training flights near Ronald Reagan Washington National Airport this month, backing down from a proposed December restart following backlash from federal aviation regulators and lawmakers.",
+    "published": "2026-12-03T02:22:11+00:00",
+    "id": "69ff59ebf39e",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 8,
+    "leanWhy": "The excerpt is a short, factual report of the Army delaying helicopter flights. It attributes the new timeline to Sen. Moran and the Army, and it has no loaded language or partisan framing. Only the opening is available, so the read is limited.",
+    "signals": [],
+    "confidence": "medium",
+    "storyChoice": "neither",
+    "cluster": "69ff59ebf39e",
+    "coverage": 1
+  },
+  {
+    "outlet": "Fox",
+    "title": "Lawmaker compares Ilhan Omar raid to Nvidia probe, accuses White House of 'interference'",
+    "link": "https://www.foxnews.com/politics/lawmaker-compares-ilhan-omar-raid-nvidia-probe-accuses-white-house-interference",
+    "summary": "House Republican chairmen questioned Nvidia's AI chip safeguards after seven hours of closed-door testimony, as Democrats pledge new subpoenas.",
+    "published": "2026-12-03T02:19:58+00:00",
+    "id": "336acc012c1b",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": -22,
+    "spin": 25,
+    "leanWhy": "The headline and the lead quote centre Democratic Rep. Meeks's accusations of White House \"interference\". Meeks gets the longest and most vivid quotations, including the line \"America's national security is now for sale\", and none of it is challenged. Republican chairmen are quoted too, but on Nvidia's safeguards, and there is no White House or Trump-side response to Meeks's claims.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "accuses White House of 'interference'",
+        "why": "The headline leads with the Democratic accusation and the Omar comparison rather than the Republican chairmen's Nvidia concerns."
+      },
+      {
+        "type": "Loaded language",
+        "quote": "He tore into the Trump administration's recent handling",
+        "why": "Combative phrasing gives drama to Meeks's attack."
+      },
+      {
+        "type": "Source selection",
+        "quote": "\"To Trump, America's national security is now for sale,\"",
+        "why": "A sharp partisan charge is quoted at length with no White House reply in the excerpt."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "left",
+    "cluster": "cf99c85c88e2",
+    "coverage": 7
+  },
+  {
+    "outlet": "Fox",
+    "title": "Mike Johnson takes jab at protesters who heckled him during US Capitol Christmas tree lighting",
+    "link": "https://www.foxnews.com/politics/mike-johnson-takes-jab-protesters-heckled-us-capitol-christmas-tree-lighting",
+    "summary": "House Speaker Mike Johnson jabbed at protesters' Christmas spirit when they interrupted the Capitol Christmas tree lighting, shouting about Iran.",
+    "published": "2026-12-03T02:18:12+00:00",
+    "id": "169b4770cdd0",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 15,
+    "spin": 12,
+    "leanWhy": "The piece is mostly a factual recap of the ceremony, but the headline and summary lead with Johnson's jab at the protesters and frame them as lacking Christmas spirit. Only Johnson is quoted. The protesters' \"no more war\" message gets one line and no elaboration, which mildly favors the Speaker.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "jabbed at protesters' Christmas spirit",
+        "why": "The summary adopts the Speaker's framing of the protesters as lacking Christmas spirit rather than centering their anti-war message."
+      },
+      {
+        "type": "Source selection",
+        "quote": "Johnson drew laughs from the crowd when he brought up free speech later in his remarks.",
+        "why": "It highlights the crowd's friendly reaction to the Speaker and includes no protester voice or explanation of their Iran concerns."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "right",
+    "cluster": "169b4770cdd0",
+    "coverage": 1
+  },
+  {
+    "outlet": "CBS News",
+    "title": "Read Nvidia CEO Jensen Huang's opening statement to the Senate tomorrow",
+    "link": "https://www.cbsnews.com/news/nvidia-ceo-jensen-huang-opening-statement-senate-banking-committee/",
+    "summary": "Nvidia CEO Jensen Huang is planning to tell senators Thursday that the firm didn't knowingly sell advanced AI chips to any companies that diverted them to China, while vowing to \"get to the bottom of\" the scandal.",
+    "published": "2026-12-03T02:15:24+00:00",
+    "id": "f6a9dc2ddd4f",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 10,
+    "leanWhy": "The piece is mostly a straight recap of prepared testimony, with the CEO's statement reproduced at length and a Republican committee chair's criticism of the earlier House testimony included for balance. Slight tilt comes from the \"scandal\" framing and the quoted \"willful blindness\" criticism, offset by the long uninterrupted CEO statement.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "the scandal that has shaken one of the world's most valuable companies",
+        "why": "Characterizes the matter as a scandal in the outlet's own voice, which sets a negative frame."
+      },
+      {
+        "type": "Source selection",
+        "quote": "Huang exhibited \"willful blindness\" about national security",
+        "why": "Critical lawmaker is quoted, while no defender of Huang's testimony is given."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "neither",
+    "cluster": "cf99c85c88e2",
+    "coverage": 7
+  },
+  {
+    "outlet": "NBC News",
+    "title": "Alleged Chinese asset Alice Huang asked Jensen Huang for a job, lawmaker says",
+    "link": "https://www.nbcnews.com/video/alleged-chinese-asset-alice-huang-asked-jensen-huang-for-a-job-lawmaker-says-274553413915",
+    "summary": "Rep. Gregory Meeks, D-N.Y., says that Nvidia general counsel Tim Teter shared during his testimony that alleged Chinese asset Alice Huang asked Jensen Huang for a job.",
+    "published": "2026-12-03T02:11:40+00:00",
+    "id": "ed84a9e2700e",
+    "basis": "summary",
+    "political": true,
+    "scorable": false,
+    "opinion": false,
+    "lean": null,
+    "spin": null,
+    "signals": [],
+    "leanWhy": "Not enough text was available to judge slant fairly.",
+    "confidence": "low",
+    "cluster": "cf99c85c88e2",
+    "coverage": 7
+  },
+  {
+    "outlet": "Washington Examiner",
+    "title": "Trump clears Syria to receive US military aid in latest thaw after Assad regime’s fall",
+    "link": "https://www.washingtonexaminer.com/policy/foreign-policy/4821160/trump-syria-military-aid/",
+    "summary": "President Donald Trump views Syria as an eligible candidate to receive military assistance from the United States, signaling that Washington remains serious about thawing tensions between the two countries.",
+    "published": "2026-12-03T01:59:41+00:00",
+    "id": "30ecb281bb47",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 8,
+    "leanWhy": "The excerpt is short, straight news reporting. It states the policy shift and gives background on Assad's fall and al Sharaa's past, with no loaded evaluation of Trump's decision and no sources from either side.",
+    "signals": [],
+    "confidence": "medium",
+    "storyChoice": "neither",
+    "cluster": "30ecb281bb47",
+    "coverage": 1
+  },
+  {
+    "outlet": "CBS News",
+    "title": "Fort Hood shooter's execution by firing squad can move forward, court rules",
+    "link": "https://www.cbsnews.com/video/fort-hood-shooters-execution-firing-squad-can-move-forward-court-rules/",
+    "summary": "A federal appeals court cleared the way for Fort Hood shooter Nidal Hasan to be executed by firing squad as early as Thursday. Hasan killed 13 people, including a dozen fellow U.S. soldiers, in 2009. Nancy Cordes reports.",
+    "published": "2026-12-03T01:56:35+00:00",
+    "id": "992279cf883d",
+    "basis": "summary",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 5,
+    "leanWhy": "Only a headline and short feed summary were available. They state the court ruling and the basic facts of the 2009 attack in neutral, wire-style language, with no loaded wording or sourcing to show a tilt.",
+    "signals": [],
+    "confidence": "medium",
+    "storyChoice": "neither",
+    "cluster": "992279cf883d",
+    "coverage": 3
+  },
+  {
+    "outlet": "Fox",
+    "title": "Mamdani touts crime progress in response to brutal NYC subway beating that left chef on life support",
+    "link": "https://www.foxnews.com/politics/mamdani-touts-crime-progress-response-brutal-nyc-subway-beating-left-chef-life-support",
+    "summary": "New York City Mayor Zohran Mamdani broke his silence on the Thanksgiving Eve subway beating that left Brooklyn chef Jie Cai Liang on life support.",
+    "published": "2026-12-03T01:51:05+00:00",
+    "id": "f92eb550f23e",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 22,
+    "spin": 25,
+    "leanWhy": "The headline and lead frame the mayor's statement as \"touting crime progress\" and \"delayed\", implying he is deflecting from a violent attack. The body quotes him fully and gives mostly factual case details, with no critics or outside voices, so the tilt is modest.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "Mamdani touts crime progress in response to brutal NYC subway beating",
+        "why": "The word 'touts' casts his remarks as self-congratulation in response to a violent attack, which is less neutral than a plain description of his statement."
+      },
+      {
+        "type": "Framing",
+        "quote": "The mayor's delayed statement came the same day",
+        "why": "It stresses the timing of the statement as a delay, which hints at slow or reluctant leadership."
+      },
+      {
+        "type": "Headline mismatch",
+        "quote": "broke his silence",
+        "why": "The feed summary describes the mayor as having been silent, which implies fault in a way the quoted statement does not."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "right",
+    "cluster": "f92eb550f23e",
+    "coverage": 1
+  },
+  {
+    "outlet": "Daily Caller",
+    "title": "‘Nothing To Hide’: Lutnick Agrees To Public Hearing After Threat From GOP Senator",
+    "link": "https://dailycaller.com/2026/12/02/howard-lutnick-senate-hearing-nvidia-chips-tim-scott",
+    "summary": "‘You guys want a public hearing?’",
+    "published": "2026-12-03T01:48:56+00:00",
+    "id": "83006befe87e",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": -15,
+    "spin": 22,
+    "leanWhy": "The piece is mostly sourced, attributed reporting, but it frames Lutnick as \"backing down only after\" a threat and stacks up critical voices, including Republicans, Bessent and House Democrats' conflict-of-interest probe. Lutnick's own defense is limited to his post and a spokesperson, which gives a mild tilt against the administration.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "backing down only after a Republican senator vowed to drag him there",
+        "why": "Casts Lutnick's agreement as a forced retreat, though the article also says he signaled no problem with appearing."
+      },
+      {
+        "type": "Loaded language",
+        "quote": "\"troubling and potentially telling.\"",
+        "why": "Repeats an accusatory insinuation from Scott without any counterweight beyond Lutnick's post."
+      },
+      {
+        "type": "Source selection",
+        "quote": "House Democrats are separately examining whether Cantor Fitzgerald",
+        "why": "Closes on a conflict-of-interest angle from Democrats, hinting at impropriety without a response from Lutnick."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "left",
+    "cluster": "83006befe87e",
+    "coverage": 3
+  },
+  {
+    "outlet": "Washington Examiner",
+    "title": "Former Iowa Democrat launches bid for state House seat won by candidate who exited race",
+    "link": "https://www.washingtonexaminer.com/news/campaigns/state/4820381/iowa-mcconkey-bid-state-house-seat-armstrong-exit/",
+    "summary": "A former Democratic state lawmaker is running for the Iowa House seat won last month by a candidate who exited the race before Election Day and then resigned before taking office. Charlie McConkey, who served in the Iowa House from 2015 to 2023, said Monday that he is running for House District 20, which covers […]",
+    "published": "2026-12-03T01:45:21+00:00",
+    "id": "f7bf9122e4b5",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 3,
+    "leanWhy": "The excerpt is a short, factual report on a candidate entering a special election race, with neutral wording and no evaluative language. It gives limited context about why the winner exited, but the excerpt is brief and shows no clear tilt.",
+    "signals": [],
+    "confidence": "medium",
+    "storyChoice": "neither",
+    "cluster": "f7bf9122e4b5",
+    "coverage": 1
+  },
+  {
+    "outlet": "The Guardian",
+    "title": "US lawmakers say Nvidia’s top lawyer ‘absolutely’ contradicted Huang in closed-door testimony",
+    "link": "https://www.theguardian.com/technology/2026/dec/02/nvidia-tim-teter-jenson-huang",
+    "summary": "Tim Teter reportedly was forthright with answers that at times differed from Jensen Huang’s testimony a day earlier US lawmakers said Wednesday that Nvidia’s top lawyer, ⁠Tim Teter, was forthright ⁠in ​answering their questions and at some points contradicted his boss Jensen Huang’s answers from a day earlier.",
+    "published": "2026-12-03T01:38:26+00:00",
+    "id": "cf99c85c88e2",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 15,
+    "leanWhy": "This is mostly a straight recap of congressional testimony, with quotes from Republican chairs Mast and Moolenaar. Moolenaar's criticism of Teter gets space, which balances Mast's praise. The headline stresses the contradiction of Huang a little more than the mixed picture in the text.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "making it harder for lawmakers to get to the bottom of how much the company knew",
+        "why": "This is the outlet's own gloss on the testimony, and it is mildly interpretive."
+      },
+      {
+        "type": "Headline mismatch",
+        "quote": "‘absolutely’ contradicted Huang",
+        "why": "The headline leads with the most dramatic quote, while the text also includes a lawmaker faulting Teter's answers."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "neither",
+    "cluster": "cf99c85c88e2",
+    "coverage": 7
+  },
+  {
+    "outlet": "CBS News",
+    "title": "Nvidia lawyer contradicted Huang in interview, GOP chairman says",
+    "link": "https://www.cbsnews.com/news/nvidia-lawyer-tim-teter-contradicted-jensen-huang-interview/",
+    "summary": "House Foreign Affairs Committee chairman Brian Mast said Nvidia general counsel Tim Teter was \"beyond forthright\" in his interview.",
+    "published": "2026-12-03T01:31:42+00:00",
+    "id": "5be34a994779",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 15,
+    "leanWhy": "This is a straight news account of a congressional inquiry, with Republican chairmen, a Democratic ranking member and an Nvidia spokesperson all quoted. The headline and the dominance of Mast and Moolenaar's characterizations give a slight tilt toward the committee's skeptical framing, but the piece is not partisan.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "Nvidia lawyer contradicted Huang in interview, GOP chairman says",
+        "why": "The headline leads with the chairman's characterization of the testimony, though it is attributed."
+      },
+      {
+        "type": "Source selection",
+        "quote": "which Mast and Moolenaar found hard to believe",
+        "why": "The committee leaders' skepticism is stressed, while the company response comes late in the excerpt."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "neither",
+    "cluster": "cf99c85c88e2",
+    "coverage": 7
+  },
+  {
+    "outlet": "Fox",
+    "title": "‘Blackmail' threat: Lawmakers urge US preparedness for Huang-like scandals amid mounting security concerns",
+    "link": "https://www.foxnews.com/politics/blackmail-threat-lawmakers-urge-us-preparedness-huang-like-scandals-amid-mounting-security-concerns",
+    "summary": "Lawmakers say Nvidia CEO Jensen Huang received no counterintelligence training before trips to China, raising alarms over CCP espionage threats.",
+    "published": "2026-12-03T01:30:22+00:00",
+    "id": "50d3af458b9a",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 30,
+    "spin": 40,
+    "leanWhy": "The piece relies almost entirely on Republican lawmakers and a security-firm CEO who all push a hawkish anti-CCP, corporate-responsibility frame, with no Nvidia response or dissenting voice in the excerpt. Lawmakers' \"shocked\" and \"willful blindness\" characterizations are presented as the story's framing, and the headline's \"Huang-like scandals\" treats the scandal as established.",
+    "signals": [
+      {
+        "type": "Source selection",
+        "quote": "Lucci said in a statement to Fox News Digital",
+        "why": "The outside expert, who runs a security firm, gives one-sided hawkish commentary, and no Nvidia or Democratic voice appears in the excerpt."
+      },
+      {
+        "type": "Loaded language",
+        "quote": "there is a willful blindness to the crossroads of national security and his chips",
+        "why": "A strong accusatory characterization is given prominent space with no rebuttal."
+      },
+      {
+        "type": "Framing",
+        "quote": "shocked by his apparent lack of precautions against espionage",
+        "why": "The lede adopts the lawmakers' alarmed stance as the narrative frame."
+      },
+      {
+        "type": "Framing",
+        "quote": "a trillion-dollar hit to their market cap, a 10,000x return",
+        "why": "A speculative claim by an interested security-firm CEO is presented without challenge."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "right",
+    "cluster": "cf99c85c88e2",
+    "coverage": 7
+  },
+  {
+    "outlet": "Axios",
+    "title": "Exclusive: Top Republican alleges larger Nvidia China scandal",
+    "link": "https://www.axios.com/2026/12/03/brian-mast-huang-nvidia-scandal-larger",
+    "summary": "The Nvidia scandal is much larger and deeper than CEO Jensen Huang's affair — and reaches into the Trump administration, House Foreign Affairs Committee chair Brian Mast told Axios. Why it matters: Mast said Huang's ties to China extend to years-long involvement in compute projects linked to the communist regime.",
+    "published": "2026-12-03T01:28:59+00:00",
+    "id": "df69393740da",
+    "basis": "summary",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 25,
+    "leanWhy": "Only the headline and feed summary were available. The piece is built on a single exclusive allegation from a Republican committee chair about Nvidia and China ties that reach into the Trump administration. It is attributed to Mast and framed as an allegation, but the summary repeats his \"much larger and deeper\" claim without any response. The topic cuts across party lines (anti-Big Tech, China hawkishness).",
+    "signals": [
+      {
+        "type": "Source selection",
+        "quote": "Mast said Huang's ties to China extend to years-long involvement in compute projects linked to the communist regime.",
+        "why": "The summary relies on one source's allegations with no response from Nvidia or the administration."
+      },
+      {
+        "type": "Framing",
+        "quote": "The Nvidia scandal is much larger and deeper than CEO Jensen Huang's affair",
+        "why": "It presents the 'scandal' framing in the outlet's own voice, though it is attributed to Mast."
+      }
+    ],
+    "confidence": "low",
+    "storyChoice": "left",
+    "cluster": "cf99c85c88e2",
+    "coverage": 7
+  },
+  {
+    "outlet": "Fox",
+    "title": "Ilhan Omar pushes back on calling Warren Buffett an American icon a day after his death",
+    "link": "https://www.foxnews.com/politics/ilhan-omar-pushes-back-calling-warren-buffett-american-icon-day-after-death",
+    "summary": "Ilhan Omar questioned whether Warren Buffett was an American icon after tributes highlighted his $75 billion in philanthrophy and Berkshire Hathaway legacy.",
+    "published": "2026-12-03T01:19:01+00:00",
+    "id": "5d2adbae511a",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 22,
+    "spin": 30,
+    "leanWhy": "The piece is mostly a factual recap with direct quotes, and it includes Omar's fuller remarks and her naturalization date. But the headline and framing (\"drew backlash,\" \"pushes back\") stress a controversy over a progressive Democrat's comments, and the critics quoted are almost all conservatives. The sentence \"Omar is under federal investigation on allegations of immigration fraud and finances\" adds damaging context that has no link to the Buffett remarks.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "drew backlash Wednesday after questioning whether Warren Buffett was an American icon",
+        "why": "The story leads with the backlash and presents a mild, hedged remark as a controversy."
+      },
+      {
+        "type": "Omission",
+        "quote": "Omar is under federal investigation on allegations of immigration fraud and finances.",
+        "why": "This is unrelated to the Buffett remarks, and the text gives no sourcing or detail on it, so it reads as a swipe at her credibility."
+      },
+      {
+        "type": "Source selection",
+        "quote": "Conservative commentator Benny Johnson also questioned Omar’s citizenship",
+        "why": "The reaction comes from right-leaning figures and accounts, with no Democratic or other defenders of Omar quoted."
+      },
+      {
+        "type": "Framing",
+        "quote": "Omar pushes back on calling Warren Buffett an American icon a day after his death",
+        "why": "The timing emphasis casts her comments as insensitive, even though she also said his success should inspire people."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "right",
+    "cluster": "5d2adbae511a",
+    "coverage": 1
+  },
+  {
+    "outlet": "Washington Examiner",
+    "title": "Sanders declares AI a ‘national emergency’ in social media screed",
+    "link": "https://www.washingtonexaminer.com/news/senate/4821079/bernie-sanders-artificial-intelligence-national-emergency/",
+    "summary": "Sen. Bernie Sanders (I-VT) on Wednesday claimed artificial intelligence is a “national emergency” in a lengthy statement posted to social media, as debate grows over what role the government should play in the rapidly developing technology.",
+    "published": "2026-12-03T01:18:52+00:00",
+    "id": "7217625bb7d7",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 22,
+    "spin": 30,
+    "leanWhy": "The headline and opening use dismissive wording (\"screed\", \"claimed\", \"The socialist senator\") that casts Sanders as shrill and labels him ideologically, which mildly favors a right-leaning frame. The excerpt is short and mostly describes his statement, so the tilt rests on word choice, and no opposing voices appear in this opening.",
+    "signals": [
+      {
+        "type": "Loaded language",
+        "quote": "social media screed",
+        "why": "\"Screed\" is a pejorative term for a long, ranting piece, and it belittles the statement."
+      },
+      {
+        "type": "Framing",
+        "quote": "The socialist senator, long known for his skepticism of AI",
+        "why": "Labeling him by ideology, when his party label was already given, frames the warning as partisan or predictable."
+      },
+      {
+        "type": "Loaded language",
+        "quote": "claimed artificial intelligence is a “national emergency”",
+        "why": "\"Claimed\" in place of \"said\" or \"argued\" adds a faint tone of doubt."
+      },
+      {
+        "type": "Loaded language",
+        "quote": "an essay that slammed critics",
+        "why": "\"Slammed\" is sensational wording that makes the essay sound combative."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "neither",
+    "cluster": "7217625bb7d7",
+    "coverage": 3
+  },
+  {
+    "outlet": "Daily Caller",
+    "title": "History Rhymes? Democrats Sound Awfully Like Nancy Pelosi During Her 2006 Iraq War About-Face",
+    "link": "https://dailycaller.com/2026/12/02/iran-war-democrats-chuck-schumer-government-funding-deadline-nancy-pelosi-iraq-war-rhetoric",
+    "summary": "“Our troops are in harm’s way”",
+    "published": "2026-12-03T01:18:36+00:00",
+    "id": "d871fd878fe2",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 22,
+    "spin": 35,
+    "leanWhy": "The headline frames Democrats' push to cut war funding as a repeat of Pelosi's 2006 \"about-face\" and quotes \"Our troops are in harm's way\", which hints at hypocrisy or political opportunism. The excerpt itself is mostly a factual description of the funding proposal, but \"hardball route\" and \"finally bring the deadlocked conflict to an end\" give it a slightly horse-race tone, and only Democrats appear in it.",
+    "signals": [
+      {
+        "type": "Headline mismatch",
+        "quote": "History Rhymes? Democrats Sound Awfully Like Nancy Pelosi During Her 2006 Iraq War About-Face",
+        "why": "The headline sets up a hypocrisy or flip-flop comparison that the excerpted facts do not establish."
+      },
+      {
+        "type": "Loaded language",
+        "quote": "Democrats are willing to go the hardball route",
+        "why": "This describes the funding strategy as a tactical power play rather than a policy position."
+      },
+      {
+        "type": "Source selection",
+        "quote": "“Our troops are in harm’s way”",
+        "why": "The summary quote leans on a pro-troop framing that is commonly used against war-funding cutoffs."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "right",
+    "cluster": "d871fd878fe2",
+    "coverage": 1
+  },
+  {
+    "outlet": "Washington Examiner",
+    "title": "House Intelligence chairman requests classified hearing with Nvidia CEO Jensen Huang",
+    "link": "https://www.washingtonexaminer.com/news/house/4821080/intelligence-chairman-requests-classified-hearing-jensen-huang/",
+    "summary": "House Intelligence Committee Chairman Rick Crawford (R-AR) has requested Nvidia CEO Jensen Huang appear before the committee for a closed-door session next week. The chairman sent a letter to Huang on Wednesday, requesting he appear on Dec.",
+    "published": "2026-12-03T01:08:08+00:00",
+    "id": "6a01ea6b497d",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 5,
+    "leanWhy": "The excerpt is a short, factual recap of a congressional letter, with the chairman's stated purposes quoted and attributed. It has no evaluative language and no opposing voices, but it is a routine oversight item and doesn't push a conclusion.",
+    "signals": [],
+    "confidence": "medium",
+    "storyChoice": "neither",
+    "cluster": "cf99c85c88e2",
+    "coverage": 7
+  },
+  {
+    "outlet": "CBS News",
+    "title": "Shrinking of diplomatic ranks has weakened U.S. influence, report says",
+    "link": "https://www.cbsnews.com/news/shrinking-diplomatic-ranks-weakened-us-overseas-influence-report-state-department/",
+    "summary": "The ranks of the Senior Foreign Service, the diplomatic equivalent of military generals, have shrunk by roughly 40% since January 2025, falling from approximately 1,200 to 725 in October 2026.",
+    "published": "2026-12-03T01:02:00+00:00",
+    "id": "ed97680a360e",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": -20,
+    "spin": 22,
+    "leanWhy": "The headline and lead adopt the union report's conclusion that influence has weakened as the article's own voice, and most of the data comes from the diplomats' union. The State Department's rebuttals are included with direct quotes, which limits the tilt.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "has weakened America's influence overseas, according to a new report",
+        "why": "The lead states the report's contested conclusion as the main frame, and the attribution comes only after the claim."
+      },
+      {
+        "type": "Source selection",
+        "quote": "America's diplomatic corps is in duress and is in a situation that it has never found itself in before",
+        "why": "The most dramatic quote comes from the union president, an interested party, and it is given prominent placement."
+      },
+      {
+        "type": "Framing",
+        "quote": "opportunities for China and Russia to expand their influence",
+        "why": "The excerpt stresses survey findings about rivals gaining ground, while the State Department's counterpoints are more general."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "left",
+    "cluster": "ed97680a360e",
+    "coverage": 1
+  },
+  {
+    "outlet": "The Guardian",
+    "title": "Watchdog finds ICE training ‘ineffective’ after sharp cuts for hiring spree",
+    "link": "https://www.theguardian.com/us-news/2026/dec/02/ice-watchdog-training-hiring",
+    "summary": "Inspector general for homeland security says officers got up to 45% less in-person basic training before deploying The Department of Homeland Security moved too quickly to hire and train deportation officers after Donald Trump returned to the White House last year, jettisoning longtime training safeguards to achieve…",
+    "published": "2026-12-03T00:49:03+00:00",
+    "id": "44d59cfe1947",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": -30,
+    "spin": 30,
+    "leanWhy": "The report itself is an official watchdog finding, and the piece quotes it directly. However, the framing adds loaded characterizations (\"withering rebuke\") and context that stacks critical incidents (deaths in Minneapolis, pepper spray at a supermarket) and political blowback, with no administration or DHS response in the excerpt.",
+    "signals": [
+      {
+        "type": "Loaded language",
+        "quote": "a withering rebuke of a key component of the president’s pledges of mass deportation",
+        "why": "Editorial characterization of the report that amplifies its severity beyond the quoted findings."
+      },
+      {
+        "type": "Framing",
+        "quote": "from wrestling people to the ground on an airport jet bridge to firing pepper spray at a man at a supermarket",
+        "why": "Adds vivid enforcement incidents not related to the training report, tying it to a broader critical narrative."
+      },
+      {
+        "type": "Omission",
+        "quote": "as Trump followed through on promises of mass deportations that helped him win back the White House in 2024 but also helped fuel the political blowback",
+        "why": "Dwells on political backlash while the excerpt gives no DHS or ICE response to the findings."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "left",
+    "cluster": "44d59cfe1947",
+    "coverage": 1
+  },
+  {
+    "outlet": "Axios",
+    "title": "How Lutnick went from \"no\" to \"LFG\" on Jensen Huang testimony",
+    "link": "https://www.axios.com/2026/12/03/lutnick-senate-testimony-nvidia",
+    "summary": "It took multiple direct conversations, subpoena threats and a call to the White House to convince Commerce Secretary Howard Lutnick to testify publicly before the Senate, Axios has learned. Why it matters: It's the latest sign of Republican divide over the administration's handling of Nvidia CEO Jensen Huang .",
+    "published": "2026-12-03T00:45:11+00:00",
+    "id": "7167dfdf5a5f",
+    "basis": "summary",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 15,
+    "leanWhy": "Only a headline and feed summary were available. The piece reports on a Republican-internal dispute over the administration's handling of Nvidia's CEO, with a casual headline tone (\"LFG\") but no clear partisan framing.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "It's the latest sign of Republican divide over the administration's handling of Nvidia CEO Jensen Huang",
+        "why": "Emphasizes intra-GOP discord and pressure on the administration, a mildly unflattering frame for the right."
+      }
+    ],
+    "confidence": "low",
+    "storyChoice": "left",
+    "cluster": "83006befe87e",
+    "coverage": 3
+  },
+  {
+    "outlet": "NBC News",
+    "title": "Joe Rogan says he no longer wants to have politicians on his podcast",
+    "link": "https://www.nbcnews.com/video/joe-rogan-says-he-no-longer-wants-to-have-politicians-on-his-podcast-274547269841",
+    "summary": "After years of political endorsements and conversations with candidates on his podcast, Joe Rogan now says he no longer wants to talk about politics on his show. The comments come as what he calls the “podcast bros” seem to be losing influence with some young men. NBC News’ Jon Allen reports.",
+    "published": "2026-12-03T00:23:50+00:00",
+    "id": "fe40fb980538",
+    "basis": "summary",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 15,
+    "leanWhy": "Only a headline and short feed summary are available, so this is a low-confidence read. The wording is mostly neutral, but the framing that \"podcast bros\" are \"losing influence with some young men\" mildly implies a decline in right-leaning media influence.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "\"podcast bros\" seem to be losing influence with some young men",
+        "why": "Presents a trend of waning influence, a narrative that is mildly favorable to the left, with no evidence given in the blurb."
+      }
+    ],
+    "confidence": "low",
+    "storyChoice": "left",
+    "cluster": "fe40fb980538",
+    "coverage": 1
+  },
+  {
+    "outlet": "NBC News",
+    "title": "Major new school lunch changes",
+    "link": "https://www.nbcnews.com/nightly-news/video/major-new-school-lunch-changes-274545733617",
+    "summary": "The Trump administration proposed changes to school meal requirements. The plan recommends more protein and less sugar. NBC News’ Anne Thompson has the story.",
+    "published": "2026-12-03T00:18:54+00:00",
+    "id": "f5123d75cc9e",
+    "basis": "summary",
+    "political": true,
+    "scorable": false,
+    "opinion": false,
+    "lean": null,
+    "spin": null,
+    "signals": [],
+    "leanWhy": "Not enough text was available to judge slant fairly.",
+    "confidence": "low",
+    "cluster": "2f37074f74df",
+    "coverage": 3
+  },
+  {
+    "outlet": "NBC News",
+    "title": "Jensen Huang makes surprise appearances",
+    "link": "https://www.nbcnews.com/nightly-news/video/jensen-huang-makes-surprise-appearances-274547269697",
+    "summary": "The day after his marathon testimony that led to bi-partisan criticism from lawmakers, the NVIDIA CEO was back on Capitol Hill today and also appeared unexpectedly at a company conference. NBC News’ Hallie Jackson reports.",
+    "published": "2026-12-03T00:15:04+00:00",
+    "id": "ceb9e909650d",
+    "basis": "summary",
+    "political": true,
+    "scorable": false,
+    "opinion": false,
+    "lean": null,
+    "spin": null,
+    "signals": [],
+    "leanWhy": "Not enough text was available to judge slant fairly.",
+    "confidence": "low",
+    "cluster": "cf99c85c88e2",
+    "coverage": 7
+  },
+  {
+    "outlet": "NPR",
+    "title": "In Supreme Court gun case arguments, no slam dunk for either side",
+    "link": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
+    "summary": "The Supreme Court heard arguments Tuesday in a case about whether states can ban AR-15-style weapons.",
+    "published": "2026-12-02T23:53:57+00:00",
+    "id": "00dbf0b055a8",
+    "basis": "summary",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 5,
+    "leanWhy": "Only a headline and a one-sentence feed summary are available. Both neutrally describe the arguments as not clearly favoring either side, with no loaded wording.",
+    "signals": [],
+    "confidence": "low",
+    "storyChoice": "neither",
+    "cluster": "00dbf0b055a8",
+    "coverage": 6
+  },
+  {
+    "outlet": "The Guardian",
+    "title": "‘Real food on children’s plates’: RFK Jr proposes new standards for US school lunches",
+    "link": "https://www.theguardian.com/us-news/2026/dec/02/rfk-jr-trump-school-meals-guidelines",
+    "summary": "Health secretary and USDA seek more protein, less sugar and fewer ultra-processed foods in overhaul of 9bn meals Donald Trump’s administration has proposed new nutritional standards for school meals that would encourage more protein, stricter limits on added sugar and fewer highly processed foods.",
+    "published": "2026-12-02T23:31:34+00:00",
+    "id": "2f37074f74df",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": -22,
+    "spin": 25,
+    "leanWhy": "The piece mostly relays the administration's announcement with official quotes, but it adds context that undercuts the policy: the MAHA movement \"faced a string of questions from health experts,\" and SNAP cuts have pushed millions off food stamps. No outside expert or critic is quoted on the proposal itself, and the closing paragraph carries the critical frame.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "Despite the push for healthier food options across American schools, Wednesday’s announcement comes amid declining enrollment",
+        "why": "Ends the article by juxtaposing the school-meal plan with SNAP cuts, which casts the initiative as hypocritical."
+      },
+      {
+        "type": "Loaded language",
+        "quote": "have pushed 5 million Americans off food stamps over the past year",
+        "why": "Causal 'pushed off' wording attributes the enrollment decline directly to administration policy."
+      },
+      {
+        "type": "Framing",
+        "quote": "which has otherwise faced a string of questions from health experts and controversies",
+        "why": "Adds a vague critical aside about MAHA without specific sourcing."
+      },
+      {
+        "type": "Source selection",
+        "quote": "The Guardian has contacted the School Nutrition Association for comment.",
+        "why": "Only administration officials are quoted on the proposal itself, so there is no independent reaction to the standards."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "neither",
+    "cluster": "2f37074f74df",
+    "coverage": 3
+  },
+  {
+    "outlet": "The Guardian",
+    "title": "‘Accountability is coming’: lawmakers and parents of Nolan Wells renew push for investigation into teen’s death",
+    "link": "https://www.theguardian.com/us-news/2026/dec/02/nolan-wells-death-mississippi",
+    "summary": "After Mississippi grand jury declined to bring charges, family and Congress members double down on fight “My son was found on property that belongs to the United States, and that makes his death the business of the United States,” said Elmore Wonsley, the father of Nolan Wells, during a press conference in Washington…",
+    "published": "2026-12-02T23:18:42+00:00",
+    "id": "e7fb2c205e6f",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": -22,
+    "spin": 22,
+    "leanWhy": "The piece mostly reports facts, including the grand jury's unanimous decision and the undetermined cause of death. But it leads with the family's and Black caucus's push, uses their quotes and the \"Accountability is coming\" headline, and gives no voice to the investigators or prosecutors who disagree. The framing around racial injustice and the independent autopsy favors the left-coded race and justice frame.",
+    "signals": [
+      {
+        "type": "Headline mismatch",
+        "quote": "‘Accountability is coming’",
+        "why": "The headline adopts an advocate's quote that implies wrongdoing, even though the grand jury declined charges and the cause of death is undetermined."
+      },
+      {
+        "type": "Source selection",
+        "quote": "represents social injustice, what it looks like in real time",
+        "why": "The mother's racial-injustice framing is quoted at length and no officials or prosecutors are quoted in response."
+      },
+      {
+        "type": "Framing",
+        "quote": "Wells, who was Black, and three friends, all of whom are white",
+        "why": "The racial contrast is stressed and then linked to a list of Black people killed by police brutality, which broadens the story into a systemic-racism narrative."
+      },
+      {
+        "type": "Emphasis",
+        "quote": "which appeared to suggest blunt force injuries to Wells’s head",
+        "why": "The family's independent autopsy is highlighted, while the state medical examiner's undetermined finding is treated as background."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "left",
+    "cluster": "e7fb2c205e6f",
+    "coverage": 1
+  },
+  {
+    "outlet": "Daily Caller",
+    "title": "California Files Lawsuit Claiming Kalshi ‘Aggressively’ Markets To Bettors As Young As 18",
+    "link": "https://dailycaller.com/2026/12/02/california-lawsuit-kalshi-sports-betting",
+    "summary": "It is illegal to sports bet in California",
+    "published": "2026-12-02T23:07:35+00:00",
+    "id": "ed36bbe8be09",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 12,
+    "leanWhy": "The piece is a mostly straightforward account of a state lawsuit. It gives Kalshi's counsel a direct quote on federal preemption, though Bonta's quotes take up more space and get the closing word. The regulation-versus-industry divide is not a clear left/right split.",
+    "signals": [
+      {
+        "type": "Source selection",
+        "quote": "“That fiction will be revealed as a fiction. And Kalshi and others involved in prediction markets can no longer try to disguise themselves",
+        "why": "The article ends on the Democratic attorney general's forceful framing, giving his side the last word."
+      },
+      {
+        "type": "Framing",
+        "quote": "Kalshi ‘Aggressively’ Markets To Bettors As Young As 18",
+        "why": "The headline adopts the plaintiff's charged characterization as its lead framing."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "neither",
+    "cluster": "ed36bbe8be09",
+    "coverage": 1
+  },
+  {
+    "outlet": "BBC",
+    "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+    "link": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
+    "summary": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional.",
+    "published": "2026-12-02T23:01:50+00:00",
+    "id": "d00fd762c525",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 10,
+    "leanWhy": "This is a mostly straight recap of oral arguments that gives both sides' lawyers and justices from both wings direct quotes. The headline and summary stress that the rifles were \"used in many mass shootings\", a mild emphasis that echoes the gun-control framing, but the body is balanced.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "assault-style rifles used in many mass shootings",
+        "why": "The headline attaches the mass-shooting association to the weapons, which echoes the gun-violence-prevention frame."
+      },
+      {
+        "type": "Framing",
+        "quote": "have, however, proven to be the weapon of choice in many recent mass shootings",
+        "why": "The narrator adds this context in its own voice rather than attributing it, though it sits within a passage describing the liberal justices' views."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "neither",
+    "cluster": "00dbf0b055a8",
+    "coverage": 6
+  },
+  {
+    "outlet": "Fox",
     "title": "EXCLUSIVE: ICE arrests nearly 139,000 illegal immigrants with DUI charges or convictions under President Trump",
     "link": "https://www.foxnews.com/politics/exclusive-ice-arrests-nearly-139000-illegal-immigrants-dui-charges-convictions-president-trump",
     "summary": "U.S. Immigration and Customs Enforcement has arrested nearly 139,000 illegal immigrants with DUI charges or convictions, a White House official says.",
@@ -73,8 +971,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "right",
-    "cluster": "39c1cd78e2ad",
-    "coverage": 2
+    "cluster": "992279cf883d",
+    "coverage": 3
   },
   {
     "outlet": "CBS News",
@@ -135,8 +1033,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "39c1cd78e2ad",
-    "coverage": 2
+    "cluster": "992279cf883d",
+    "coverage": 3
   },
   {
     "outlet": "NBC News",
@@ -155,8 +1053,8 @@
     "signals": [],
     "confidence": "high",
     "storyChoice": "neither",
-    "cluster": "39c1cd78e2ad",
-    "coverage": 2
+    "cluster": "992279cf883d",
+    "coverage": 3
   },
   {
     "outlet": "Washington Examiner",
@@ -175,7 +1073,7 @@
     "signals": [],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "e6f2ea3a63d1",
+    "cluster": "83006befe87e",
     "coverage": 3
   },
   {
@@ -325,7 +1223,7 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "197671abe9c4",
+    "cluster": "00dbf0b055a8",
     "coverage": 6
   },
   {
@@ -361,8 +1259,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "b0ba06346cc1",
-    "coverage": 6
+    "cluster": "cf99c85c88e2",
+    "coverage": 7
   },
   {
     "outlet": "NPR",
@@ -380,8 +1278,8 @@
     "signals": [],
     "leanWhy": "Not enough text was available to judge slant fairly.",
     "confidence": "low",
-    "cluster": "b0ba06346cc1",
-    "coverage": 6
+    "cluster": "cf99c85c88e2",
+    "coverage": 7
   },
   {
     "outlet": "Washington Examiner",
@@ -411,8 +1309,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "right",
-    "cluster": "4f0dda0115ae",
-    "coverage": 1
+    "cluster": "2f37074f74df",
+    "coverage": 3
   },
   {
     "outlet": "The Guardian",
@@ -478,8 +1376,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "38240364f61b",
-    "coverage": 1
+    "cluster": "a292613e1a7f",
+    "coverage": 2
   },
   {
     "outlet": "NBC News",
@@ -581,8 +1479,8 @@
     ],
     "confidence": "low",
     "storyChoice": "left",
-    "cluster": "b0ba06346cc1",
-    "coverage": 6
+    "cluster": "cf99c85c88e2",
+    "coverage": 7
   },
   {
     "outlet": "Fox",
@@ -617,8 +1515,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "b0ba06346cc1",
-    "coverage": 6
+    "cluster": "cf99c85c88e2",
+    "coverage": 7
   },
   {
     "outlet": "Axios",
@@ -690,7 +1588,7 @@
     "confidence": "medium",
     "storyChoice": "left",
     "cluster": "26408d80c5b6",
-    "coverage": 6
+    "coverage": 3
   },
   {
     "outlet": "The Guardian",
@@ -730,8 +1628,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "824a10657287",
-    "coverage": 2
+    "cluster": "7217625bb7d7",
+    "coverage": 3
   },
   {
     "outlet": "Daily Caller",
@@ -772,6 +1670,42 @@
     "confidence": "medium",
     "storyChoice": "neither",
     "cluster": "8c0e9eff949c",
+    "coverage": 1
+  },
+  {
+    "outlet": "Daily Caller",
+    "title": "It’s Time For Government To Make Disease Prevention A Priority",
+    "link": "https://dailycaller.com/2026/12/02/opinion-disease-prevention-asap-act-robert-redfield",
+    "summary": "‘The numbers clearly favor early intervention. ’",
+    "published": "2026-12-02T21:01:49+00:00",
+    "id": "5c3dc7bfa9a4",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": true,
+    "lean": 0,
+    "spin": 30,
+    "leanWhy": "This is a first-person opinion piece arguing for more government spending on prevention and early diagnosis. It uses a mostly nonpartisan public-health and cost-savings frame and cites an administration official (Dr. Oz) and academic modeling, so it doesn't clearly favor either coalition.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "two primary myths undergird our country’s tendency to avoid early intervention",
+        "why": "Presents a complex policy question as two simple myths, which pushes the conclusion beyond the evidence shown."
+      },
+      {
+        "type": "Loaded language",
+        "quote": "is completely false",
+        "why": "Absolute wording that dismisses the counterargument without engaging with it."
+      },
+      {
+        "type": "Source selection",
+        "quote": "Dr. Mehmet Oz recently warned",
+        "why": "Relies on an administration official and a single economic model to support the cost-saving claim."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "neither",
+    "cluster": "5c3dc7bfa9a4",
     "coverage": 1
   },
   {
@@ -843,8 +1777,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "b0ba06346cc1",
-    "coverage": 6
+    "cluster": "cf99c85c88e2",
+    "coverage": 7
   },
   {
     "outlet": "CBS News",
@@ -910,8 +1844,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "824a10657287",
-    "coverage": 2
+    "cluster": "7217625bb7d7",
+    "coverage": 3
   },
   {
     "outlet": "Daily Caller",
@@ -1008,7 +1942,7 @@
     "confidence": "medium",
     "storyChoice": "neither",
     "cluster": "e74033a5e3cf",
-    "coverage": 2
+    "coverage": 1
   },
   {
     "outlet": "Daily Caller",
@@ -1070,7 +2004,7 @@
     "confidence": "medium",
     "storyChoice": "neither",
     "cluster": "26408d80c5b6",
-    "coverage": 6
+    "coverage": 3
   },
   {
     "outlet": "Washington Examiner",
@@ -1141,7 +2075,7 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "197671abe9c4",
+    "cluster": "00dbf0b055a8",
     "coverage": 6
   },
   {
@@ -1182,8 +2116,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "824a10657287",
-    "coverage": 2
+    "cluster": "7217625bb7d7",
+    "coverage": 3
   },
   {
     "outlet": "The Guardian",
@@ -1218,7 +2152,7 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "197671abe9c4",
+    "cluster": "00dbf0b055a8",
     "coverage": 6
   },
   {
@@ -1257,7 +2191,7 @@
     "signals": [],
     "confidence": "high",
     "storyChoice": "neither",
-    "cluster": "197671abe9c4",
+    "cluster": "00dbf0b055a8",
     "coverage": 6
   },
   {
@@ -1329,8 +2263,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "b0ba06346cc1",
-    "coverage": 6
+    "cluster": "cf99c85c88e2",
+    "coverage": 7
   },
   {
     "outlet": "Daily Caller",
@@ -1401,7 +2335,7 @@
     ],
     "confidence": "medium",
     "storyChoice": "right",
-    "cluster": "41a9c65ceb1f",
+    "cluster": "f92eb550f23e",
     "coverage": 1
   },
   {
@@ -1448,7 +2382,7 @@
     "confidence": "low",
     "storyChoice": "neither",
     "cluster": "26408d80c5b6",
-    "coverage": 6
+    "coverage": 3
   },
   {
     "outlet": "Fox",
@@ -1483,7 +2417,7 @@
     ],
     "confidence": "medium",
     "storyChoice": "right",
-    "cluster": "197671abe9c4",
+    "cluster": "00dbf0b055a8",
     "coverage": 6
   },
   {
@@ -1544,7 +2478,7 @@
     "signals": [],
     "confidence": "low",
     "storyChoice": "neither",
-    "cluster": "197671abe9c4",
+    "cluster": "00dbf0b055a8",
     "coverage": 6
   },
   {
@@ -1621,7 +2555,7 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "83093241743c",
+    "cluster": "5d8e81e89b69",
     "coverage": 1
   },
   {
@@ -1641,8 +2575,8 @@
     "signals": [],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "197671abe9c4",
-    "coverage": 6
+    "cluster": "ed28536f212c",
+    "coverage": 2
   },
   {
     "outlet": "BBC",
@@ -1661,8 +2595,8 @@
     "signals": [],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "b0ba06346cc1",
-    "coverage": 6
+    "cluster": "a04972adf83c",
+    "coverage": 1
   },
   {
     "outlet": "BBC",
@@ -1681,8 +2615,8 @@
     "signals": [],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "b0ba06346cc1",
-    "coverage": 6
+    "cluster": "a04972adf83c",
+    "coverage": 1
   },
   {
     "outlet": "BBC",
@@ -1708,7 +2642,7 @@
     "confidence": "medium",
     "storyChoice": "neither",
     "cluster": "3816eceb813c",
-    "coverage": 3
+    "coverage": 1
   },
   {
     "outlet": "Axios",
@@ -1738,8 +2672,8 @@
     ],
     "confidence": "low",
     "storyChoice": "left",
-    "cluster": "e6f2ea3a63d1",
-    "coverage": 3
+    "cluster": "f28c08b0f7e8",
+    "coverage": 1
   },
   {
     "outlet": "Daily Caller",
@@ -1820,8 +2754,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "b0ba06346cc1",
-    "coverage": 6
+    "cluster": "34f4439d8f61",
+    "coverage": 1
   },
   {
     "outlet": "NPR",
@@ -1871,8 +2805,8 @@
     "signals": [],
     "confidence": "low",
     "storyChoice": "right",
-    "cluster": "3816eceb813c",
-    "coverage": 3
+    "cluster": "4e6ed808d670",
+    "coverage": 4
   },
   {
     "outlet": "Washington Examiner",
@@ -1891,8 +2825,8 @@
     "signals": [],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "26408d80c5b6",
-    "coverage": 6
+    "cluster": "4a61c517977b",
+    "coverage": 2
   },
   {
     "outlet": "Axios",
@@ -1917,8 +2851,8 @@
     ],
     "confidence": "low",
     "storyChoice": "left",
-    "cluster": "e74033a5e3cf",
-    "coverage": 2
+    "cluster": "ab69898b85b7",
+    "coverage": 1
   },
   {
     "outlet": "CBS News",
@@ -1943,8 +2877,8 @@
     ],
     "confidence": "high",
     "storyChoice": "left",
-    "cluster": "26408d80c5b6",
-    "coverage": 6
+    "cluster": "5466f6510776",
+    "coverage": 1
   },
   {
     "outlet": "Washington Examiner",
@@ -2046,8 +2980,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "right",
-    "cluster": "197671abe9c4",
-    "coverage": 6
+    "cluster": "02d84d014cae",
+    "coverage": 1
   },
   {
     "outlet": "CBS News",
@@ -2072,8 +3006,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "b0ba06346cc1",
-    "coverage": 6
+    "cluster": "5898c4a21ff1",
+    "coverage": 1
   },
   {
     "outlet": "The Guardian",
@@ -2108,8 +3042,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "197671abe9c4",
-    "coverage": 6
+    "cluster": "3dae97759cc9",
+    "coverage": 1
   },
   {
     "outlet": "Washington Examiner",
@@ -2160,8 +3094,8 @@
     ],
     "confidence": "high",
     "storyChoice": "neither",
-    "cluster": "26408d80c5b6",
-    "coverage": 6
+    "cluster": "4a61c517977b",
+    "coverage": 2
   },
   {
     "outlet": "Daily Caller",
@@ -2262,8 +3196,8 @@
     ],
     "confidence": "high",
     "storyChoice": "right",
-    "cluster": "3816eceb813c",
-    "coverage": 3
+    "cluster": "53a6ce2bb720",
+    "coverage": 1
   },
   {
     "outlet": "Axios",
@@ -2379,8 +3313,8 @@
     ],
     "confidence": "low",
     "storyChoice": "left",
-    "cluster": "e6f2ea3a63d1",
-    "coverage": 3
+    "cluster": "45c8955a2f33",
+    "coverage": 1
   },
   {
     "outlet": "The Guardian",
@@ -2420,8 +3354,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "197671abe9c4",
-    "coverage": 6
+    "cluster": "ed28536f212c",
+    "coverage": 2
   },
   {
     "outlet": "Daily Caller",
@@ -2762,7 +3696,7 @@
     "leanWhy": "Not enough text was available to judge slant fairly.",
     "confidence": "low",
     "cluster": "ed28536f212c",
-    "coverage": 1
+    "coverage": 2
   },
   {
     "outlet": "Washington Examiner",
@@ -3777,7 +4711,7 @@
     "confidence": "medium",
     "storyChoice": "neither",
     "cluster": "ed28536f212c",
-    "coverage": 1
+    "coverage": 2
   },
   {
     "outlet": "NPR",
@@ -5267,8 +6201,8 @@
     "signals": [],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "ef684c77e630",
-    "coverage": 4
+    "cluster": "a94477118fe5",
+    "coverage": 3
   },
   {
     "outlet": "The Guardian",
@@ -5497,8 +6431,8 @@
     "signals": [],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "6f41eaaedb06",
-    "coverage": 2
+    "cluster": "e168453ce938",
+    "coverage": 1
   },
   {
     "outlet": "Washington Examiner",
@@ -6500,7 +7434,7 @@
     "signals": [],
     "confidence": "low",
     "storyChoice": "neither",
-    "cluster": "3d1d5b76c8cf",
+    "cluster": "a94477118fe5",
     "coverage": 3
   },
   {
@@ -7536,8 +8470,8 @@
     "signals": [],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "ef684c77e630",
-    "coverage": 4
+    "cluster": "a94477118fe5",
+    "coverage": 3
   },
   {
     "outlet": "NPR",
@@ -7786,7 +8720,7 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "6adab79fc503",
+    "cluster": "9df69bdc78ea",
     "coverage": 1
   },
   {
@@ -7961,7 +8895,7 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "3d1d5b76c8cf",
+    "cluster": "a94477118fe5",
     "coverage": 3
   },
   {
@@ -7992,7 +8926,7 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "fd6c13f156e3",
+    "cluster": "7ad160751ba5",
     "coverage": 1
   },
   {
@@ -8011,8 +8945,8 @@
     "signals": [],
     "leanWhy": "Not enough text was available to judge slant fairly.",
     "confidence": "low",
-    "cluster": "ef684c77e630",
-    "coverage": 4
+    "cluster": "a94477118fe5",
+    "coverage": 3
   },
   {
     "outlet": "Fox",
@@ -8221,945 +9155,6 @@
     "confidence": "high",
     "storyChoice": "left",
     "cluster": "474d78763cfb",
-    "coverage": 1
-  },
-  {
-    "outlet": "Fox",
-    "title": "'Grand Theft Auto VI' referenced by suspects in North Carolina double murder and DC crime spree, police say",
-    "link": "https://www.foxnews.com/us/grand-theft-auto-vi-referenced-suspects-north-carolina-double-murder-dc-crime-spree-police-say",
-    "summary": "A North Carolina murder suspect laughed about \"GTA 6\" after a Charlotte shooting killed two, per affidavit, as a D.C. suspect claimed to be Jason Duval.",
-    "published": "2026-12-01T16:13:58+00:00",
-    "id": "a70b4b66b174",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 15,
-    "leanWhy": "The piece is mostly an attributed recap of police affidavits and a local TV report, with charges and \"allegedly\" language used throughout. The headline pairing of a video game with violent crime hints at a video-game-and-violence frame, but the excerpt draws no conclusion from it and notes the suspect's reported mental health issues.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "allegedly made bizarre references to \"Grand Theft Auto VI,\"",
-        "why": "Headline and lead tie a video game to violent crimes and call the remarks \"bizarre\", which invites a games-and-violence inference the facts do not establish."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "neither",
-    "cluster": "a70b4b66b174",
-    "coverage": 1
-  },
-  {
-    "outlet": "BBC",
-    "title": "Democrats select Chuck Schumer as US Senate majority leader",
-    "link": "https://www.bbc.co.uk/news/articles/c6ly52eezxd7o?at_medium=RSS&at_campaign=rss",
-    "summary": "Schumer fended off a challenge from Maryland Senator Chris Van-Hollen who argued Americans wanted a new wave of leadership in the party.",
-    "published": "2026-12-01T16:13:11+00:00",
-    "id": "98570ab2d08a",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": -12,
-    "spin": 10,
-    "leanWhy": "Mostly straight reporting of an internal Democratic leadership vote, with both Schumer and Van Hollen quoted. A subtle tilt comes from relaying Schumer's charge of \"the most corrupt administration in American history\" with no response from Republicans and from the celebratory framing of a \"sweeping majority\" and a historic first for Jeffries.",
-    "signals": [
-      {
-        "type": "Source selection",
-        "quote": "We have to end this corruption of the most corrupt administration in American history",
-        "why": "A partisan attack is quoted at length with no Republican or administration response."
-      },
-      {
-        "type": "Framing",
-        "quote": "Democrats have a sweeping majority - the largest in 17 years",
-        "why": "Emphasizes the scale of the Democratic victory in an approving tone."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "left",
-    "cluster": "ef684c77e630",
-    "coverage": 4
-  },
-  {
-    "outlet": "NBC News",
-    "title": "Senate Democrats elect Sen. Chuck Schumer to serve as majority leader",
-    "link": "https://www.nbcnews.com/video/senate-democrats-elect-sen-chuck-schumer-to-serve-as-majority-leader-274430021963",
-    "summary": "Senate Democrats have re-elected Sen. Chuck Schumer to serve as their leader after the party regained the majority in Congress. NBC News' Sahil Kapur reports on Democrats' decision and the challenge Schumer faced from Sen. Chris Van Hollen.",
-    "published": "2026-12-01T16:11:26+00:00",
-    "id": "8223d221e89b",
-    "basis": "summary",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 3,
-    "leanWhy": "Only a headline and short feed summary are available. They report a leadership election in neutral terms, mentioning the challenge from Sen. Chris Van Hollen, and no loaded language or slant is visible.",
-    "signals": [],
-    "confidence": "medium",
-    "storyChoice": "neither",
-    "cluster": "ef684c77e630",
-    "coverage": 4
-  },
-  {
-    "outlet": "Axios",
-    "title": "Schumer reelected as Senate Dem leader",
-    "link": "https://www.axios.com/2026/12/01/chuck-schumer-senate-democrats-leadership-elections-van-hollen",
-    "summary": "Chuck Schumer won election Tuesday morning to lead the 56-seat Democratic Senate majority in the new year. Why it matters: Schumer overcame a challenge from Chris Van Hollen, whose candidacy stemmed from progressive dissatisfaction with the long-time Democratic leader.",
-    "published": "2026-12-01T16:02:26+00:00",
-    "id": "3d1d5b76c8cf",
-    "basis": "summary",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 5,
-    "leanWhy": "Only a headline and short feed summary are available. They state the outcome plainly and add brief context about progressive dissatisfaction, with no loaded wording.",
-    "signals": [],
-    "confidence": "low",
-    "storyChoice": "neither",
-    "cluster": "3d1d5b76c8cf",
-    "coverage": 3
-  },
-  {
-    "outlet": "Daily Caller",
-    "title": "Chuck Schumer Elected Majority Leader After Facing Opposition From Anti-Establishment Democrats",
-    "link": "https://dailycaller.com/2026/12/01/chuck-schumer-elected-majority-leader",
-    "summary": "Senate Democrats elected Senate Minority Leader Chuck Schumer",
-    "published": "2026-12-01T15:54:11+00:00",
-    "id": "ef684c77e630",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 12,
-    "leanWhy": "The piece is mostly a straight recap of the leadership vote, with quotes and endorsements from both the Van Hollen and Schumer camps. Labels such as \"anti-establishment\" and \"further-left\" and the emphasis on Democratic infighting give a mild tilt, though the framing is largely descriptive.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "after he faced opposition from the anti-establishment wing of the caucus",
-        "why": "Foregrounds intra-party division in the headline and lede, which is a mild emphasis on Democratic discord."
-      },
-      {
-        "type": "Loaded language",
-        "quote": "to oppose further-left candidates",
-        "why": "Ideological labeling of candidates and critics as 'further-left' positions the story through a left-vs-establishment lens."
-      },
-      {
-        "type": "Source selection",
-        "quote": "(RELATED: Incoming Young Democrats In Senate Want Chuck Schumer Out)",
-        "why": "Links to related coverage that stresses the opposition to Schumer, reinforcing the infighting angle."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "right",
-    "cluster": "ef684c77e630",
-    "coverage": 4
-  },
-  {
-    "outlet": "Axios",
-    "title": "The Black history at stake in Congress' energy bill",
-    "link": "https://www.axios.com/2026/12/01/permitting-bill-historic-black-cemeteries-slavery",
-    "summary": "A bipartisan bill up for a House vote as soon as Tuesday could send bulldozers through undiscovered Black cemeteries in the rush to build America's energy infrastructure, archaeologists and historians warn.",
-    "published": "2026-12-01T15:53:06+00:00",
-    "id": "8a5a65404b8d",
-    "basis": "summary",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": -22,
-    "spin": 30,
-    "leanWhy": "Only a headline and feed summary were available. The framing puts historical preservation and Black heritage ahead of energy permitting, using vivid imagery (\"send bulldozers through\") and sourcing only archaeologists and historians who warn, which matches the left-coded frames of historical injustice and environmental review.",
-    "signals": [
-      {
-        "type": "Loaded language",
-        "quote": "could send bulldozers through undiscovered Black cemeteries",
-        "why": "Vivid imagery stresses the harm to Black burial sites and downplays the bill's energy goals."
-      },
-      {
-        "type": "Source selection",
-        "quote": "archaeologists and historians warn",
-        "why": "The only sources named are preservation-minded experts, and no supporters of the bill appear."
-      },
-      {
-        "type": "Framing",
-        "quote": "in the rush to build America's energy infrastructure",
-        "why": "\"Rush\" implies haste and carelessness in the bill's aims."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "left",
-    "cluster": "8a5a65404b8d",
-    "coverage": 1
-  },
-  {
-    "outlet": "Daily Caller",
-    "title": "‘Very, Very Evil’: Vance, El-Sayed Meet After Months Of War Of Words",
-    "link": "https://dailycaller.com/2026/12/01/jd-vance-meets-abdul-el-sayed-capitol-hill-midterms-race-mike-rogers-campaign-attacks",
-    "summary": "‘Polite conversation’",
-    "published": "2026-12-01T15:52:15+00:00",
-    "id": "0c1c96f80851",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 12,
-    "leanWhy": "The piece is mostly a balanced recap of the meeting, with spokespeople from both sides quoted and each man's earlier insults reported. The headline leads with Vance's most inflammatory quote, and \"wipeout\" is mildly loaded, but neither tilts the piece toward a side.",
-    "signals": [
-      {
-        "type": "Loaded language",
-        "quote": "Republicans lost control of both chambers of Congress in a wipeout",
-        "why": "'Wipeout' is a sensational word for the election result, which mildly emphasizes the Republican loss."
-      },
-      {
-        "type": "Framing",
-        "quote": "‘Very, Very Evil’: Vance, El-Sayed Meet After Months Of War Of Words",
-        "why": "The headline leads with the harshest quote, which dramatizes the conflict even though the article's main point is a cordial meeting."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "neither",
-    "cluster": "0c1c96f80851",
-    "coverage": 1
-  },
-  {
-    "outlet": "BBC",
-    "title": "Nvidia's Huang dodges crowds before facing questions from lawmakers",
-    "link": "https://www.bbc.co.uk/news/videos/cq98x9l42z0ro?at_medium=RSS&at_campaign=rss",
-    "summary": "The BBC's Tom Bateman was there when Nvidia's embattled CEO arrived to meet lawmakers to answer questions about his company's computer chips ending up in China.",
-    "published": "2026-12-01T15:40:58+00:00",
-    "id": "d04c2b49b8f3",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 15,
-    "leanWhy": "The excerpt is a short teaser about a congressional hearing on chips reaching China, and it mostly states facts, including Huang's own statement denying he shared sensitive information. The word \"embattled\" and the \"dodges crowds\" headline add mild negative color toward Huang, but neither party is favored.",
-    "signals": [
-      {
-        "type": "Loaded language",
-        "quote": "Nvidia's embattled CEO",
-        "why": "'Embattled' presupposes that Huang is under siege, which adds a mildly negative tone."
-      },
-      {
-        "type": "Framing",
-        "quote": "Nvidia's Huang dodges crowds",
-        "why": "'Dodges' suggests evasiveness in the headline, though the excerpt gives no support for it."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "neither",
-    "cluster": "d04c2b49b8f3",
-    "coverage": 1
-  },
-  {
-    "outlet": "Daily Caller",
-    "title": "Nvidia Chief Says Chips Weren’t Smuggled To China To His ‘Knowledge’",
-    "link": "https://dailycaller.com/2026/12/01/jensen-huang-nvidia-chips-china-opening-statement",
-    "summary": "‘To the best of my knowledge’",
-    "published": "2026-12-01T15:38:42+00:00",
-    "id": "f27e03c3f655",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 15,
-    "leanWhy": "The piece mostly recaps Huang's prepared statement and reports on the controversy, with attributions to the NYT and named officials. It includes details that are unflattering to the Trump administration (inaction, intervention to reinstate Huang), but these are attributed and stated factually, so any tilt is subtle.",
-    "signals": [
-      {
-        "type": "Loaded language",
-        "quote": "Trump put Thumb On Scale To Reinstate Jensen Huang",
-        "why": "The linked headline uses colloquial, critical wording about Trump's role."
-      },
-      {
-        "type": "Framing",
-        "quote": "his former mistress Alice Huang — an alleged Chinese asset",
-        "why": "Leads with personal-scandal framing and an unproven asset label, which adds sensational weight beyond the testimony."
-      },
-      {
-        "type": "Source selection",
-        "quote": "President Donald Trump was reportedly informed of Alice Huang’s ties to China in 2025 but took no action.",
-        "why": "Emphasizes administration inaction on the basis of a report, with no response from the White House."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "left",
-    "cluster": "f27e03c3f655",
-    "coverage": 1
-  },
-  {
-    "outlet": "NBC News",
-    "title": "Couple sues Southwest Airlines over claims of racial discrimination",
-    "link": "https://www.nbcnews.com/news/crime-courts/couple-sues-southwest-airlines-claims-racial-discrimination-rcna612057",
-    "summary": "Heather and Ruben Satterwhite boarded a Southwest Airlines flight on New Year’s Eve last year and walked toward the back of the plane where they planned to save seats for some of the 13 family members traveling with them.",
-    "published": "2026-12-01T15:38:24+00:00",
-    "id": "75f8d91ea6bb",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": -15,
-    "spin": 15,
-    "leanWhy": "The piece is mostly a lawsuit report with attribution (\"said\", \"according to their lawsuit\"), but it relies almost entirely on the plaintiffs and their lawyer and gives the airline only a no-comment line. The sympathetic opening about a hard year and the emotional quotes (\"cried like babies\") lean toward the discrimination framing.",
-    "signals": [
-      {
-        "type": "Source selection",
-        "quote": "A Southwest spokeswoman said the airline does not comment on pending or contemplated litigation.",
-        "why": "The airline's side is limited to a no-comment, so the account comes from the plaintiffs and their attorney."
-      },
-      {
-        "type": "Framing",
-        "quote": "The couple had been away celebrating the end of a tough year.",
-        "why": "The sympathetic backstory humanizes the plaintiffs before the allegation is described."
-      },
-      {
-        "type": "Loaded language",
-        "quote": "\"My son, me and him cried like babies,\"",
-        "why": "The emotional quote adds weight to the plaintiffs' account."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "left",
-    "cluster": "75f8d91ea6bb",
-    "coverage": 1
-  },
-  {
-    "outlet": "NBC News",
-    "title": "Jensen Huang says he does not believe he shared sensitive information with Alice Huang",
-    "link": "https://www.nbcnews.com/video/jensen-huang-says-he-does-not-believe-he-shared-sensitive-information-with-alice-huang-274424389776",
-    "summary": "In a prepared statement, Nvidia CEO Jensen Huang tells lawmakers he does not believe he shared \"sensitive or confidential information\" about the company with Alice Huang, who is suspected of being a Chinese spy.",
-    "published": "2026-12-01T15:16:54+00:00",
-    "id": "9a59545c515c",
-    "basis": "summary",
-    "political": true,
-    "scorable": false,
-    "opinion": false,
-    "lean": null,
-    "spin": null,
-    "signals": [],
-    "leanWhy": "Not enough text was available to judge slant fairly.",
-    "confidence": "low",
-    "cluster": "9a59545c515c",
-    "coverage": 1
-  },
-  {
-    "outlet": "Axios",
-    "title": "Trump tells Axios he had \"very good conversation\" with Israel's Eisenkot",
-    "link": "https://www.axios.com/2026/12/01/eisenkot-trump-call-israel-netanyahu",
-    "summary": "President Trump told Axios on Tuesday that he had a \"very good conversation\" with Gadi Eisenkot, the leader of Israel's Yashar party who could soon replace Benjamin Netanyahu as prime minister.",
-    "published": "2026-12-01T15:05:27+00:00",
-    "id": "d11257c1bb4d",
-    "basis": "summary",
-    "political": true,
-    "scorable": false,
-    "opinion": false,
-    "lean": null,
-    "spin": null,
-    "signals": [],
-    "leanWhy": "Not enough text was available to judge slant fairly.",
-    "confidence": "low",
-    "cluster": "d11257c1bb4d",
-    "coverage": 1
-  },
-  {
-    "outlet": "Daily Caller",
-    "title": "STATE OF TUESDAY: The Boy Who Cried Antisemitism",
-    "link": "https://dailycaller.com/2026/12/01/state-of-tuesday-antisemitism-saturday-night-live-israel-gaza",
-    "summary": "‘That’s antisemitic!’",
-    "published": "2026-12-01T15:00:54+00:00",
-    "id": "657fd8e33dea",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": true,
-    "lean": -68,
-    "spin": 70,
-    "leanWhy": "This is a newsletter opinion piece that argues the ad is not antisemitic and mocks critics. It uses humanitarian, anti-aid framing (Palestinian suffering, Israel as the aggressor), which fits the left-coded frame on foreign policy, and it never presents critics' reasoning in their own words. Skepticism of foreign aid is also right-coded, but the sympathetic, humanitarian tone and dismissal of the antisemitism charge lean left.",
-    "signals": [
-      {
-        "type": "Loaded language",
-        "quote": "has sent the Zionists into disarray",
-        "why": "Lumps critics together as 'the Zionists' and uses mocking, dismissive language."
-      },
-      {
-        "type": "Loaded language",
-        "quote": "If Zionist groups like the ADL hadn’t whined about this advertisement",
-        "why": "'Whined' belittles the critics' concerns instead of engaging with them."
-      },
-      {
-        "type": "Source selection",
-        "quote": "Zionists saw that, and instead of thinking, “Geez, poor girl, we’ve really inflicted some serious human suffering on Palestinians,” they declared: “That’s antisemitic!”",
-        "why": "Attributes imagined thoughts and motives to critics and quotes none of them directly."
-      },
-      {
-        "type": "Framing",
-        "quote": "the absolute devastation that has been carried out in Gaza at the hands of the Israeli military",
-        "why": "Presents a contested, one-sided account of the war as settled fact."
-      }
-    ],
-    "confidence": "high",
-    "storyChoice": "left",
-    "cluster": "657fd8e33dea",
-    "coverage": 1
-  },
-  {
-    "outlet": "Daily Caller",
-    "title": "‘Significant Pain’: Republican Congresswoman Missing Key Votes Due To Thanksgiving Surgeries",
-    "link": "https://dailycaller.com/2026/12/01/stephanie-bicemissing-key-votes-thanksgiving-surgeries",
-    "summary": "‘I am unable to be in DC’",
-    "published": "2026-12-01T14:32:11+00:00",
-    "id": "033caa074e9b",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": -22,
-    "spin": 25,
-    "leanWhy": "The piece centers on Republican absences and a list of unresolved issues, ending with Democratic midterm wins and voters disapproving of Trump, which frames the GOP majority as ineffective. It does report the Democratic absences (17) and gives Bice's medical explanation sympathetically, which tempers the tilt.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "House Republicans will face yet another absence",
-        "why": "Frames a medical emergency as part of a pattern of GOP absenteeism."
-      },
-      {
-        "type": "Loaded language",
-        "quote": "House GOP Members Didn't Bother Showing Up For Work",
-        "why": "The linked story's title is dismissive and accuses members of neglect."
-      },
-      {
-        "type": "Framing",
-        "quote": "Democrats secured major victories in both chambers as voters disapproved of Trump's handling of affordability.",
-        "why": "Ends on a statement unfavorable to Republicans, which is tangential to the story about one member's surgery."
-      },
-      {
-        "type": "Omission",
-        "quote": "The national debt surpassed $40 trillion in August, yet lawmakers have not taken action to address it.",
-        "why": "A list of inaction piles on Congress's failures, largely beyond the story's scope, and adds to the sense of GOP failure."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "left",
-    "cluster": "033caa074e9b",
-    "coverage": 1
-  },
-  {
-    "outlet": "Axios",
-    "title": "Nvidia's Huang to defend China chip sales amid scandal",
-    "link": "https://www.axios.com/2026/12/01/jensen-huang-hearing-capitol-hill",
-    "summary": "Nvidia CEO Jensen Huang will defend selling AI chips to China and offer a series of denials about his company's conduct and his own in a Tuesday congressional interview, according to prepared remarks.",
-    "published": "2026-12-01T14:24:21+00:00",
-    "id": "c95a3ca6f533",
-    "basis": "summary",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 15,
-    "leanWhy": "Only a headline and feed summary are available. The word \"scandal\" in the headline and \"a series of denials\" in the summary lean slightly negative toward Huang, but the framing is mostly a neutral preview of prepared remarks, and chip export policy to China does not map cleanly onto left or right.",
-    "signals": [
-      {
-        "type": "Loaded language",
-        "quote": "amid scandal",
-        "why": "Presupposes a scandal without saying what it is, which colors the story negatively."
-      },
-      {
-        "type": "Framing",
-        "quote": "offer a series of denials about his company's conduct and his own",
-        "why": "Frames the testimony as denials, which implies wrongdoing."
-      }
-    ],
-    "confidence": "low",
-    "storyChoice": "neither",
-    "cluster": "c95a3ca6f533",
-    "coverage": 1
-  },
-  {
-    "outlet": "Daily Caller",
-    "title": "Editor Daily Rundown: Family Health Care Costs Have More Than Doubled",
-    "link": "https://dailycaller.com/2026/12/01/economy-american-families-health-care-affordability-crisis-federal-budget",
-    "summary": "The average premium for a family has more than doubled since 1999",
-    "published": "2026-12-01T14:21:35+00:00",
-    "id": "30263201363f",
-    "basis": "summary",
-    "political": true,
-    "scorable": false,
-    "opinion": false,
-    "lean": null,
-    "spin": null,
-    "signals": [],
-    "leanWhy": "Not enough text was available to judge slant fairly.",
-    "confidence": "low",
-    "cluster": "30263201363f",
-    "coverage": 1
-  },
-  {
-    "outlet": "CBS News",
-    "title": "Nvidia's Jensen Huang testifies today before House committees",
-    "link": "https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/",
-    "summary": "The reinstalled CEO is appearing before the House Foreign Affairs Committee and the House China Committee.",
-    "published": "2026-12-01T14:11:51+00:00",
-    "id": "8e09c87e1204",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 12,
-    "leanWhy": "This is mostly straight reporting, with quotes from lawmakers of both parties and Huang's prepared remarks, plus denials from China and Megaspeed. The slight tilt comes from the \"hostile lawmakers\" and \"dramatic return\" wording and from the note that Trump's intervention led to the reinstatement, which is stated briefly and without elaboration.",
-    "signals": [
-      {
-        "type": "Loaded language",
-        "quote": "facing hostile House lawmakers behind closed doors",
-        "why": "'Hostile' is a characterization that goes beyond the reported facts and sets a combative tone."
-      },
-      {
-        "type": "Framing",
-        "quote": "only to be reinstated less than two weeks later after President Trump intervened",
-        "why": "Puts the president's role at the center of the reinstatement, which is a mild framing choice that is unfavorable to him."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "left",
-    "cluster": "8e09c87e1204",
-    "coverage": 1
-  },
-  {
-    "outlet": "BBC",
-    "title": "Jensen Huang denies giving sensitive information to alleged China spy beforer testimony",
-    "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-    "summary": "The Nvidia CEO will face questions from members of two congressional committees on Capitol Hill today.",
-    "published": "2026-12-01T14:10:07+00:00",
-    "id": "fd6c13f156e3",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 5,
-    "leanWhy": "This is a short breaking-news piece that reports Huang's statement with clear attribution and describes the allegations as \"alleged\" and \"suspected\". It has no loaded language, though it is only the opening of a developing story and carries no outside voices.",
-    "signals": [],
-    "confidence": "medium",
-    "storyChoice": "neither",
-    "cluster": "fd6c13f156e3",
-    "coverage": 1
-  },
-  {
-    "outlet": "CBS News",
-    "title": "What to know about the bipartisan permitting reform bill",
-    "link": "https://www.cbsnews.com/news/baaja-bill-vote-permitting-reform-house/",
-    "summary": "The bipartisan bill — designed to speed up approvals for both renewable energy and fossil fuel projects — has pitted labor unions and the clean energy industry against environmental and tribal groups.",
-    "published": "2026-12-01T14:05:08+00:00",
-    "id": "da1fcc98c3ba",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 5,
-    "leanWhy": "This is an explainer that describes the bill's provisions and names its Democratic and Republican authors. It also presents the split between labor and clean energy groups on one side and environmental and tribal groups on the other, without pushing a conclusion. The only slight tilt is that the excerpt gives more space to critics' complaints about delays than to opponents' concerns.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "delay-plagued process for permitting energy and infrastructure projects",
-        "why": "Adopts the reform backers' framing of the current process as plagued by delays."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "neither",
-    "cluster": "da1fcc98c3ba",
-    "coverage": 1
-  },
-  {
-    "outlet": "CBS News",
-    "title": "Live Updates: Senate Democrats elect leader; Jensen Huang testifies",
-    "link": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/",
-    "summary": "Nvidia CEO Jensen Huang is on Capitol Hill for a closed-door interview with House committees.",
-    "published": "2026-12-01T14:04:28+00:00",
-    "id": "6adab79fc503",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 8,
-    "leanWhy": "The excerpt is mostly a factual recap of Huang's prepared remarks, attributed throughout, with a Republican leader's concerns added. The only slight tilt is that Huang's own framing gets heavy space, which is balanced by Thune's skepticism and the mention of the Megaspeed and Alice Huang questions.",
-    "signals": [],
-    "confidence": "medium",
-    "storyChoice": "neither",
-    "cluster": "6adab79fc503",
-    "coverage": 1
-  },
-  {
-    "outlet": "Fox",
-    "title": "Gavin Newsom faces growing takedown blitz before he's even entered the 2028 race",
-    "link": "https://www.foxnews.com/politics/gavin-newsom-faces-growing-takedown-blitz-before-hes-even-entered-2028-race",
-    "summary": "GOP advisor Sean Dollman's No to Newsom PAC aims to build a massive opposition research file against Democratic California Gov. Gavin Newsom.",
-    "published": "2026-12-01T14:00:40+00:00",
-    "id": "ad76ef74290b",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 35,
-    "spin": 35,
-    "leanWhy": "The piece is a \"First on Fox\" launch story that relays the anti-Newsom PAC's attacks almost entirely in the PAC adviser's own words, with no Newsom or Democratic rebuttal beyond a note that his office did not respond. The headline's \"takedown blitz\" frame amplifies the PAC's agenda, though the article does note Newsom hasn't announced a run and identifies Dollman as a former Trump campaign adviser.",
-    "signals": [
-      {
-        "type": "Source selection",
-        "quote": "Gavin Newsom spent nearly eight years bankrupting the largest state in the country.",
-        "why": "Long, harsh partisan claims from the PAC adviser are presented without any counterpoint or fact-check."
-      },
-      {
-        "type": "Framing",
-        "quote": "faces growing takedown blitz before he's even entered the 2028 race",
-        "why": "The headline adopts the PAC's aggressive framing and presents the effort as momentum against Newsom."
-      },
-      {
-        "type": "Omission",
-        "quote": "Newsom's office did not immediately respond to Fox News Digital's request for comment on Tuesday.",
-        "why": "No independent or Democratic voice appears to contest the claims about California's finances and affordability."
-      },
-      {
-        "type": "Loaded language",
-        "quote": "a train to nowhere and taxpayer-funded healthcare for illegal immigrants",
-        "why": "Partisan characterizations are quoted at length and left unchallenged."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "right",
-    "cluster": "ad76ef74290b",
-    "coverage": 1
-  },
-  {
-    "outlet": "The Guardian",
-    "title": "‘No regard for us’: how a Los Angeles community helped secure a citywide ban on oil drilling",
-    "link": "https://www.theguardian.com/us-news/2026/dec/02/los-angeles-community-fought-hazardous-oil-drilling",
-    "summary": "Communities have spent years fighting oil wells they say have made residents sick, but the city’s phaseout plan will take two decades As a child in south Los Angeles, Ashley Hernandez recalled experiencing such frequent and profuse nosebleeds that the bloodstain on her pillow would not wash out.",
-    "published": "2026-12-01T14:00:03+00:00",
-    "id": "e7e148af2a23",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": -40,
-    "spin": 35,
-    "leanWhy": "The piece is told from the standpoint of activists and affected residents. It uses an emotional personal anecdote and states health harms as fact (\"Due to the toxins emitted\"), and the excerpt includes no voice from the oil industry, city skeptics or economic concerns.",
-    "signals": [
-      {
-        "type": "Source selection",
-        "quote": "“It’s the tireless work of meeting neighbors, hearing their stories and bringing them forward to move policy.”",
-        "why": "Only activists and advocates are quoted, and the story is framed as a grassroots victory with no industry or opposing voice in the excerpt."
-      },
-      {
-        "type": "Framing",
-        "quote": "her pillow would not wash out",
-        "why": "An emotive personal anecdote opens the story and sets an environmental-justice frame before the policy is explained."
-      },
-      {
-        "type": "Loaded language",
-        "quote": "Due to the toxins emitted, residents living near drill sites have lower lung function",
-        "why": "Causation is stated flatly in the writer's own voice, though the opening says residents only say the wells made them sick."
-      },
-      {
-        "type": "Framing",
-        "quote": "most of which are in working-class Black and brown neighborhoods",
-        "why": "Emphasizes a racial-equity frame, which is left-coded."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "left",
-    "cluster": "e7e148af2a23",
-    "coverage": 1
-  },
-  {
-    "outlet": "Washington Examiner",
-    "title": "The dog ate my homework: How the government wears down whistleblowers",
-    "link": "https://www.washingtonexaminer.com/op-eds/4817888/government-playbook-wear-down-whistleblowers/",
-    "summary": "In 2018, ATCS, a prime contractor for the Federal Emergency Management Agency, brought my team of seven to Puerto Rico to improve Hurricane Maria recovery efforts. We included combat veterans and former General Electric and Verizon executives. We reported reverse discrimination, whistleblower retaliation, and fraud.",
-    "published": "2026-12-01T14:00:00+00:00",
-    "id": "f4702595b910",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": true,
-    "lean": 35,
-    "spin": 50,
-    "leanWhy": "A first-person op-ed casts the government bureaucracy as a systematic machine that protects its own, and cites \"reverse discrimination\" as one of the reported problems. That matches the right-coded themes of distrust of bureaucracy and opposition to DEI. The excerpt is short and rests on the author's own account, with no counter-voices.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "a 10-step playbook the government uses to wear down whistleblowers and protect its own",
-        "why": "It presents a general claim of deliberate institutional malice based on one personal case."
-      },
-      {
-        "type": "Loaded language",
-        "quote": "reverse discrimination",
-        "why": "The term is a right-coded frame for DEI-related grievances and is presented as an established fact."
-      },
-      {
-        "type": "Source selection",
-        "quote": "Mine comes with receipts.",
-        "why": "The author relies on their own account and asserts proof without presenting it in the excerpt."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "right",
-    "cluster": "f4702595b910",
-    "coverage": 1
-  },
-  {
-    "outlet": "The Guardian",
-    "title": "Nvidia’s Jensen Huang arrives on Capitol Hill as hearings begin – US politics live",
-    "link": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
-    "summary": "Boss of chipmaker will be grilled during closed-door sessions with House committees today Sign up for the Breaking News US email Meanwhile, Donald Trump is in Washington today. He’ll welcome the president of Azerbaijan, Ilham Aliyev, to the White House for a bilateral meeting at 11am ET.",
-    "published": "2026-12-01T13:32:56+00:00",
-    "id": "6f41eaaedb06",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 8,
-    "leanWhy": "This is a live-blog style recap that mostly states scheduling details and attributed statements, including Huang's reported denials and the procedure for the Senate Democratic leadership vote. Wording is largely neutral, with a slight dramatic tone in the headline summary (\"grilled\").",
-    "signals": [
-      {
-        "type": "Loaded language",
-        "quote": "will be grilled during closed-door sessions",
-        "why": "'Grilled' is a mildly dramatic word choice for what the text describes as transcribed interviews."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "neither",
-    "cluster": "6f41eaaedb06",
-    "coverage": 2
-  },
-  {
-    "outlet": "Washington Examiner",
-    "title": "Socialists, communists, and radical left-wingers are working overtime to get Van Hollen elected as Senate leader",
-    "link": "https://www.washingtonexaminer.com/opinion/4818442/socialists-communists-and-radical-left-wingers-are-working-overtime-to-get-van-hollen-elected-as-senate-leader/",
-    "summary": "The election for leader of Senate Democrats is between Senate Minority Leader Chuck Schumer (D-NY) and the challenger, Sen. Chris Van Hollen (D-MD). Schumer, 76, has been in Congress for 45 years. Van Hollen, meanwhile, who is soon to be 68, has been a senator since 2017 and is seen as the change agent for […]",
-    "published": "2026-12-01T13:28:35+00:00",
-    "id": "ef6624ea665e",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": true,
-    "lean": 60,
-    "spin": 60,
-    "leanWhy": "The piece uses first-person commentary and labels like \"socialists, communists, and radical left-wingers\" to cast the Van Hollen challenge as an extremist push, a conservative framing of the Democratic Party. It lumps mainstream activist groups together with communists, and it gives no Democratic or Van Hollen voices to answer the framing.",
-    "signals": [
-      {
-        "type": "Loaded language",
-        "quote": "Socialists, communists, and radical left-wingers are working overtime",
-        "why": "The headline uses pejorative labels that cast the activists as extremists."
-      },
-      {
-        "type": "Framing",
-        "quote": "the socialists and communist organizations across the country who are working hard behind the scenes",
-        "why": "This implies covert, extremist control over the race, and the excerpt offers no evidence that communist groups are involved."
-      },
-      {
-        "type": "Framing",
-        "quote": "going from “No Kings” to “No Schumer.”",
-        "why": "It ties the leadership fight to protest movements to portray it as a radical left campaign."
-      },
-      {
-        "type": "Source selection",
-        "quote": "As I wrote about last week, left-wing activist groups have aggressively organized",
-        "why": "The piece relies on the author's own earlier writing and gives no senator or Democratic voice in response."
-      }
-    ],
-    "confidence": "high",
-    "storyChoice": "right",
-    "cluster": "ef6624ea665e",
-    "coverage": 1
-  },
-  {
-    "outlet": "Daily Caller",
-    "title": "Lawyers Warn Climate Campaign Could Tilt Courts Against Energy Companies",
-    "link": "https://dailycaller.com/2026/12/01/environmental-law-institute-climate-judiciary-project-house-judiciary-hearing-michael-toth-michael-williams",
-    "summary": "House hearing examines climate training for judges",
-    "published": "2026-12-01T13:21:33+00:00",
-    "id": "b10834a6450c",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 40,
-    "spin": 40,
-    "leanWhy": "The piece is built around witnesses for a Republican-led hearing on alleged climate bias in the judiciary. Critics (Toth, Bobb, Horner) get most of the space and the headline adopts their warning, while ELI's denial appears in a shorter block; the text does note that Toth cited no ruling the program changed.",
-    "signals": [
-      {
-        "type": "Headline mismatch",
-        "quote": "Lawyers Warn Climate Campaign Could Tilt Courts Against Energy Companies",
-        "why": "The headline presents the critics' claim as the frame and calls the judicial education program a 'campaign'."
-      },
-      {
-        "type": "Source selection",
-        "quote": "Everybody wants a free and impartial court. The only people who don't are people who are cheating,",
-        "why": "A former RNC official's accusatory quote is included without a counterpart from an independent judicial or legal voice."
-      },
-      {
-        "type": "Framing",
-        "quote": "The project says its lessons are neutral, but its own correspondence tells a different story, Toth said.",
-        "why": "The sentence frames the critic's interpretation as the story's narrative, and the 'RELATED' link points to similar critical coverage."
-      },
-      {
-        "type": "Framing",
-        "quote": "An oil company asking a judge to make an energy-dominance plan and pass it to colleagues would be front-page news, Toth said.",
-        "why": "A rhetorical comparison from the critic is left unchallenged."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "right",
-    "cluster": "b10834a6450c",
-    "coverage": 1
-  },
-  {
-    "outlet": "Fox",
-    "title": "President Trump nominates former House Republican for US attorney post",
-    "link": "https://www.foxnews.com/politics/president-trump-nominates-former-house-republican-us-attorney-post",
-    "summary": "President Donald Trump has nominated former Rep. Louie Gohmert for the role of United States Attorney for the Eastern District of Texas.",
-    "published": "2026-12-01T13:15:53+00:00",
-    "id": "77eb753bc838",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 8,
-    "leanWhy": "This is a short, factual report on a nomination, with background on Gohmert's career and his 2022 primary loss. It notes the coming Democratic Senate majority as context, and it has no loaded language or quoted partisan voices.",
-    "signals": [],
-    "confidence": "medium",
-    "storyChoice": "neither",
-    "cluster": "77eb753bc838",
-    "coverage": 1
-  },
-  {
-    "outlet": "NBC News",
-    "title": "North Korea’s Kim Jong Un Arrives in China for First State Visit",
-    "link": "https://www.today.com/video/kim-jong-un-xi-jinping-to-hold-state-to-state-talks-in-china-274417733864",
-    "summary": "North Korean Leader Kim Jong Un arrived in China Tuesday morning for his first official state visit in the country. Kim and Chinese President Xi Jinping are expected to hold talks to solidify ties between the two countries. NBC’s Janis Mackey Frayer reports TODAY from China.",
-    "published": "2026-12-01T13:12:53+00:00",
-    "id": "94998edf5d58",
-    "basis": "summary",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 3,
-    "leanWhy": "Only a headline and a short feed summary were available. Both state the visit and the expected talks in neutral, factual terms, with no loaded wording or sourcing tilt.",
-    "signals": [],
-    "confidence": "medium",
-    "storyChoice": "neither",
-    "cluster": "94998edf5d58",
-    "coverage": 1
-  },
-  {
-    "outlet": "Washington Examiner",
-    "title": "Israel may be guilty of war crimes in Lebanon, UN report says",
-    "link": "https://www.washingtonexaminer.com/news/world/4818459/israel-war-crimes-lebanon-un-report/",
-    "summary": "A new United Nations report released Tuesday found reasonable grounds to believe Israel committed war crimes and possibly crimes against humanity during its military campaign against Hezbollah in Lebanon, while also documenting war crimes committed by the Iran-backed militant group against civilians in northern…",
-    "published": "2026-12-01T13:08:36+00:00",
-    "id": "d233b196249f",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 10,
-    "leanWhy": "The excerpt is a straight recap of a UN report's findings, attributed to the U.N. human rights office, and it notes the report also documents Hezbollah war crimes against civilians. The excerpt is short and only the opening, and it relies on a single source (the UN report), with no Israeli response visible yet, which is a slight tilt.",
-    "signals": [
-      {
-        "type": "Source selection",
-        "quote": "published by the U.N. human rights office following a three-month investigation",
-        "why": "Only the UN body's findings appear in the excerpt, with no Israeli response yet, so the account rests on one source."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "right",
-    "cluster": "d233b196249f",
-    "coverage": 1
-  },
-  {
-    "outlet": "Washington Examiner",
-    "title": "American scapegoat: George Floyd and the Left’s war on liberty",
-    "link": "https://www.washingtonexaminer.com/op-eds/4815380/derek-chauvin-scapegoat-trial-evidence/",
-    "summary": "In 2020, a Minneapolis cop became the sacrificial offering demanded by activists, politicians, and opportunists. T.J. Harker’s American Scapegoat is the first in-depth, factual, and legal, prosecutor-written report of how it happened, why, and what it means for our country.",
-    "published": "2026-12-01T13:00:00+00:00",
-    "id": "8df436b2c180",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": true,
-    "lean": 85,
-    "spin": 85,
-    "leanWhy": "The headline and excerpt work as promotional advocacy for a book arguing Chauvin is innocent. They frame the prosecution as a \"sacrificial offering\" demanded by activists and politicians and cast the \"Left\" as waging a \"war on liberty\". Only the author's credentials and conclusions appear, with no opposing voices or the trial's findings.",
-    "signals": [
-      {
-        "type": "Loaded language",
-        "quote": "the Left’s war on liberty",
-        "why": "The headline casts a partisan villain and a sweeping ideological conflict over a criminal case."
-      },
-      {
-        "type": "Loaded language",
-        "quote": "sacrificial offering demanded by activists, politicians, and opportunists",
-        "why": "It presents the prosecution as a mob-driven ritual sacrifice rather than a legal process."
-      },
-      {
-        "type": "Source selection",
-        "quote": "the first in-depth, factual, and legal, prosecutor-written report",
-        "why": "It asserts the book's authority and objectivity with superlatives and no outside verification or dissent."
-      },
-      {
-        "type": "Framing",
-        "quote": "Chauvin is “affirmatively innocent.”",
-        "why": "It presents the author's contested conclusion as settled and gives no counterpoint."
-      }
-    ],
-    "confidence": "high",
-    "storyChoice": "right",
-    "cluster": "8df436b2c180",
-    "coverage": 1
-  },
-  {
-    "outlet": "NBC News",
-    "title": "Settlers attack churches in the West Bank as Israeli extremist violence surges",
-    "link": "https://www.nbcnews.com/world/israel/israel-settlers-attack-churches-west-bank-taybeh-monastery-aboud-rcna612145",
-    "summary": "Israeli settlers set fire to several churches, torched a priest’s car and attacked a fourth-century monastery in the occupied West Bank on Tuesday, the latest in an escalating wave of extremist Jewish violence against Palestinians in the territory.",
-    "published": "2026-12-01T12:49:01+00:00",
-    "id": "721b0047c58a",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": -15,
-    "spin": 12,
-    "leanWhy": "The piece is mostly straight reporting with attributed sources, including Netanyahu's condemnation and Huckabee's, a pro-Israel figure. It tilts slightly toward the humanitarian, Palestinian-victim frame through its \"escalating wave of extremist Jewish violence\" framing and by quoting the priest's accusation of an \"oppressive occupier\" at length.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "the latest in an escalating wave of extremist Jewish violence against Palestinians in the territory",
-        "why": "The lede states escalation as established fact and frames it as a pattern, which sets the story's emphasis."
-      },
-      {
-        "type": "Source selection",
-        "quote": "Sadly, this is the work of the oppressive occupier. These settlers make no distinction.",
-        "why": "The priest's charged characterization gets prominent space, and the excerpt shows no settler-side voice besides Netanyahu's statement."
-      },
-      {
-        "type": "Framing",
-        "quote": "Even as the religious sites still smoldered, Israeli and American politicians rushed to condemn",
-        "why": "The vivid, dramatic opening emphasizes the severity of the attack."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "left",
-    "cluster": "721b0047c58a",
     "coverage": 1
   }
 ]
