@@ -1,6 +1,404 @@
 [
   {
     "outlet": "CBS News",
+    "title": "Food banks struggling to keep up with spiking demand",
+    "link": "https://www.cbsnews.com/video/food-banks-struggling-to-keep-up-with-spiking-demand/",
+    "summary": "Food banks have become a lifeline for more families struggling to get by, especially during the holidays. But with inflation up, and some government benefits down, food banks have also been forced to tighten their own belts to make ends meet. Jason Allen reports.",
+    "published": "2026-12-25T01:09:56+00:00",
+    "id": "c9b298361e0f",
+    "basis": "summary",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": -12,
+    "spin": 15,
+    "leanWhy": "Only a headline and a short feed summary were available. The summary links rising need to inflation and reduced government benefits, a framing that fits the left-coded economic frame of hardship and safety-net cuts. It gives no opposing view or sourcing.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "with inflation up, and some government benefits down",
+        "why": "It ties food bank strain to inflation and benefit cuts, which implies policy causes, and it offers no other explanation."
+      }
+    ],
+    "confidence": "low",
+    "storyChoice": "left",
+    "cluster": "c9b298361e0f",
+    "coverage": 1
+  },
+  {
+    "outlet": "CBS News",
+    "title": "Cuban ambassador on talks with U.S., potential military action",
+    "link": "https://www.cbsnews.com/video/cuban-ambassador-on-talks-with-us-potential-military-action/",
+    "summary": "Ernesto Soberón Guzmán, Cuban ambassador to the United Nations, speaks with Matt Gutman about the increasing tension between his country and the U.S. and the potential for U.S. military action.",
+    "published": "2026-12-25T00:59:17+00:00",
+    "id": "36c0ffd061d3",
+    "basis": "summary",
+    "political": true,
+    "scorable": false,
+    "opinion": false,
+    "lean": null,
+    "spin": null,
+    "signals": [],
+    "leanWhy": "Not enough text was available to judge slant fairly.",
+    "confidence": "low",
+    "cluster": "36c0ffd061d3",
+    "coverage": 2
+  },
+  {
+    "outlet": "CBS News",
+    "title": "Trump says he'll sign bill to tighten AI chip export restrictions",
+    "link": "https://www.cbsnews.com/video/trump-says-hell-sign-bill-to-tighten-ai-chip-export-restrictions/",
+    "summary": "President Trump said Thursday he would sign a bill that tightens restrictions on enforcement of AI chip exports. He'd earlier expressed reservations about the bill because he said it would provoke a large-scale trade war with China. Jonah Kaplan reports.",
+    "published": "2026-12-25T00:56:06+00:00",
+    "id": "983f3417053e",
+    "basis": "summary",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 5,
+    "leanWhy": "Only a headline and a short feed summary were available. The wording is a plain factual report of Trump's statement and his earlier reservations, with no loaded language or one-sided sourcing.",
+    "signals": [],
+    "confidence": "medium",
+    "storyChoice": "neither",
+    "cluster": "983f3417053e",
+    "coverage": 3
+  },
+  {
+    "outlet": "The Guardian",
+    "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+    "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+    "summary": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on the export of AI chips and chipmaking…",
+    "published": "2026-12-25T00:33:24+00:00",
+    "id": "6c42dd33c110",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 12,
+    "leanWhy": "This is mostly straight reporting of Trump's NBC interview, the bill's contents, and reactions from China and the EU, with attribution throughout. There is a faint skeptical tone toward Trump's remarks on Cuba (\"characteristically ambiguous\", \"if genuine\"), but it is mild and the piece is otherwise balanced.",
+    "signals": [
+      {
+        "type": "Loaded language",
+        "quote": "Trump gave a characteristically ambiguous response",
+        "why": "The editorializing description of Trump's answer adds a mildly critical tone in a news report."
+      },
+      {
+        "type": "Framing",
+        "quote": "yet if genuine it indicated that any such military action in Cuba is not absolutely imminent",
+        "why": "This is the reporter's interpretation, which casts doubt on Trump's sincerity."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "neither",
+    "cluster": "983f3417053e",
+    "coverage": 3
+  },
+  {
+    "outlet": "The Guardian",
+    "title": "ICE must disclose location of detainees subject to final removal, judge rules",
+    "link": "https://www.theguardian.com/us-news/2026/dec/24/ice-detainee-location-final-removal",
+    "summary": "Agency, in an unannounced move, had stopped reporting in September where it was holding those in custody US Immigration and Customs Enforcement (ICE) must disclose where it is holding thousands of detainees who are subject to final deportation orders, a judge ruled Thursday, after the federal agency abruptly stopped…",
+    "published": "2026-12-25T00:02:41+00:00",
+    "id": "de49e401fb66",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": -22,
+    "spin": 20,
+    "leanWhy": "The piece is mostly a straight report of a court ruling and includes DHS's response. However, it quotes an ACLU lawyer's charged language (\"mass disappearance\") with no matching strong quote from the other side, and it closes by calling the ruling a \"blow\" to the administration's deportation effort.",
+    "signals": [
+      {
+        "type": "Source selection",
+        "quote": "“This cruel, unlawful policy of mass disappearance should never have been implemented and we are relieved that the court has halted it for the time being,”",
+        "why": "The only extended advocacy quote comes from the plaintiffs' side and uses emotive language."
+      },
+      {
+        "type": "Framing",
+        "quote": "Thursday’s order marks a blow to the Trump administration’s mass deportation efforts",
+        "why": "This closing framing treats the ruling as a setback for the administration and ties it to another adverse ruling."
+      },
+      {
+        "type": "Loaded language",
+        "quote": "abruptly stopped reporting",
+        "why": "The wording stresses that the agency acted suddenly and without notice, which casts the policy change in a negative light."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "left",
+    "cluster": "de49e401fb66",
+    "coverage": 1
+  },
+  {
+    "outlet": "Washington Examiner",
+    "title": "Hochul extends New York data center moratorium through end of 2027",
+    "link": "https://www.washingtonexaminer.com/policy/energy-and-environment/4844544/kathy-hochul-new-york-data-center-moratorium-2027/",
+    "summary": "Gov. Kathy Hochul (D-NY) extended New York’s moratorium on data center construction through the end of next year and tightened some of the strictest restrictions on building the artificial intelligence infrastructure hubs in the country.",
+    "published": "2026-12-24T23:57:26+00:00",
+    "id": "5ddc80c87eea",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 12,
+    "leanWhy": "The piece is mostly a factual recap of the law's provisions. It notes bipartisan interest in regulation, and the only quoted voice is Hochul's, whose framing about Big Tech and electric bills gets the most space. That gives a mild tilt toward the governor's presentation.",
+    "signals": [
+      {
+        "type": "Source selection",
+        "quote": "“If Big Tech wants to do business in New York, these companies will have to pay their own electric bills, invest in our communities, and give New Yorkers a say in what gets built in their own backyards,”",
+        "why": "The governor's populist framing is quoted at length, and the excerpt includes no industry or critic response."
+      },
+      {
+        "type": "Framing",
+        "quote": "as Americans have grappled with a growing affordability crisis",
+        "why": "It adopts the affordability-crisis framing as background fact without attribution."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "left",
+    "cluster": "5ddc80c87eea",
+    "coverage": 1
+  },
+  {
+    "outlet": "NBC News",
+    "title": "Trump says he will sign chips export control bill",
+    "link": "https://www.nbcnews.com/nightly-news/video/trump-says-he-will-sign-chips-export-control-bill-275871813800",
+    "summary": "President Trump says he will sign the chip export bill that sailed through Congress with unanimous votes in both chambers. NBC News Julie Tsirkin reports.",
+    "published": "2026-12-24T23:52:34+00:00",
+    "id": "85bf4c23ca02",
+    "basis": "summary",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 3,
+    "leanWhy": "Only a headline and short feed summary were available. It states that Trump will sign a bill that passed both chambers unanimously, with no loaded wording or partisan sourcing.",
+    "signals": [],
+    "confidence": "medium",
+    "storyChoice": "neither",
+    "cluster": "983f3417053e",
+    "coverage": 3
+  },
+  {
+    "outlet": "Fox",
+    "title": "The Hitchhiker’s Guide to the stalled defense bill and why Congress can’t be recalled to pass it",
+    "link": "https://www.foxnews.com/politics/hitchhikers-guide-stalled-defense-bill-why-congress-cant-be-recalled-pass-it",
+    "summary": "Congress fails to pass the annual defense bill for the first time in 65 years as the war in Iran divides lawmakers, leaving troops with a 3% pay raise.",
+    "published": "2026-12-24T23:39:27+00:00",
+    "id": "e502d9731db0",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 12,
+    "leanWhy": "The piece is mostly a straight recap of the stalled defense bill. It quotes Republicans and Democrats about equally, and the Democratic side gets a quote and some explanation too. There is a slight tilt from the breezy tone and from the line that Democrats were \"a little surprised\", which reads as sympathetic to them. That is offset by the GOP attacks that are quoted at length.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "Democrats were a little surprised that Republicans didn’t share their eagerness to stop the war in Iran.",
+        "why": "This puts the dispute in terms of Democratic expectations and the midterm results, which slightly favors the Democratic account."
+      },
+      {
+        "type": "Source selection",
+        "quote": "\"Democrats have basically shot (the military) the middle finger right before Christmas. Good job, guys,\"",
+        "why": "The piece gives space to a harsh partisan quote, and the Republican attacks come before the Democratic reply."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "neither",
+    "cluster": "e502d9731db0",
+    "coverage": 1
+  },
+  {
+    "outlet": "The Guardian",
+    "title": "Hegseth reportedly approves Pentagon support for ICE deportation flights",
+    "link": "https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights",
+    "summary": "Internal memo said military brass had approved 800 flight mission hours for support for next year Pete Hegseth , the US defense secretary, has approved Pentagon support of US Immigration and Customs Enforcement ( ICE ) deportation flights from the US next year, according to reports on Thursday.",
+    "published": "2026-12-24T22:56:45+00:00",
+    "id": "8bc74a5dce24",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": -22,
+    "spin": 20,
+    "leanWhy": "The piece is mostly factual reporting of a memo, with numbers and sources attributed. It leans slightly left through \"controversial\" and the emphasis on operational breakdowns, legal challenges and a Democratic lawmakers' report, with no administration defense of the policy beyond an older Hegseth quote.",
+    "signals": [
+      {
+        "type": "Loaded language",
+        "quote": "in a controversial departmental crossover",
+        "why": "The narrator labels the arrangement controversial in its own voice without attribution."
+      },
+      {
+        "type": "Framing",
+        "quote": "is widely seen as architect of Trump's anti-immigration policies across government departments, including the deportations of undocumented children",
+        "why": "This characterization uses critics' framing, 'anti-immigration', and adds a charged detail."
+      },
+      {
+        "type": "Source selection",
+        "quote": "A report prepared by Democratic lawmakers in December 2025 noted that the Pentagon had dedicated at least $2bn",
+        "why": "It cites Democratic critics as the closing source and gives no current administration response."
+      },
+      {
+        "type": "Framing",
+        "quote": "ICE has faced a number of operational breakdowns and legal challenges",
+        "why": "It stresses failures and legal setbacks, which sets a critical tone."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "left",
+    "cluster": "8bc74a5dce24",
+    "coverage": 1
+  },
+  {
+    "outlet": "Washington Examiner",
+    "title": "Trump plans to ‘figure out’ need for military action against Cuba over next few weeks",
+    "link": "https://www.washingtonexaminer.com/policy/defense/4844511/trump-plans-figure-out-need-military-action-cuba-next-few-weeks/",
+    "summary": "President Donald Trump said on Thursday that the U.S. government will move to review whether there is a need for the administration to take military action in Cuba within the next few weeks. “We don’t know, but over the next couple of weeks we’ll figure it out,” the president told NBC News in a phone […]",
+    "published": "2026-12-24T22:49:31+00:00",
+    "id": "42e8f631d971",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": -22,
+    "spin": 18,
+    "leanWhy": "The piece is mostly a straight recap of Trump's and Rubio's quotes, but its framing leans critical. It points out that Congress wasn't consulted before the Iran conflict, and a Democratic senator's constitutional objection gets the last word.",
+    "signals": [
+      {
+        "type": "Source selection",
+        "quote": "If he fails to do that, he’s violating, in my view, the Constitution.”",
+        "why": "The article ends on a Democratic senator's constitutional objection, and no administration rebuttal follows it."
+      },
+      {
+        "type": "Framing",
+        "quote": "The Trump administration notably did not discuss with Congress the need to go to war with Iran publicly until after the conflict had already started.",
+        "why": "The word 'notably' and the Iran precedent frame the Cuba plans as a pattern of bypassing Congress."
+      },
+      {
+        "type": "Framing",
+        "quote": "raising questions about a possible military operation",
+        "why": "The sentence frames the military exercises as cause for alarm without naming who is raising the questions."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "left",
+    "cluster": "36c0ffd061d3",
+    "coverage": 2
+  },
+  {
+    "outlet": "Washington Examiner",
+    "title": "USDA secretary speaks out after court blocks Christmas emails to federal workers",
+    "link": "https://www.washingtonexaminer.com/news/justice/4844487/brooke-rollins-appeals-court-christmas-emails-usda/",
+    "summary": "Agriculture Secretary Brooke Rollins called out the 9th Circuit Court of Appeals on Wednesday evening for blocking her from sending Christmas-themed emails to federal employees.",
+    "published": "2026-12-24T22:26:20+00:00",
+    "id": "592875a91998",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 30,
+    "spin": 30,
+    "leanWhy": "The piece centers Rollins's response and the dissent. It quotes the dissent at length and says nothing from the majority opinion. The headline and lead say the court \"blocked Christmas emails\", which fits the right-coded religious-liberty frame. Democracy Forward gets a short closing section and is labeled \"Left-leaning\".",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "blocking her from sending Christmas-themed emails to federal employees",
+        "why": "This reduces an Establishment Clause injunction to a ban on Christmas greetings, which is the framing the right favors."
+      },
+      {
+        "type": "Source selection",
+        "quote": "“The Secretary of the Department of Agriculture wants to send her employees a well-meaning email addressing the real, historical meaning of Christmas,”",
+        "why": "The excerpt gives the dissent's reasoning at length and does not quote the majority's reasoning."
+      },
+      {
+        "type": "Loaded language",
+        "quote": "Left-leaning groups filed the case in May",
+        "why": "Only the plaintiffs get a partisan label, which casts the suit as ideological."
+      },
+      {
+        "type": "Framing",
+        "quote": "who called the ruling a “lawless” attack on the Trump administration",
+        "why": "The excerpt relays the dissent's charge of lawlessness and gives no response from the majority."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "right",
+    "cluster": "592875a91998",
+    "coverage": 2
+  },
+  {
+    "outlet": "NBC News",
+    "title": "Family of girl wounded in Oregon school shooting sues suspect’s mother for $100M",
+    "link": "https://www.nbcnews.com/news/us-news/family-girl-wounded-oregon-school-shooting-sues-suspects-mother-rcna616341",
+    "summary": "The parents of a 7-year-old girl who survived an October school shooting have filed a $100 million lawsuit against the teenage suspect’s mother, alleging she was negligent when she bought her son the 12-gauge shotgun used to kill three students and a teacher.",
+    "published": "2026-12-24T21:09:19+00:00",
+    "id": "9eb21f592a6c",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 10,
+    "leanWhy": "This is a straight news account of a lawsuit, with allegations attributed to the complaint and the attorney. The mother could not be reached for comment, so her side is absent. The detailed injury list and the focus on negligent gun access and social media lightly echo gun-prevention and platform-responsibility framings. The piece also notes that a bystander stopped the shooter.",
+    "signals": [
+      {
+        "type": "Source selection",
+        "quote": "This is the family’s first step in determining the identities of all who share responsibility for this tragedy",
+        "why": "The plaintiff's attorney is the only voice quoted, which is expected for a complaint but leaves the defense side unheard."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "left",
+    "cluster": "9eb21f592a6c",
+    "coverage": 1
+  },
+  {
+    "outlet": "BBC",
+    "title": "Demand for cash jumps in Canada after cyber-attack warning",
+    "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+    "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+    "published": "2026-12-24T19:16:27+00:00",
+    "id": "267035b1cb49",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 8,
+    "leanWhy": "This is a straight news report on a government preparedness advisory and its effect on cash demand, sourced to the central bank, banks, Desjardins and an ATM operator. It has no partisan framing, and the sources largely reassure readers, so it doesn't tilt toward either side.",
+    "signals": [],
+    "confidence": "high",
+    "storyChoice": "neither",
+    "cluster": "267035b1cb49",
+    "coverage": 1
+  },
+  {
+    "outlet": "NBC News",
+    "title": "Trump tells NBC News he won't veto chip export controls bill",
+    "link": "https://www.nbcnews.com/now/video/trump-tells-nbc-news-he-won-t-veto-chip-export-controls-bill-275849797917",
+    "summary": "President Donald Trump told NBC News that, despite his misgivings, he will sign sweeping new export controls into law that Congress unanimously passed this week.",
+    "published": "2026-12-24T18:45:53+00:00",
+    "id": "c74aaa2d21a5",
+    "basis": "summary",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 5,
+    "leanWhy": "Only the headline and a short feed summary were available. They read as a straightforward report of Trump's stated intent to sign a unanimously passed bill, and neither shows partisan framing. The phrase \"despite his misgivings\" adds a slight note of tension but is attributed to Trump's own comments.",
+    "signals": [],
+    "confidence": "medium",
+    "storyChoice": "neither",
+    "cluster": "983f3417053e",
+    "coverage": 3
+  },
+  {
+    "outlet": "CBS News",
     "title": "Trump says he will sign export controls bill into law",
     "link": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
     "summary": "President Trump told NBC News that he would sign the export controls bill into law \"soon, as it gets sent to me.\"",
@@ -22,8 +420,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "b9b8cde7e0fa",
-    "coverage": 2
+    "cluster": "983f3417053e",
+    "coverage": 3
   },
   {
     "outlet": "CBS News",
@@ -49,7 +447,7 @@
     "confidence": "medium",
     "storyChoice": "left",
     "cluster": "1b870ccb17fe",
-    "coverage": 2
+    "coverage": 1
   },
   {
     "outlet": "Fox",
@@ -187,8 +585,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "b9b8cde7e0fa",
-    "coverage": 2
+    "cluster": "983f3417053e",
+    "coverage": 3
   },
   {
     "outlet": "Fox",
@@ -228,8 +626,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "right",
-    "cluster": "e39f463e8e0c",
-    "coverage": 1
+    "cluster": "592875a91998",
+    "coverage": 2
   },
   {
     "outlet": "NBC News",
@@ -810,6 +1208,32 @@
     "coverage": 1
   },
   {
+    "outlet": "NPR",
+    "title": "After Democrats won big in the midterms, there could be more swing states in 2028",
+    "link": "https://www.npr.org/2026/12/24/nx-s1-6078525/after-democrats-won-big-in-the-midterms-there-could-be-more-swing-states-in-2028",
+    "summary": "With the presidential election kick-off looming and a significant midterm election shift toward Democrats in the rearview mirror, the map of swing states may be evolving.",
+    "published": "2026-12-24T09:48:04+00:00",
+    "id": "d5a0922bbe0c",
+    "basis": "summary",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 12,
+    "leanWhy": "Only a headline and a short feed summary were available. The headline's \"won big\" and the focus on an expanding map lean slightly toward a Democratic-favorable view, but the framing is mostly analytical and hedged (\"could be\", \"may be evolving\").",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "After Democrats won big in the midterms",
+        "why": "Leads with a Democratic success and treats it as the cause of a wider 2028 battleground, which gives a mildly favorable tone."
+      }
+    ],
+    "confidence": "low",
+    "storyChoice": "left",
+    "cluster": "d5a0922bbe0c",
+    "coverage": 1
+  },
+  {
     "outlet": "Fox",
     "title": "Federal judge tosses lawsuit seeking to block Trump's Miami presidential library",
     "link": "https://www.foxnews.com/politics/trump-miami-presidential-library-lawsuit-dismissed",
@@ -870,6 +1294,26 @@
     "storyChoice": "left",
     "cluster": "f88582d934c4",
     "coverage": 1
+  },
+  {
+    "outlet": "NPR",
+    "title": "U.S. and China agree to extend their trade truce for 6 months",
+    "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+    "summary": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.",
+    "published": "2026-12-24T06:33:05+00:00",
+    "id": "093066dc68b9",
+    "basis": "summary",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 5,
+    "leanWhy": "Only a headline and a short feed summary were available. Both state the trade truce extension and its terms in neutral, factual language, with no loaded wording or one-sided sourcing.",
+    "signals": [],
+    "confidence": "medium",
+    "storyChoice": "neither",
+    "cluster": "093066dc68b9",
+    "coverage": 4
   },
   {
     "outlet": "Fox",
@@ -967,7 +1411,7 @@
     "confidence": "medium",
     "storyChoice": "neither",
     "cluster": "d88cb0c52e44",
-    "coverage": 4
+    "coverage": 3
   },
   {
     "outlet": "Washington Examiner",
@@ -1049,7 +1493,7 @@
     "confidence": "medium",
     "storyChoice": "left",
     "cluster": "d88cb0c52e44",
-    "coverage": 4
+    "coverage": 3
   },
   {
     "outlet": "Daily Caller",
@@ -1207,8 +1651,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "d45ab673f18a",
-    "coverage": 3
+    "cluster": "f36409e32c3e",
+    "coverage": 2
   },
   {
     "outlet": "NBC News",
@@ -1227,8 +1671,8 @@
     "signals": [],
     "confidence": "low",
     "storyChoice": "neither",
-    "cluster": "74a3180773b3",
-    "coverage": 3
+    "cluster": "093066dc68b9",
+    "coverage": 4
   },
   {
     "outlet": "BBC",
@@ -1253,8 +1697,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "74a3180773b3",
-    "coverage": 3
+    "cluster": "093066dc68b9",
+    "coverage": 4
   },
   {
     "outlet": "CBS News",
@@ -1326,7 +1770,7 @@
     "confidence": "low",
     "storyChoice": "neither",
     "cluster": "d88cb0c52e44",
-    "coverage": 4
+    "coverage": 3
   },
   {
     "outlet": "NBC News",
@@ -1413,8 +1857,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "1b870ccb17fe",
-    "coverage": 2
+    "cluster": "98dd3f3d99eb",
+    "coverage": 1
   },
   {
     "outlet": "Washington Examiner",
@@ -1537,8 +1981,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "74a3180773b3",
-    "coverage": 3
+    "cluster": "093066dc68b9",
+    "coverage": 4
   },
   {
     "outlet": "Washington Examiner",
@@ -1818,8 +2262,8 @@
     "signals": [],
     "leanWhy": "Not enough text was available to judge slant fairly.",
     "confidence": "low",
-    "cluster": "b9b8cde7e0fa",
-    "coverage": 2
+    "cluster": "983f3417053e",
+    "coverage": 3
   },
   {
     "outlet": "BBC",
@@ -1900,8 +2344,8 @@
     "signals": [],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "74a3180773b3",
-    "coverage": 3
+    "cluster": "093066dc68b9",
+    "coverage": 4
   },
   {
     "outlet": "Washington Examiner",
@@ -2039,8 +2483,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "d88cb0c52e44",
-    "coverage": 4
+    "cluster": "da4a4c0d6cb4",
+    "coverage": 1
   },
   {
     "outlet": "The Guardian",
@@ -2076,7 +2520,7 @@
     "confidence": "medium",
     "storyChoice": "left",
     "cluster": "abf2c03dd72c",
-    "coverage": 2
+    "coverage": 1
   },
   {
     "outlet": "Washington Examiner",
@@ -2116,8 +2560,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "right",
-    "cluster": "d45ab673f18a",
-    "coverage": 3
+    "cluster": "cc4340b1b827",
+    "coverage": 2
   },
   {
     "outlet": "Washington Examiner",
@@ -2193,8 +2637,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "d45ab673f18a",
-    "coverage": 3
+    "cluster": "f36409e32c3e",
+    "coverage": 2
   },
   {
     "outlet": "Daily Caller",
@@ -2255,8 +2699,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "d45ab673f18a",
-    "coverage": 3
+    "cluster": "f36409e32c3e",
+    "coverage": 2
   },
   {
     "outlet": "CBS News",
@@ -2281,8 +2725,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "abf2c03dd72c",
-    "coverage": 2
+    "cluster": "11452f3fe6ac",
+    "coverage": 1
   },
   {
     "outlet": "Axios",
@@ -2368,8 +2812,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "d45ab673f18a",
-    "coverage": 3
+    "cluster": "cc4340b1b827",
+    "coverage": 2
   },
   {
     "outlet": "Fox",
@@ -2435,8 +2879,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "d88cb0c52e44",
-    "coverage": 4
+    "cluster": "19606155a7bd",
+    "coverage": 1
   },
   {
     "outlet": "Daily Caller",
@@ -3064,6 +3508,47 @@
     "confidence": "low",
     "storyChoice": "left",
     "cluster": "b53ea44ec1d1",
+    "coverage": 1
+  },
+  {
+    "outlet": "Daily Caller",
+    "title": "STATE OF WEDNESDAY: A Cautionary Christmas Tale From The Beltway",
+    "link": "https://dailycaller.com/2026/12/23/state-of-wednesday-christmas-trump-world-liberty-financial-sec-inquiry",
+    "summary": "It’s still worth celebrating",
+    "published": "2026-12-23T15:00:00+00:00",
+    "id": "2b8288e49ecb",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": true,
+    "lean": -40,
+    "spin": 45,
+    "leanWhy": "This newsletter piece from a right-leaning outlet's editorial desk dwells on a probe closed under Trump and frames it as corruption. It uses a left-leaning think-tank source and loaded wording, and it offers no response from the administration or the company. The broader theme of press scrutiny of a insular Washington cuts across parties, but the main example hurts Trump.",
+    "signals": [
+      {
+        "type": "Loaded language",
+        "quote": "Amid all of the corruption, it’s worth taking stock",
+        "why": "It states corruption as settled fact in the opening framing."
+      },
+      {
+        "type": "Loaded language",
+        "quote": "a cushy charter from the Administration",
+        "why": "The word 'cushy' implies favoritism without evidence in the text."
+      },
+      {
+        "type": "Source selection",
+        "quote": "“this level of corruption always ends in tears.”",
+        "why": "The only outside commentary is a critic, and no response from Trump, the company or the SEC appears."
+      },
+      {
+        "type": "Framing",
+        "quote": "Americans are justified in demanding a certain level of transparency.",
+        "why": "It presents a conclusion of wrongdoing-adjacent concern even though the SEC says the inquiry never became a full investigation."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "left",
+    "cluster": "2b8288e49ecb",
     "coverage": 1
   },
   {
@@ -5298,6 +5783,37 @@
   },
   {
     "outlet": "Daily Caller",
+    "title": "America’s Largest Power Grid Sounds Alarm As Electricity Shortfall More Than Doubles",
+    "link": "https://dailycaller.com/2026/12/22/pjm-capacity-auction-price-cap-data-centers-david-mills-power-bills",
+    "summary": "‘The reliability shortfall is serious’",
+    "published": "2026-12-22T21:47:11+00:00",
+    "id": "fa40afa1d2af",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 15,
+    "leanWhy": "The piece is mostly a factual recap of the PJM auction results. It relies on PJM officials and a consumer advocate, and it doesn't assign blame to a political side. The alarm in the headline matches PJM's own wording, and the focus is on data-center demand and consumer costs, a theme that fits energy-cost framing without clearly favoring either coalition.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "America’s Largest Power Grid Sounds Alarm As Electricity Shortfall More Than Doubles",
+        "why": "The headline stresses alarm and escalation, which is mildly sensational, though the excerpt supports it with PJM's own statements."
+      },
+      {
+        "type": "Source selection",
+        "quote": "“We know that starting 2025, Maryland residential customers started paying $15-$20 more a month for capacity",
+        "why": "The only outside voice is a consumer advocate who stresses bill increases, and no industry or data-center voice is quoted in the excerpt."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "neither",
+    "cluster": "fa40afa1d2af",
+    "coverage": 1
+  },
+  {
+    "outlet": "Daily Caller",
     "title": "American Workers Earning Lowest Share Of GDP Since Great Depression",
     "link": "https://dailycaller.com/2026/12/22/american-workers-share-less-of-the-wealth-than-ever-before",
     "summary": "‘Leverage’",
@@ -5864,6 +6380,37 @@
     "confidence": "medium",
     "storyChoice": "right",
     "cluster": "c1659ac56dd4",
+    "coverage": 1
+  },
+  {
+    "outlet": "Daily Caller",
+    "title": "Catholic Cardinal Returns To Gaza Church Struck By Israel",
+    "link": "https://dailycaller.com/2026/12/22/cardinal-pierbattista-pizzaballa-retunrs-holy-family-catholic-church-gaza",
+    "summary": "‘You are not forgotten’",
+    "published": "2026-12-22T19:11:57+00:00",
+    "id": "359b828b012c",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 12,
+    "leanWhy": "The piece is mostly attributed straight reporting. It includes the IDF's finding that the 2025 strike was unintentional and its denial of responsibility for the 2023 deaths. It leans slightly toward the Palestinian and Church account because the headline stresses \"Struck By Israel\" and the Patriarchate is the main source, including an uncontested \"cold blood\" quote.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "Catholic Cardinal Returns To Gaza Church Struck By Israel",
+        "why": "The headline puts Israel as the actor in the strike and leaves out the IDF's finding that it was unintentional."
+      },
+      {
+        "type": "Source selection",
+        "quote": "They were shot in cold blood inside the premises of the Parish, where there are no belligerents.",
+        "why": "The long, emotive quote from the Patriarchate gets more space than the IDF's brief, paraphrased denial."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "left",
+    "cluster": "359b828b012c",
     "coverage": 1
   },
   {
@@ -8870,606 +9417,6 @@
     "confidence": "low",
     "storyChoice": "neither",
     "cluster": "1861e3d7a89c",
-    "coverage": 1
-  },
-  {
-    "outlet": "Axios",
-    "title": "Scoop: Trump \"attaboy\" call for former aide Johnny McEntee amid 2028 buzz",
-    "link": "https://www.axios.com/2026/12/21/trump-mcentee-2028-buzz",
-    "summary": "President Trump had a \"friendly call\" Sunday with his former aide Johnny McEntee , after a speech that stoked online fervor for a 2028 presidential bid by McEntee, who has built a vocal following among hard-right young men.",
-    "published": "2026-12-21T19:24:46+00:00",
-    "id": "438d7d0dec28",
-    "basis": "summary",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 10,
-    "leanWhy": "Only a headline and feed summary were available. It reads as a scoop-style political item, with a mild tilt from describing McEntee's following as \"hard-right young men\", which is slightly characterizing but mostly descriptive.",
-    "signals": [
-      {
-        "type": "Loaded language",
-        "quote": "hard-right young men",
-        "why": "The label characterizes the audience ideologically and could imply an extreme base, though it is plausibly descriptive."
-      }
-    ],
-    "confidence": "low",
-    "storyChoice": "neither",
-    "cluster": "438d7d0dec28",
-    "coverage": 1
-  },
-  {
-    "outlet": "BBC",
-    "title": "Greenland's PM says plan made in case he was seized by US",
-    "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
-    "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
-    "published": "2026-12-21T16:47:35+00:00",
-    "id": "e0fcbea15833",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": -14,
-    "spin": 12,
-    "leanWhy": "The piece is mostly straight reporting, but it relies on Greenlandic officials' emotional quotes and European criticism of Trump. It includes no US administration response, which gives a subtle tilt toward the alliance-minded, anti-Trump framing. It does supply context on the Trump position, the September deal and the Maduro charges.",
-    "signals": [
-      {
-        "type": "Source selection",
-        "quote": "\"utterly macabre\"",
-        "why": "The emotionally charged quotes come only from Greenlandic officials, and no US official responds."
-      },
-      {
-        "type": "Framing",
-        "quote": "risk a dangerous downward spiral",
-        "why": "It ends the Trump-related context with European leaders' critical joint statement and gives no administration rebuttal."
-      },
-      {
-        "type": "Framing",
-        "quote": "Trump later backed down on his threat",
-        "why": "This phrasing frames the outcome as a retreat by Trump, though the deal also gave the US new bases."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "left",
-    "cluster": "e0fcbea15833",
-    "coverage": 1
-  },
-  {
-    "outlet": "Washington Examiner",
-    "title": "Iran’s gallows cannot extinguish the spirit of resistance",
-    "link": "https://www.washingtonexaminer.com/op-eds/4839402/iran-political-executions-2026/",
-    "summary": "The number of political executions in Iran has increased by 175% so far in 2026 compared with the entirety of 2025. According to figures compiled by the Iran Human Rights Society, at least 55 political prisoners and protesters have been executed, up from 20 the previous year.",
-    "published": "2026-12-21T15:00:00+00:00",
-    "id": "69d60448cc48",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": true,
-    "lean": 0,
-    "spin": 50,
-    "leanWhy": "This is a thesis-headline commentary piece that condemns Iran's executions and praises resistance. It doesn't map cleanly onto US left/right framing, since it's human-rights criticism of a foreign government. Its main slant is sympathy toward the MEK opposition group, which it presents as \"Iran's main opposition movement.\"",
-    "signals": [
-      {
-        "type": "Loaded language",
-        "quote": "Iran’s gallows cannot extinguish the spirit of resistance",
-        "why": "The headline is a rhetorical thesis that romanticizes resistance rather than reporting facts."
-      },
-      {
-        "type": "Framing",
-        "quote": "a ruling establishment increasingly reliant on repression and a society where resistance continues to find expression",
-        "why": "It casts the situation as a simple confrontation between the regime and society, going beyond the statistics."
-      },
-      {
-        "type": "Source selection",
-        "quote": "Iran’s main opposition movement, the People’s Mojahedin Organization of Iran (PMOI/MEK)",
-        "why": "It describes the MEK as the main opposition and relies on a single source for the figures, so the framing is favorable to the group."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "neither",
-    "cluster": "69d60448cc48",
-    "coverage": 1
-  },
-  {
-    "outlet": "Daily Caller",
-    "title": "Editor Daily Rundown: Vance Addresses TPUSA’s Americafest",
-    "link": "https://dailycaller.com/2026/12/21/jd-vance-tpusa-charlie-kirk-america-first-movement",
-    "summary": "‘We fight for them’",
-    "published": "2026-12-21T14:55:16+00:00",
-    "id": "1c951da53b35",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 45,
-    "spin": 30,
-    "leanWhy": "The excerpt is a rundown item that reproduces Vance's speech in all caps. It uses his words as the narrative (\"reminds the crowd what we are fighting for\") and includes no outside voices, context or criticism. The \"we\" phrasing puts the writer inside the movement.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "Vice President JD Vance reminds the crowd what we are fighting for",
-        "why": "The writer uses first-person plural \"we\" and adopts the speaker's cause as their own."
-      },
-      {
-        "type": "Source selection",
-        "quote": "WE FIGHT FOR THEM. THAT’S WHY THIS MOVEMENT EXISTS",
-        "why": "Only Vance's own words appear, with no other perspective or context, so the piece works as a promotional amplification."
-      },
-      {
-        "type": "Framing",
-        "quote": "JD VANCE TAKES THE STAGE AT TPUSA’S AMERICAFEST IN PHOENIX",
-        "why": "The dramatic all-caps staging gives the event a celebratory tone."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "right",
-    "cluster": "1c951da53b35",
-    "coverage": 1
-  },
-  {
-    "outlet": "CBS News",
-    "title": "Amy Klobuchar to appoint Rep. Kelly Morrison to fill her U.S. Senate seat",
-    "link": "https://www.cbsnews.com/news/gov-elect-amy-klobuchar-to-appoint-rep-kelly-morrison-to-senate/",
-    "summary": "Morrison, a Democrat who represents Minnesota's 3rd Congressional District, will hold the seat until a special election in the fall.",
-    "published": "2026-12-21T14:52:30+00:00",
-    "id": "3bb16d313f78",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 5,
-    "leanWhy": "This is a straightforward announcement report. It relies on the appointer's and appointee's own statements, which include partisan lines, but the text presents them as direct quotes. No outside or opposing voices appear, so there is a slight tilt toward the Democratic framing.",
-    "signals": [
-      {
-        "type": "Source selection",
-        "quote": "She knows how to stand up to the Trump Administration and fight for Minnesotans' rights.",
-        "why": "The excerpt quotes only the Democratic principals, with no Republican or independent reaction, so their framing goes unchallenged."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "neither",
-    "cluster": "3bb16d313f78",
-    "coverage": 1
-  },
-  {
-    "outlet": "The Guardian",
-    "title": "House to vote on bill to tighten export controls on advanced chips after Nvidia scandal – US politics live",
-    "link": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
-    "summary": "US lawmakers want to further crack down on Chinese access to advanced chipmaking equipment Sign up for the Breaking News US email Minnesota Governor-elect Amy Klobuchar, a Democrat, has appointed Rep. Kelly Morrison to fill her Senate seat after Klobuchar is sworn into office next year.",
-    "published": "2026-12-21T14:47:42+00:00",
-    "id": "2be8ba273d0f",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": -15,
-    "spin": 15,
-    "leanWhy": "The lead item on the chip bill is mostly factual, with a Democrat and a Republican both quoted. Later blog items use mildly unflattering framing of Trump and his allies, such as \"a trade war with Canada that he started\" and the \"before she was for him\" angle, which gives a slight left tilt.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "Amid an escalating trade war with Canada that he started",
-        "why": "It assigns blame to Trump in the narrator's own voice instead of attributing it."
-      },
-      {
-        "type": "Framing",
-        "quote": "she, like Waltz, was very publicly against the US president before she was for him",
-        "why": "It stresses past opposition to Trump to cast his hires as inconsistent."
-      },
-      {
-        "type": "Loaded language",
-        "quote": "a scandal engulfs chipmaker Nvidia and its CEO",
-        "why": "The dramatic wording presents the scandal as settled and sweeping, and the excerpt gives no detail on it."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "neither",
-    "cluster": "2be8ba273d0f",
-    "coverage": 1
-  },
-  {
-    "outlet": "BBC",
-    "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
-    "link": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
-    "summary": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
-    "published": "2026-12-21T14:29:03+00:00",
-    "id": "3fa17a695513",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": -15,
-    "spin": 12,
-    "leanWhy": "The piece is mostly straight reporting of a lawsuit, with attribution to the plaintiffs. But it gives the plaintiffs, the Canadian prime minister and the Rochester mayor the quotes, and the White House appears only as \"did not immediately respond\", so the framing tilts against Trump's action.",
-    "signals": [
-      {
-        "type": "Source selection",
-        "quote": "\"Lake Ontario is part of our identity,\" Malik Evans, the mayor of Rochester, told the New York Times.",
-        "why": "Opposing voices supply all the quoted material, and no one defends the renaming."
-      },
-      {
-        "type": "Framing",
-        "quote": "The President has no authority to unilaterally rename geographic features on a whim, out of pique, for personal convenience, or as a tool in a trade war,",
-        "why": "The sharpest quoted language comes from the plaintiffs and is left unanswered, though it is attributed."
-      },
-      {
-        "type": "Framing",
-        "quote": "swapping the Alaskan peak's indigenous name to a previous moniker inspired by a former US president.",
-        "why": "The background paragraph puts the earlier renamings in a slightly pejorative light with the word \"moniker\" and by stressing the indigenous name."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "left",
-    "cluster": "3fa17a695513",
-    "coverage": 1
-  },
-  {
-    "outlet": "CBS News",
-    "title": "House to take up bills aimed at tightening AI export controls",
-    "link": "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/",
-    "summary": "A trio of bills had wide bipartisan support and passed without objection early Sunday during an overnight session as senators wrapped up their work for the year.",
-    "published": "2026-12-21T14:20:05+00:00",
-    "id": "eb694071c19d",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": -22,
-    "spin": 22,
-    "leanWhy": "The piece is mostly a bipartisan legislative recap. It tilts slightly toward the Democratic side. It leads with Warren, stresses the Trump administration's handling of exports, describes Lutnick as \"defiant,\" and gives Huang's Trump ties and donation extra space.",
-    "signals": [
-      {
-        "type": "Loaded language",
-        "quote": "he defiantly refused to take responsibility",
-        "why": "This characterizes Lutnick's testimony in a negative way instead of neutrally reporting his statements."
-      },
-      {
-        "type": "Framing",
-        "quote": "his company donated $25 million to the White House ballroom project",
-        "why": "This detail links Nvidia to Trump and implies undue influence, and the excerpt gives no context for it."
-      },
-      {
-        "type": "Framing",
-        "quote": "after Mr. Trump intervened with Nvidia's board of directors",
-        "why": "The excerpt stresses Trump's personal involvement, which puts the administration in a bad light."
-      },
-      {
-        "type": "Source selection",
-        "quote": "Congress is rushing to clamp down on national security risks",
-        "why": "The opening frame is urgent and alarmed, and it centers the administration's failures. The sourcing is Warren, a Democrat, and Kennedy, a Republican critic."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "left",
-    "cluster": "eb694071c19d",
-    "coverage": 1
-  },
-  {
-    "outlet": "Washington Examiner",
-    "title": "Brains behind Trump’s 2024 podcast strategy joins White House",
-    "link": "https://www.washingtonexaminer.com/news/white-house/4841108/brains-behind-trump-2024-podcast-strategy-joins-white-house/",
-    "summary": "The man credited with helping President Donald Trump connect to young voters and win reelection in 2024 is joining the White House as a communications adviser. Alex Bruesewitz is heading to Washington after helping Trump land appearances on high-profile “new media” platforms that reached millions of younger voters two…",
-    "published": "2026-12-21T14:06:15+00:00",
-    "id": "58a43e8cad08",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 12,
-    "spin": 10,
-    "leanWhy": "The piece is a short personnel report that credits the adviser with Trump's youth outreach and 2024 win. The headline's \"brains behind\" is admiring, and the text includes no critics or outside sourcing beyond Politico.",
-    "signals": [
-      {
-        "type": "Loaded language",
-        "quote": "Brains behind Trump’s 2024 podcast strategy",
-        "why": "The admiring headline phrase credits one person with the strategy's success."
-      },
-      {
-        "type": "Framing",
-        "quote": "The man credited with helping President Donald Trump connect to young voters and win reelection in 2024",
-        "why": "It adopts the credit-giving narrative without any independent assessment or counterpoint."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "right",
-    "cluster": "58a43e8cad08",
-    "coverage": 1
-  },
-  {
-    "outlet": "Washington Examiner",
-    "title": "Trump saved taxpayers twice as much as Obama wasted on Medicare",
-    "link": "https://www.washingtonexaminer.com/op-eds/4838466/medicare-fraud-crackdown-end-cmmi/",
-    "summary": "There is some great news for taxpayers coming from the Trump administration. President Donald Trump and Vice President JD Vance’s crackdown on Medicare fraud saved taxpayers more than $40 billion last year alone, using statistics from the Centers for Medicare & Medicaid Services.",
-    "published": "2026-12-21T14:00:00+00:00",
-    "id": "8ba662147652",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": true,
-    "lean": 85,
-    "spin": 70,
-    "leanWhy": "The piece is a commentary that praises the Trump administration's Medicare fraud crackdown and disparages Obama's CMMI as a failed \"big-government\" program. It uses celebratory, loaded language and gives no opposing view in the excerpt, and it leans on one agency statistic for a sweeping comparison.",
-    "signals": [
-      {
-        "type": "Loaded language",
-        "quote": "There is some great news for taxpayers coming from the Trump administration.",
-        "why": "Opens with celebratory framing that casts the administration's actions as plainly good news."
-      },
-      {
-        "type": "Loaded language",
-        "quote": "convoluted big-government \"solution\"",
-        "why": "Scare quotes and pejoratives dismiss Obama-era policy without evidence in the excerpt."
-      },
-      {
-        "type": "Framing",
-        "quote": "night-and-day difference",
-        "why": "Presents a stark contrast between the two administrations, and the headline's comparison of savings to waste is built on it."
-      },
-      {
-        "type": "Framing",
-        "quote": "It has not.",
-        "why": "Asserts CMMI's failure flatly, with no supporting data or counterview in the excerpt."
-      }
-    ],
-    "confidence": "high",
-    "storyChoice": "right",
-    "cluster": "8ba662147652",
-    "coverage": 1
-  },
-  {
-    "outlet": "Washington Examiner",
-    "title": "Preventing policy whiplash in Washington",
-    "link": "https://www.washingtonexaminer.com/op-eds/4838525/open-primaries-policy-stability-business/",
-    "summary": "Businesses make investment decisions that stretch 10, 20, or 30 years into the future. Washington increasingly struggles to make decisions that last beyond the next election or government shutdown. That mismatch is becoming a serious problem for the economy.",
-    "published": "2026-12-21T14:00:00+00:00",
-    "id": "a5ac670a1413",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": true,
-    "lean": 0,
-    "spin": 25,
-    "leanWhy": "The piece reads as a thesis-driven commentary arguing that policy instability harms investment. It blames both parties' swings in control and names no side, though the focus on power plants and transmission lines and the business-certainty framing tilt very slightly toward growth-oriented, pro-investment concerns. The excerpt is short, so the lean is hard to judge.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "That mismatch is becoming a serious problem for the economy.",
-        "why": "It states a strong conclusion as settled fact, without evidence in the excerpt."
-      }
-    ],
-    "confidence": "low",
-    "storyChoice": "neither",
-    "cluster": "a5ac670a1413",
-    "coverage": 1
-  },
-  {
-    "outlet": "Washington Examiner",
-    "title": "Arizona wants to repeal the question",
-    "link": "https://www.washingtonexaminer.com/op-eds/4839430/rnc-v-mi-familia-vota-noncitizen-voter-roll-purge/",
-    "summary": "Supreme Court Chief Justice John Roberts reached for football on Dec. 8. If a fan runs onto the field and catches a pass, he asked from the bench, “would you say he’s an ineligible receiver?” Of course you wouldn’t. He’s a fan. (Every youth coach has met him. He’s usually somebody’s uncle.) He was testing […]",
-    "published": "2026-12-21T14:00:00+00:00",
-    "id": "92749a5c493a",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": true,
-    "lean": 35,
-    "spin": 40,
-    "leanWhy": "The piece reads as a column, with a thesis-style headline and a wry voice. It dwells on the justices who seemed open to the RNC's argument, and it frames Fontes's repeal offer as a way to dodge the court. Only the RNC-friendly reading of the argument is shown in the excerpt. The excerpt is short, so confidence is limited.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "Arizona wants to repeal the question",
-        "why": "The headline casts the Democratic official's proposal as an attempt to make the legal question go away."
-      },
-      {
-        "type": "Source selection",
-        "quote": "He and Justice Neil Gorsuch sounded open to the Republican National Committee’s answer",
-        "why": "It stresses the justices who leaned toward the RNC and gives no counterargument from the other side."
-      },
-      {
-        "type": "Framing",
-        "quote": "offered another way out",
-        "why": "The phrase suggests the Democrats are escaping review rather than resolving the dispute."
-      },
-      {
-        "type": "Loaded language",
-        "quote": "Of course you wouldn’t. He’s a fan.",
-        "why": "The folksy analogy treats the RNC's reading as plain common sense."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "right",
-    "cluster": "92749a5c493a",
-    "coverage": 1
-  },
-  {
-    "outlet": "The Guardian",
-    "title": "New York governor Kathy Hochul endorses AOC in US Senate race",
-    "link": "https://www.theguardian.com/us-news/2026/dec/21/aoc-senate-race-hochul",
-    "summary": "Hochul backs the progressive Democratic congresswoman’s 2028 bid for the upper chamber of Congress New York governor Kathy Hochul has endorsed Alexandria Ocasio-Cortez in her run for the US Senate , throwing her weight behind the progressive Democratic congresswoman’s 2028 bid for the upper chamber.",
-    "published": "2026-12-21T13:57:40+00:00",
-    "id": "7599a0d63f62",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": -10,
-    "spin": 8,
-    "leanWhy": "This is a mostly factual endorsement report that relies on quotes from Hochul and Ocasio-Cortez, as relayed by NBC. It leans slightly left because only Democratic voices appear and the descriptions of Ocasio-Cortez are flattering, such as \"well-funded\" and \"most prominent\". No Republican or critical view is included.",
-    "signals": [
-      {
-        "type": "Source selection",
-        "quote": "“Congresswoman Ocasio-Cortez and I believe Democrats must be a party where working people see themselves",
-        "why": "The sourcing is only the two Democrats and their own framing, with no critics or opposing views."
-      },
-      {
-        "type": "Framing",
-        "quote": "one of her party’s most prominent and well-funded figures",
-        "why": "This is a favorable characterization that presents her as a strong frontrunner."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "left",
-    "cluster": "7599a0d63f62",
-    "coverage": 1
-  },
-  {
-    "outlet": "Fox",
-    "title": "Senate balks at some Trump nominees, confirming dozens of others",
-    "link": "https://www.foxnews.com/politics/senate-balks-some-trump-nominees-confirming-dozens-others",
-    "summary": "The Senate blocked Donald Trump's picks for the FTC and Colombia ambassadorship after GOP defections, while confirming Brian Johnson to lead the CFPB.",
-    "published": "2026-12-21T13:36:34+00:00",
-    "id": "33b13252ce36",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": -15,
-    "spin": 15,
-    "leanWhy": "The piece is mostly factual vote reporting with named senators and tallies, but it uses some framing that favors the anti-Trump side, such as \"sharp farewell rebuke\" and \"surrendered GOP-led Congress.\" Schumer's quote gets prominent placement, and the White House response is only noted as requested, not received.",
-    "signals": [
-      {
-        "type": "Loaded language",
-        "quote": "Those defeats offered a sharp farewell rebuke from a small bloc of outgoing anti-Trump Republicans",
-        "why": "Characterizes the defections as a rebuke, which emphasizes Trump's setback."
-      },
-      {
-        "type": "Loaded language",
-        "quote": "surrendered GOP-led Congress",
-        "why": "The word 'surrendered' is a dramatic, editorial-sounding description of the loss of the majority."
-      },
-      {
-        "type": "Source selection",
-        "quote": "We thwarted Donald Trump’s desire to turn the GAO from a watchdog into a lapdog,",
-        "why": "The only extended quote is from Schumer, and the White House side is not represented."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "left",
-    "cluster": "33b13252ce36",
-    "coverage": 1
-  },
-  {
-    "outlet": "NBC News",
-    "title": "JD Vance Booed as Frustration Grows Within Republican Party",
-    "link": "https://www.today.com/video/jd-vance-hits-back-at-hecklers-during-conservative-conference-275638853965",
-    "summary": "As Republicans prepare to give up control to Democrats, the Trump administration is facing new pressure coming from its own base. Vice President JD Vance was booed and jeered while addressing conservative activists over the weekend with chants of “never Vance.” NBC’s Kelly O’Donnell reports for TODAY.",
-    "published": "2026-12-21T12:26:27+00:00",
-    "id": "f5d0510b3f55",
-    "basis": "summary",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": -15,
-    "spin": 25,
-    "leanWhy": "Only a headline and a short feed summary were available. The framing stresses GOP disunity (\"Booed,\" \"frustration grows,\" \"give up control to Democrats,\" \"never Vance\"), which mildly favors the left. The summary gives no context on scale or sourcing, so confidence is low.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "As Republicans prepare to give up control to Democrats",
-        "why": "It presents Republican loss of control as a settled backdrop and sets a narrative of party decline."
-      },
-      {
-        "type": "Loaded language",
-        "quote": "booed and jeered",
-        "why": "Pairing two vivid verbs stresses the hostile reception and may make a single event look like a broader revolt."
-      }
-    ],
-    "confidence": "low",
-    "storyChoice": "left",
-    "cluster": "f5d0510b3f55",
-    "coverage": 1
-  },
-  {
-    "outlet": "NPR",
-    "title": "GOP-led Congress tackles its last priorities. And, Israel's protests turn violent",
-    "link": "https://www.npr.org/2026/12/21/g-s1-160662/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent",
-    "summary": "Senators burned the midnight oil this weekend to finish a slate of priorities before Democrats take control of Congress. And, some protests against Israel's new government turned violent.",
-    "published": "2026-12-21T12:10:21+00:00",
-    "id": "8068f5c97dc4",
-    "basis": "summary",
-    "political": true,
-    "scorable": false,
-    "opinion": false,
-    "lean": null,
-    "spin": null,
-    "signals": [],
-    "leanWhy": "Not enough text was available to judge slant fairly.",
-    "confidence": "low",
-    "cluster": "8068f5c97dc4",
-    "coverage": 1
-  },
-  {
-    "outlet": "NPR",
-    "title": "Trump faces pushback from his own party on major issues",
-    "link": "https://www.npr.org/2026/12/21/nx-s1-6087142/as-congressional-term-ended-trump-faced-pushback-from-his-own-party-on-major-issues",
-    "summary": "The end of the congressional term came with unusual pushback on President Trump from members of his own party. Will it last?",
-    "published": "2026-12-21T12:10:20+00:00",
-    "id": "cca9ec674d4b",
-    "basis": "summary",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 15,
-    "leanWhy": "Only a headline and a short feed summary were available. The framing of GOP pushback on Trump is mostly descriptive, though \"unusual pushback\" and the question \"Will it last?\" lightly stress Republican division. That emphasis could mildly favor Democrats.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "unusual pushback on President Trump from members of his own party",
-        "why": "Stresses intra-party dissent as unusual, which highlights Trump's difficulties."
-      }
-    ],
-    "confidence": "low",
-    "storyChoice": "left",
-    "cluster": "cca9ec674d4b",
-    "coverage": 1
-  },
-  {
-    "outlet": "NPR",
-    "title": "GOP strategist on how Trump might adjust as Democrats take control of Congress",
-    "link": "https://www.npr.org/2026/12/21/nx-s1-6085238/gop-strategist-on-how-trump-might-adjust-as-democrats-take-control-of-congress",
-    "summary": "How will President Trump adjust his strategy and style of governance now that he has lost control of Congress? Leila Fadel asks GOP strategist Ron Bonjean.",
-    "published": "2026-12-21T12:10:08+00:00",
-    "id": "7c462b1d42c5",
-    "basis": "summary",
-    "political": true,
-    "scorable": false,
-    "opinion": false,
-    "lean": null,
-    "spin": null,
-    "signals": [],
-    "leanWhy": "Not enough text was available to judge slant fairly.",
-    "confidence": "low",
-    "cluster": "7c462b1d42c5",
-    "coverage": 1
-  },
-  {
-    "outlet": "NPR",
-    "title": "Turning Point USA event reveals division over the GOP's future",
-    "link": "https://www.npr.org/2026/12/21/nx-s1-6087146/vice-president-jd-vance-faces-jeers-at-turning-point-usa-event",
-    "summary": "At the annual America Fest gathering of Turning Point USA, a division on views for the future of the Republican Party became apparent when Vice President JD Vance faced boos.",
-    "published": "2026-12-21T12:10:05+00:00",
-    "id": "391d94cc5f0a",
-    "basis": "summary",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 15,
-    "leanWhy": "Only a headline and a short feed summary were available. The framing of intra-GOP division, with Vance facing boos, is mostly descriptive, though emphasizing the boos is a mild embarrassment angle for the right.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "Vice President JD Vance faced boos",
-        "why": "Leading with the boos highlights a moment of discomfort for a Republican figure as evidence of division."
-      }
-    ],
-    "confidence": "low",
-    "storyChoice": "left",
-    "cluster": "391d94cc5f0a",
     "coverage": 1
   }
 ]
