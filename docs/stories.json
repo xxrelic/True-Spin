@@ -1,5 +1,298 @@
 [
   {
+    "outlet": "CBS News",
+    "title": "Trump marks Christmas with holiday greetings and political grievances",
+    "link": "https://www.cbsnews.com/video/trump-marks-christmas-with-holiday-greetings-and-political-grievances/",
+    "summary": "In a 372 -word post, President Trump sent out warm holiday wishes while also venting political grievances and blasting criminals. Jonah Kaplan reports.",
+    "published": "2026-12-26T00:40:51+00:00",
+    "id": "85a23b2fb898",
+    "basis": "summary",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": -15,
+    "spin": 20,
+    "leanWhy": "Only the headline and a short feed summary were available. The pairing of \"holiday greetings\" with \"political grievances\" and the phrase \"venting... blasting\" lightly frames Trump's Christmas message as petty, which tilts mildly left.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "holiday greetings and political grievances",
+        "why": "Setting a festive message against 'grievances' stresses the combative side of the post."
+      },
+      {
+        "type": "Loaded language",
+        "quote": "venting political grievances and blasting criminals",
+        "why": "'Venting' and 'blasting' are charged verbs that portray the post as an angry outburst."
+      }
+    ],
+    "confidence": "low",
+    "storyChoice": "left",
+    "cluster": "85a23b2fb898",
+    "coverage": 3
+  },
+  {
+    "outlet": "NBC News",
+    "title": "Russia launches new attack on Ukraine as Christmas ceasefire expires",
+    "link": "https://www.nbcnews.com/nightly-news/video/russia-launches-new-attack-on-ukraine-as-christmas-ceasefire-expires-275898437692",
+    "summary": "After a 48 hour respite from the war, Russia took just moments to launch a new assault on Kyiv. NBC News’ Raf Sanchez reports.",
+    "published": "2026-12-25T23:50:18+00:00",
+    "id": "604d0a40a9b6",
+    "basis": "summary",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 15,
+    "leanWhy": "Only a headline and short feed summary were available. The phrase \"took just moments to launch a new assault\" casts Russia as eager to resume fighting, which is mildly loaded. It is a foreign-war report with no domestic left/right framing, so the lean is slight.",
+    "signals": [
+      {
+        "type": "Loaded language",
+        "quote": "Russia took just moments to launch a new assault on Kyiv",
+        "why": "The wording stresses how fast Russia resumed attacks, which implies bad faith, and the summary gives no context on who broke the truce or on any competing claims."
+      }
+    ],
+    "confidence": "low",
+    "storyChoice": "neither",
+    "cluster": "604d0a40a9b6",
+    "coverage": 2
+  },
+  {
+    "outlet": "NPR",
+    "title": "Faith leaders warn AI personhood would harm society",
+    "link": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+    "summary": "Leaders across faiths and the political spectrum warn that giving artificial intelligence legal rights would harm society. \"Human identity and human destiny are at stake,\" they write in an open letter.",
+    "published": "2026-12-25T22:23:20+00:00",
+    "id": "04f93adaede8",
+    "basis": "summary",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 15,
+    "leanWhy": "Only a headline and a short feed summary were available. The item reports an open letter from faith leaders \"across faiths and the political spectrum\" against AI legal personhood. The frame is cross-cutting (religion, anti-Big Tech, tech skepticism), and only the letter's side is quoted, which gives a slight tilt toward the religious/skeptic view.",
+    "signals": [
+      {
+        "type": "Source selection",
+        "quote": "\"Human identity and human destiny are at stake,\" they write in an open letter.",
+        "why": "Only the letter's alarmed framing is quoted, with no counterview visible in the summary."
+      }
+    ],
+    "confidence": "low",
+    "storyChoice": "neither",
+    "cluster": "04f93adaede8",
+    "coverage": 1
+  },
+  {
+    "outlet": "Fox",
+    "title": "Federal judge rules ICE violated Mexican man's rights in viral Seattle airport arrest",
+    "link": "https://www.foxnews.com/us/federal-judge-rules-ice-violated-mexican-mans-rights-viral-seattle-airport-arrest",
+    "summary": "Judge Tiffany M. Cartwright ruled ICE violated Ricardo Larrondo Mendoza's rights after his viral Seattle airport arrest, citing his pending asylum claim.",
+    "published": "2026-12-25T21:33:25+00:00",
+    "id": "a71da139f148",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": -14,
+    "spin": 12,
+    "leanWhy": "The piece is mostly a factual recap of court rulings, with ICE's allegations and the daughter's alleged coffee-throwing included. Its emphasis on the judge's findings (no criminal history, paperwork errors, years of legal status) and the lack of an ICE or DHS response in the excerpt give it a slight tilt toward the immigrant's side.",
+    "signals": [
+      {
+        "type": "Source selection",
+        "quote": "The judge said the government had little reason to suddenly incarcerate someone with no criminal history who posed no apparent danger or flight risk.",
+        "why": "The judge's critique of the government is given prominence, and no government rebuttal appears in the excerpt."
+      },
+      {
+        "type": "Framing",
+        "quote": "what she claimed were significant errors in federal paperwork",
+        "why": "The wording slightly distances the reporter from the judge's findings, yet the paperwork errors are still detailed at length, which stresses ICE's mistakes."
+      },
+      {
+        "type": "Framing",
+        "quote": "in what became a chaotic scene captured on viral video",
+        "why": "Dramatic framing of the arrest stresses the confrontation and the controversy over ICE's conduct."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "left",
+    "cluster": "a71da139f148",
+    "coverage": 2
+  },
+  {
+    "outlet": "BBC",
+    "title": "Bruce Willis' wife calls for US dementia registry",
+    "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+    "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
+    "published": "2026-12-25T21:01:04+00:00",
+    "id": "4243d693dce3",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 5,
+    "leanWhy": "This is a straight news report on a health-policy advocacy push. It attributes the claims to Heming Willis and gives context, such as the disputed prevalence estimates. The issue is a congressional request for disease data and research funding, and it has no clear left-right divide.",
+    "signals": [],
+    "confidence": "medium",
+    "storyChoice": "neither",
+    "cluster": "4243d693dce3",
+    "coverage": 2
+  },
+  {
+    "outlet": "The Guardian",
+    "title": "New York governor extends moratorium on datacenters until end of 2027",
+    "link": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
+    "summary": "Kathy Hochul hails ‘nation’s strongest safeguards’ against datacenters but critics say pause does not go far enough New York governor Kathy Hochul has extended the state’s moratorium on the development of new large datacenters to the end of 2027.",
+    "published": "2026-12-25T20:12:36+00:00",
+    "id": "d45e7778ba7c",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": -22,
+    "spin": 20,
+    "leanWhy": "The piece sources almost entirely from the Democratic sponsor, Hochul and an environmental group. It ends on the sponsor's anti-Big Tech, \"AI slop\" quote, and no industry, business or Republican critic of the moratorium is heard. The framing leans toward the left-coded regulation and climate frame, though the critique from the left that the bill doesn't go far enough adds some balance, and anti-Big Tech sentiment crosses party lines.",
+    "signals": [
+      {
+        "type": "Source selection",
+        "quote": "“We should not have to sacrifice our water, our energy, our green space and local communities for big tech and specifically for generative AI, which is oftentimes used for things like AI slop.”",
+        "why": "The sponsor gets the last word with a strongly worded argument, and no industry or opposing voice is quoted."
+      },
+      {
+        "type": "Framing",
+        "quote": "Kathy Hochul hails ‘nation’s strongest safeguards’ against datacenters",
+        "why": "The headline summary adopts the governor's own promotional framing as its lead."
+      },
+      {
+        "type": "Omission",
+        "quote": "Hochul said earlier this year that she would not consider an absolute moratorium on new projects and noted that some local governments receive considerable revenue from datacenters.",
+        "why": "Economic arguments for datacenters appear only as a brief aside, and no business or growth-focused voice is quoted."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "left",
+    "cluster": "d45e7778ba7c",
+    "coverage": 2
+  },
+  {
+    "outlet": "NBC News",
+    "title": "New law on Epstein files sparks fight between Democrats and DOJ",
+    "link": "https://www.nbcnews.com/politics/congress/new-epstein-files-law-democrats-doj-robert-garcia-stanley-woodward-rcna616414",
+    "summary": "Rep. Robert Garcia accused the Trump administration of a “cover-up” after the Justice Department failed to provide requested documents on Jeffrey Epstein.",
+    "published": "2026-12-25T19:59:01+00:00",
+    "id": "e1e108e1fe82",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 12,
+    "leanWhy": "The piece is mostly straight reporting. It quotes Garcia at length and gives the DOJ's rebuttal from Woodward, including the legal argument that the law requires public availability rather than delivery to Congress. The headline and summary lean slightly toward Garcia's \"cover-up\" framing, and the long Garcia quotes get more space than the DOJ's reply.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "Rep. Robert Garcia accused the Trump administration of a “cover-up” after the Justice Department failed to provide requested documents",
+        "why": "The summary states the DOJ \"failed\" to provide documents, which adopts Garcia's framing, although the DOJ disputes that it had an obligation to."
+      },
+      {
+        "type": "Source selection",
+        "quote": "“This Christmas, Trump’s Department of Justice has signaled a clear intent to double down on its illegal White House cover-up,”",
+        "why": "A long, charged Garcia quote opens the piece and takes up more space than the DOJ's response."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "left",
+    "cluster": "e1e108e1fe82",
+    "coverage": 2
+  },
+  {
+    "outlet": "The Guardian",
+    "title": "‘Kept in the dark’: family of woman shot dead by Oregon police demand answers",
+    "link": "https://www.theguardian.com/us-news/2026/dec/25/oregon-police-shooting",
+    "summary": "Relatives say police have not been forthcoming about why unnamed officer shot and killed Katie Timmerman, 26 The family of a 26-year-old woman who was shot and killed by Oregon police while traveling for Christmas are demanding answers from law enforcement officials, who they claim have provided few details in the…",
+    "published": "2026-12-25T19:15:56+00:00",
+    "id": "53dba965ef70",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": -22,
+    "spin": 18,
+    "leanWhy": "The piece is built around the family's complaints about police transparency, using their quotes and a GoFundMe, which fits the left-coded frame of police accountability. It does include a police spokesperson's response and the store owner's statement, and it makes no claim about wrongdoing, so the tilt is modest.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "‘Kept in the dark’: family of woman shot dead by Oregon police demand answers",
+        "why": "The headline adopts the family's framing of police opacity as the main story."
+      },
+      {
+        "type": "Source selection",
+        "quote": "“I have this constant loop in my mind of how it must have felt for her to be shot like that, and I just sit and cry thinking of her all alone as she died.”",
+        "why": "Emotional family testimony takes up much of the excerpt, while the police side gets only a brief paraphrase."
+      },
+      {
+        "type": "Framing",
+        "quote": "it feels like they are intentionally being “kept in the dark”",
+        "why": "The family's suspicion of intentional concealment is relayed with little counterweight beyond a short police comment."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "left",
+    "cluster": "53dba965ef70",
+    "coverage": 2
+  },
+  {
+    "outlet": "Fox",
+    "title": "Beyond Trump: How conservatives are defining the GOP’s roadmap back to power",
+    "link": "https://www.foxnews.com/politics/beyond-trump-how-conservatives-defining-gops-roadmap-back-power",
+    "summary": "Tim Anderson says the GOP must break from Donald Trump after midterm losses, warning that tariffs and silence on Iran drove voters to reject the ticket.",
+    "published": "2026-12-25T19:00:57+00:00",
+    "id": "be25ef51805d",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 15,
+    "leanWhy": "The piece is an interview-based roundup of three conservatives with differing views on the GOP's path, including one who avoids criticizing Trump. The excerpt gives the most space to Anderson's anti-Trump critique, and his claims about why voters rejected the party are mostly presented without pushback. The framing is intra-GOP rather than partisan left versus right.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "And that quietness has become a repudiation by voters because we didn't stand up",
+        "why": "Anderson's causal explanation for the midterm losses is given at length, and the excerpt shows no counterweight to it."
+      },
+      {
+        "type": "Source selection",
+        "quote": "A southern House speaker took a different tack, steering clear of criticizing Trump",
+        "why": "The pro-Trump-compatible view gets only a brief summary in the excerpt, while Anderson's view gets extended direct quotes."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "left",
+    "cluster": "be25ef51805d",
+    "coverage": 1
+  },
+  {
+    "outlet": "Washington Examiner",
+    "title": "Pope Leo asks world to ‘wake up’ about AI during Christmas address",
+    "link": "https://www.washingtonexaminer.com/policy/technology/4844713/pope-leo-asks-world-wake-up-ai-christmas-address/",
+    "summary": "Pope Leo XIV called on the world to “wake up” to the risks of artificial intelligence during his annual Christmas address on Friday. Leo said that the holiday celebrating the birth of Jesus Christ “demands an awakening of our conscience” in the face of “extraordinary technological advances.” “The message of Christ’s…",
+    "published": "2026-12-25T18:50:06+00:00",
+    "id": "22a173569d63",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 5,
+    "leanWhy": "The piece is a straight recap of the Pope's Christmas address, built on his own quotes and his earlier teaching. Wariness of AI and Big Tech is a cross-cutting theme with religious framing, and the article adds no outside commentary or contested claims.",
+    "signals": [],
+    "confidence": "medium",
+    "storyChoice": "neither",
+    "cluster": "22a173569d63",
+    "coverage": 3
+  },
+  {
     "outlet": "Washington Examiner",
     "title": "Trump calls for crackdown on ‘sickos’ and ‘barbarians’ in Christmas message",
     "link": "https://www.washingtonexaminer.com/politics/4844706/trump-crackdown-on-sickos-barbarians-in-christmas-message/",
@@ -37,8 +330,39 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "b3c2caff1bdb",
-    "coverage": 2
+    "cluster": "85a23b2fb898",
+    "coverage": 3
+  },
+  {
+    "outlet": "Daily Caller",
+    "title": "E.J. ANTONI: The Economy Of Salvation",
+    "link": "https://dailycaller.com/2026/12/25/opinion-the-economy-of-salvation-ej-antoni",
+    "summary": "‘Many Americans are struggling to get through this Christmas season’",
+    "published": "2026-12-25T17:49:06+00:00",
+    "id": "06ef7390555a",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": true,
+    "lean": 22,
+    "spin": 20,
+    "leanWhy": "This is a Christian devotional essay that uses economic metaphors. Its right-leaning tilt comes from religious framing and a brief attribution of cost-of-living strain to inflation. It makes no direct partisan argument in the excerpt.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "because of inflation and the dramatically higher cost of living",
+        "why": "It states inflation as the cause of hardship without sourcing, which fits an economic-grievance frame that is usually aimed at the party in power."
+      },
+      {
+        "type": "Framing",
+        "quote": "Anything less is to devalue human life and indirectly reject God’s gift.",
+        "why": "It makes a religious moral argument about the value of human life, which fits the religious frame the right commonly uses on life issues."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "right",
+    "cluster": "06ef7390555a",
+    "coverage": 1
   },
   {
     "outlet": "NBC News",
@@ -94,8 +418,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "d63e9800e67b",
-    "coverage": 2
+    "cluster": "22a173569d63",
+    "coverage": 3
   },
   {
     "outlet": "The Guardian",
@@ -176,8 +500,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "right",
-    "cluster": "b3c2caff1bdb",
-    "coverage": 2
+    "cluster": "85a23b2fb898",
+    "coverage": 3
   },
   {
     "outlet": "Daily Caller",
@@ -382,7 +706,7 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "1d8533601ca6",
+    "cluster": "9a125b63bd6e",
     "coverage": 5
   },
   {
@@ -419,6 +743,78 @@
     "confidence": "medium",
     "storyChoice": "right",
     "cluster": "a3472b3611f1",
+    "coverage": 1
+  },
+  {
+    "outlet": "Daily Caller",
+    "title": "Drivers Catch Christmas Break On Gas Prices Even As Iran Claims New Tanker Hits",
+    "link": "https://dailycaller.com/2026/12/25/gas-prices-falling-christmas-iran-tanker-attacks-strait-of-hormuz-aaa",
+    "summary": "‘Since November began, gas prices have fallen 68¢/gallon’",
+    "published": "2026-12-25T15:05:00+00:00",
+    "id": "91fbf8bacfd9",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 18,
+    "spin": 20,
+    "leanWhy": "The headline and summary lead with the falling-price framing, using the Trump administration's Energy Secretary's quote, and the excerpt includes the administration's line that Trump understands affordable energy. The piece also reports that prices are higher than last year and that the average for the period is a record high, so it is fairly balanced in substance.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "Drivers Catch Christmas Break On Gas Prices",
+        "why": "The upbeat headline stresses the price relief, while the excerpt shows prices are still higher than a year ago."
+      },
+      {
+        "type": "Source selection",
+        "quote": "“Since November began, gas prices have fallen 68¢/gallon,”",
+        "why": "The feed summary uses the administration official's promotional claim as the headline takeaway, and the claim covers a longer period than the AAA data cited."
+      },
+      {
+        "type": "Source selection",
+        "quote": "“President [Donald] Trump understands that affordable, reliable energy is the foundation of American prosperity,”",
+        "why": "The article repeats the administration's credit-claiming line without a counterpoint."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "right",
+    "cluster": "91fbf8bacfd9",
+    "coverage": 1
+  },
+  {
+    "outlet": "Daily Caller",
+    "title": "South Carolina County Leader Stands By Flock Limits As Misuse Cases Pile Up",
+    "link": "https://dailycaller.com/2026/12/25/south-carolina-sheriff-state-investigate-flock-misuse",
+    "summary": "",
+    "published": "2026-12-25T15:01:02+00:00",
+    "id": "b84560fa2a1f",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 22,
+    "leanWhy": "The piece is mostly straight reporting, but it centers the county chairman's anti-surveillance view and an ACLU lawyer, with the sheriffs' association position given only through a letter. The main frame is privacy and surveillance, which appeals across the spectrum, so no partisan side is clearly favored.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "one county leader won’t back down from his fight to restrict them",
+        "why": "The headline and lede cast the chairman as a determined protagonist and the misuse cases as vindication."
+      },
+      {
+        "type": "Source selection",
+        "quote": "“So if you are using these systems, you are acknowledging, you are accepting the fact that these abuses are going to happen,”",
+        "why": "The ACLU critic gets the extended last word, and no defender of Flock or police use is quoted directly."
+      },
+      {
+        "type": "Framing",
+        "quote": "The reported abuses across South Carolina only reinforce my conviction",
+        "why": "The chairman's self-validating quote opens the piece, which implies the misuse cases prove his position."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "neither",
+    "cluster": "b84560fa2a1f",
     "coverage": 1
   },
   {
@@ -464,8 +860,8 @@
     "signals": [],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "d63e9800e67b",
-    "coverage": 2
+    "cluster": "22a173569d63",
+    "coverage": 3
   },
   {
     "outlet": "The Guardian",
@@ -500,8 +896,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "71e6c03bd432",
-    "coverage": 1
+    "cluster": "e1e108e1fe82",
+    "coverage": 2
   },
   {
     "outlet": "Fox",
@@ -607,7 +1003,7 @@
     "signals": [],
     "leanWhy": "Not enough text was available to judge slant fairly.",
     "confidence": "low",
-    "cluster": "1d8533601ca6",
+    "cluster": "9a125b63bd6e",
     "coverage": 5
   },
   {
@@ -885,7 +1281,7 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "637847b88982",
+    "cluster": "a71da139f148",
     "coverage": 2
   },
   {
@@ -905,8 +1301,8 @@
     "signals": [],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "ae103c4bd358",
-    "coverage": 1
+    "cluster": "4243d693dce3",
+    "coverage": 2
   },
   {
     "outlet": "Washington Examiner",
@@ -973,7 +1369,7 @@
     "confidence": "medium",
     "storyChoice": "right",
     "cluster": "35a1780714cd",
-    "coverage": 2
+    "coverage": 1
   },
   {
     "outlet": "CBS News",
@@ -1037,7 +1433,7 @@
     "signals": [],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "1d8533601ca6",
+    "cluster": "9a125b63bd6e",
     "coverage": 5
   },
   {
@@ -1068,7 +1464,7 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "1d8533601ca6",
+    "cluster": "9a125b63bd6e",
     "coverage": 5
   },
   {
@@ -1104,8 +1500,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "637847b88982",
-    "coverage": 2
+    "cluster": "de49e401fb66",
+    "coverage": 1
   },
   {
     "outlet": "Washington Examiner",
@@ -1135,8 +1531,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "5ddc80c87eea",
-    "coverage": 1
+    "cluster": "d45e7778ba7c",
+    "coverage": 2
   },
   {
     "outlet": "NBC News",
@@ -1155,7 +1551,7 @@
     "signals": [],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "1d8533601ca6",
+    "cluster": "9a125b63bd6e",
     "coverage": 5
   },
   {
@@ -1446,7 +1842,7 @@
     "signals": [],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "1d8533601ca6",
+    "cluster": "9a125b63bd6e",
     "coverage": 5
   },
   {
@@ -1503,7 +1899,7 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "1d8533601ca6",
+    "cluster": "9a125b63bd6e",
     "coverage": 5
   },
   {
@@ -1714,7 +2110,7 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "62df4be05f58",
+    "cluster": "604d0a40a9b6",
     "coverage": 2
   },
   {
@@ -1740,7 +2136,7 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "1d8533601ca6",
+    "cluster": "9a125b63bd6e",
     "coverage": 5
   },
   {
@@ -2105,8 +2501,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "905e8167e3da",
-    "coverage": 1
+    "cluster": "53dba965ef70",
+    "coverage": 2
   },
   {
     "outlet": "Fox",
@@ -2141,8 +2537,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "right",
-    "cluster": "35a1780714cd",
-    "coverage": 2
+    "cluster": "73b128e74d50",
+    "coverage": 1
   },
   {
     "outlet": "The Guardian",
@@ -2228,8 +2624,8 @@
     "signals": [],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "62df4be05f58",
-    "coverage": 2
+    "cluster": "8d8100131da5",
+    "coverage": 3
   },
   {
     "outlet": "Fox",
@@ -2401,8 +2797,8 @@
     "signals": [],
     "leanWhy": "Not enough text was available to judge slant fairly.",
     "confidence": "low",
-    "cluster": "62df4be05f58",
-    "coverage": 2
+    "cluster": "ef284bb2ae91",
+    "coverage": 1
   },
   {
     "outlet": "Axios",
@@ -3105,7 +3501,7 @@
     "confidence": "low",
     "storyChoice": "neither",
     "cluster": "8d8100131da5",
-    "coverage": 2
+    "coverage": 3
   },
   {
     "outlet": "CBS News",
@@ -3177,7 +3573,7 @@
     "confidence": "low",
     "storyChoice": "neither",
     "cluster": "8d8100131da5",
-    "coverage": 2
+    "coverage": 3
   },
   {
     "outlet": "NPR",
@@ -8769,8 +9165,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "60544a1781cb",
-    "coverage": 2
+    "cluster": "e054ac6af104",
+    "coverage": 1
   },
   {
     "outlet": "BBC",
@@ -8928,8 +9324,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "1b7102406efb",
-    "coverage": 2
+    "cluster": "5c1d0a1c47f8",
+    "coverage": 1
   },
   {
     "outlet": "Fox",
@@ -9114,423 +9510,6 @@
     "confidence": "medium",
     "storyChoice": "left",
     "cluster": "acd9ea1bac58",
-    "coverage": 1
-  },
-  {
-    "outlet": "Fox",
-    "title": "Pro-life group sets 'modest' bar on abortion for 2028 GOP field with Iowa pledge",
-    "link": "https://www.foxnews.com/politics/pro-life-group-sets-modest-bar-abortion-2028-gop-field-iowa-pledge",
-    "summary": "Susan B. Anthony Pro-Life America launched an Iowa voter pledge demanding 2028 GOP hopefuls back abortion restrictions to reach the White House.",
-    "published": "2026-12-22T04:20:55+00:00",
-    "id": "0735ce9190b1",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 30,
-    "spin": 25,
-    "leanWhy": "The article relies almost entirely on the pro-life group's president, who gets long uncontested quotes. It adopts the group's own framing (\"modest\" bar, \"the baby can feel pain\") and includes no abortion-rights or critical voices in the excerpt.",
-    "signals": [
-      {
-        "type": "Source selection",
-        "quote": "Dannenfelser told Fox News Digital on Monday.",
-        "why": "Dannenfelser is the only source, and her long quotes run without rebuttal or outside context."
-      },
-      {
-        "type": "Framing",
-        "quote": "Pro-life group sets 'modest' bar on abortion",
-        "why": "The headline uses the group's own self-description, 'modest', for a pledge that backs national abortion restrictions."
-      },
-      {
-        "type": "Framing",
-        "quote": "\"at least by the point the baby can feel pain\"",
-        "why": "The pledge language is repeated without noting that the fetal pain claim is disputed."
-      },
-      {
-        "type": "Omission",
-        "quote": "The reason abortions are up in this country nationally is because of the flow of abortion drugs",
-        "why": "This causal claim is left unchallenged and no data or opposing view is given."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "right",
-    "cluster": "0735ce9190b1",
-    "coverage": 1
-  },
-  {
-    "outlet": "CBS News",
-    "title": "Abdul El-Sayed will take oath in January using Michigan's oldest known Quran",
-    "link": "https://www.cbsnews.com/news/el-sayed-senate-oath-michigan-oldest-known-quran/",
-    "summary": "Sen.-elect Abdul El-Sayed, 42, will take the oath in January on a Quran held at the University of Michigan's Bentley Historical Library. Its director says that, as far as is known, it has the oldest provenance in the state.",
-    "published": "2026-12-22T04:18:24+00:00",
-    "id": "d79962bd874f",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": -12,
-    "spin": 8,
-    "leanWhy": "The piece is mostly a factual, sourced account of the Quran's provenance and the swearing-in plan. It tilts slightly left by ending on the constitutional bar to religious tests, which sets the earlier questions about his faith as improper, and by giving no space to critics.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "According to Article VI of the Constitution, no religious test is required as a qualification for any office.",
-        "why": "Ending on this line casts the earlier questions about his religion as constitutionally improper, and no one gets to respond."
-      },
-      {
-        "type": "Source selection",
-        "quote": "questions about his allegiance to the Constitution were asked in the context of his religious background",
-        "why": "The criticism is summarized in one vague sentence plus a single town-hall question, and no critics or Republicans are quoted."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "left",
-    "cluster": "d79962bd874f",
-    "coverage": 1
-  },
-  {
-    "outlet": "Washington Examiner",
-    "title": "Red Cross says it was not consulted on reported GSA sale of headquarters",
-    "link": "https://www.washingtonexaminer.com/news/white-house/4842277/red-cross-not-consulted-gsa-sale-headquarters/",
-    "summary": "The Red Cross said it was not informed about the reported sale of its headquarters by the General Services Administration to President Donald Trump’s library foundation, adding that the organization sees “no legal basis” for the purchase of its historic building.",
-    "published": "2026-12-22T04:02:16+00:00",
-    "id": "deb4311a2d02",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": -15,
-    "spin": 12,
-    "leanWhy": "The short excerpt leads with the Red Cross's objection (\"no legal basis\") and notes the price is under 25% of assessed value. That emphasis puts the deal in a questionable light, and the excerpt has no GSA or Trump foundation response. The attribution to the Washington Post report is proper, and the piece is mostly factual.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "less than 25% of the assessed value of the property",
-        "why": "Stressing the discount implies a below-market deal favoring Trump's foundation, with no counter-context in the excerpt."
-      },
-      {
-        "type": "Source selection",
-        "quote": "sees “no legal basis” for the purchase",
-        "why": "The Red Cross's critical statement leads the piece, and the excerpt has no response from the GSA or the foundation."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "left",
-    "cluster": "deb4311a2d02",
-    "coverage": 1
-  },
-  {
-    "outlet": "The Guardian",
-    "title": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it?",
-    "link": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
-    "summary": "Export controls bill passed through Congress with overwhelming support in the House but has riled Beijing and allies in Europe The US Congress has voted overwhelmingly to approve legislation aimed at tightening US semiconductor export controls amid pressure to crack down on China’s access to sensitive American…",
-    "published": "2026-12-22T03:55:45+00:00",
-    "id": "60544a1781cb",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 8,
-    "leanWhy": "The excerpt is a short explainer-style intro that states the bill's passage, Beijing's and the EU's objections, and uncertainty over Trump's signature. It uses wire-style neutral framing with no loaded language, though only the opening is available.",
-    "signals": [],
-    "confidence": "medium",
-    "storyChoice": "neither",
-    "cluster": "60544a1781cb",
-    "coverage": 2
-  },
-  {
-    "outlet": "CBS News",
-    "title": "Ambassador who spied for Cuba agrees to be stripped of U.S. citizenship",
-    "link": "https://www.cbsnews.com/news/victor-manuel-rocha-cuba-spy-us-citizenship/",
-    "summary": "Victor Manuel Rocha was arrested in 2023 and later sentenced to 15 years in federal prison after admitting he worked for decades as a covert agent for Cuba.",
-    "published": "2026-12-22T03:35:37+00:00",
-    "id": "1b7102406efb",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 12,
-    "leanWhy": "This is a mostly factual wire-style account of a court filing and its background, with attribution to the attorney and the judge. The mention of Rocha's support for Trump is sourced and relevant, but it adds a slight political angle that could be read as mildly embarrassing to the right.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "one of the longest-running betrayals in the history of the foreign service",
-        "why": "This is strong characterization, but it is fairly standard for the case and not partisan."
-      },
-      {
-        "type": "Emphasis",
-        "quote": "an \"over-the-top Donald Trump guy.\"",
-        "why": "Including this quote links the spy to Trump support, a detail that gives the story a mild partisan edge."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "neither",
-    "cluster": "1b7102406efb",
-    "coverage": 2
-  },
-  {
-    "outlet": "BBC",
-    "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
-    "link": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
-    "summary": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
-    "published": "2026-12-22T03:30:59+00:00",
-    "id": "553d1c87bdcc",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 8,
-    "leanWhy": "This is mostly straight reporting. It attributes the figures to the Trump administration and includes both Bessent's praise and a Cato Institute critique that the Treasury stretched congressional intent. The mention that most accounts are unclaimed and the \"world's first trillionaire\" detail add slight skeptical context, but they don't push a conclusion.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "Musk, the world's first trillionaire, sent a message to parents",
-        "why": "Stressing Musk's wealth adds a subtle skeptical frame to the philanthropy story."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "right",
-    "cluster": "553d1c87bdcc",
-    "coverage": 1
-  },
-  {
-    "outlet": "Fox",
-    "title": "Judge rips into father who received max sentence for burning 3-year-old: 'You will die in prison'",
-    "link": "https://www.foxnews.com/us/judge-rips-father-who-received-max-sentence-burning-3-year-old-you-die-prison",
-    "summary": "Joshua Bennett Dornellas got life plus 155 years in Georgia for kidnapping his son and setting the truck on fire with the boy trapped inside.",
-    "published": "2026-12-22T02:49:20+00:00",
-    "id": "21112f61c406",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 10,
-    "spin": 10,
-    "leanWhy": "This is a mostly factual crime and sentencing recap. It leads with the judge's harsh condemnation and the victim's suffering, which fits the victims-first, punishment-focused frame. It mentions the parents' plea for mental health treatment only briefly, and the judge rejects it right away.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "Judge rips into father who received max sentence",
-        "why": "The headline stresses the judge's harsh rebuke and the maximum punishment, which favors a punitive, victims-first frame."
-      },
-      {
-        "type": "Source selection",
-        "quote": "Wasserman said he considered Dornellas beyond rehabilitation",
-        "why": "The rehabilitation and mental-health argument gets one sentence and is dismissed straight away by the judge."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "right",
-    "cluster": "21112f61c406",
-    "coverage": 1
-  },
-  {
-    "outlet": "Fox",
-    "title": "ASRA NOMANI: New Anthropic 'constitution' wants Claude AI to realize ‘dignity,’ ‘love’ and ‘fun’",
-    "link": "https://www.foxnews.com/politics/asra-nomani-anthropic-constitution-claude-ai-dignity-love-fun",
-    "summary": "Anthropic's San Francisco-based AI giant revised Claude's constitution to seek dignity, love and meaning, igniting backlash over machine sentience.",
-    "published": "2026-12-22T02:48:56+00:00",
-    "id": "f3fb67f892c7",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 30,
-    "spin": 40,
-    "leanWhy": "The piece frames Anthropic's constitution as an overreach (\"civil war,\" \"another front,\" \"anthropomorphizing\"). It quotes critics and skeptics at length and gives Anthropic's side only through its own document, and it ties the company to the \"doomers\" of effective altruism. The framing fits right-coded distrust of Big Tech and elites, though AI skepticism also appeals across the spectrum. The byline carries a commentary-style name, but the piece reads as news analysis.",
-    "signals": [
-      {
-        "type": "Loaded language",
-        "quote": "Y'all are a cult with delusions of grandeur who has epistemically insulated yourselves.",
-        "why": "The excerpt gives a harsh critic's quote prominent placement with no Anthropic reply."
-      },
-      {
-        "type": "Framing",
-        "quote": "opening another front in the battle over whether machines are sentient beings",
-        "why": "Militaristic framing casts the company as an aggressor in a culture-war-style fight."
-      },
-      {
-        "type": "Source selection",
-        "quote": "Among the skeptics to the Anthropic view is Hollywood actor and filmmaker Ben Affleck",
-        "why": "The skeptics it quotes are Shapiro and Affleck, and no defender of Anthropic's approach appears in the excerpt."
-      },
-      {
-        "type": "Framing",
-        "quote": "Some adherents, called \"doomers,\"",
-        "why": "It links the authors to a controversial movement, which casts the document as ideological."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "right",
-    "cluster": "f3fb67f892c7",
-    "coverage": 1
-  },
-  {
-    "outlet": "Washington Examiner",
-    "title": "Rubio announces nine visa revocations over alleged Chinese influence",
-    "link": "https://www.washingtonexaminer.com/policy/national-security/4842272/rubio-nine-visas-revoked-chinese-influence/",
-    "summary": "Secretary of State Marco Rubio announced Monday that the United States revoked the visas of nine foreign nationals accused of advancing Chinese interests at the expense of U.S. national security.",
-    "published": "2026-12-22T02:44:54+00:00",
-    "id": "b88f89af33a1",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 10,
-    "spin": 12,
-    "leanWhy": "The excerpt is a short, mostly factual account of the announcement, and it attributes the accusations to the State Department. It tilts slightly toward the administration's national-security framing because only the government's account appears, with no response from the people named or from outside observers.",
-    "signals": [
-      {
-        "type": "Source selection",
-        "quote": "accused by the State Department of facilitating Beijing’s efforts to expand its political and economic influence in the region",
-        "why": "The only source is the State Department, and the excerpt has no response from the accused or from independent experts."
-      },
-      {
-        "type": "Framing",
-        "quote": "advancing Chinese interests at the expense of U.S. national security",
-        "why": "This repeats the administration's security framing as the main lens for the story."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "right",
-    "cluster": "b88f89af33a1",
-    "coverage": 1
-  },
-  {
-    "outlet": "CBS News",
-    "title": "Judge orders release of woman in ICE arrest video at Seattle airport",
-    "link": "https://www.cbsnews.com/news/sofia-mejia-seattle-airport-ice-arrest-release-order/",
-    "summary": "Sofia Larrondo Hernandez Mejia, 25, and her father were arrested in November while traveling with other immediate family members to a baptism in California.",
-    "published": "2026-12-22T02:10:28+00:00",
-    "id": "56e3e52ead45",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": -22,
-    "spin": 20,
-    "leanWhy": "The piece is mostly standard wire-style reporting and includes ICE's coffee-throwing allegation and her denial. It tilts left through sympathetic sourcing (her lawyer, her citizen husband, the judge's rebuke) and emphasis on her clean record and family ties, while ICE gets only a brief statement.",
-    "signals": [
-      {
-        "type": "Source selection",
-        "quote": "\"You black out. You don't even know what's going on.",
-        "why": "A long, emotional quote from the citizen husband humanizes the family, and no comparable sympathetic voice appears for the agents."
-      },
-      {
-        "type": "Framing",
-        "quote": "The chaotic scene was captured on dramatic cellphone video and shared widely on social media.",
-        "why": "The wording stresses drama and the viral spread of the arrest, which supports a sympathetic reading."
-      },
-      {
-        "type": "Emphasis",
-        "quote": "cases like Petitioner's persist,",
-        "why": "The excerpt gives the judge's critique of ICE practices as unconstitutional the most weight and the last word on the legal question."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "left",
-    "cluster": "56e3e52ead45",
-    "coverage": 1
-  },
-  {
-    "outlet": "Daily Caller",
-    "title": "Boebert Resigns Less Than Two Weeks Before She Was Due To Leave Office, Launches Cameo Account",
-    "link": "https://dailycaller.com/2026/12/21/lauren-boebert-resigns-congress-cameo-account",
-    "summary": "‘I guess if I start posting to Cameo tonight, it’s tonight’",
-    "published": "2026-12-22T02:09:09+00:00",
-    "id": "43c5a28ad803",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": -15,
-    "spin": 15,
-    "leanWhy": "The piece is mostly factual and includes Boebert's own words, her savings claim and the ethics panel's finding that nothing backed the claims. The headline and lead emphasize the Cameo launch in a mildly mocking way, and a Democrat's jab gets space near the end.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "Boebert Resigns Less Than Two Weeks Before She Was Due To Leave Office, Launches Cameo Account",
-        "why": "The headline pairs the resignation with a Cameo account, which implies opportunism and sets a mildly mocking tone."
-      },
-      {
-        "type": "Source selection",
-        "quote": "Democratic Rep. Sarah McBride compared Boebert to a dismissed worker who then hands in a resignation",
-        "why": "A Democratic critic's jab is included as color, and the piece also notes Boebert's earlier Cameo account and questions about House honoraria limits."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "left",
-    "cluster": "43c5a28ad803",
-    "coverage": 1
-  },
-  {
-    "outlet": "Axios",
-    "title": "Assassinated scientist led Iran's chemical weapons effort, sources say",
-    "link": "https://www.axios.com/2026/12/22/assassinated-scientist-iran-chemical-weapons",
-    "summary": "The Iranian scientist who was assassinated in a Tehran suburb on Sunday was leading Iran's chemical weapons project, according to three sources with direct knowledge of the matter.",
-    "published": "2026-12-22T01:58:13+00:00",
-    "id": "08fec3293bff",
-    "basis": "summary",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 15,
-    "leanWhy": "Only a headline and a one-sentence feed summary were available. The wording is wire-style and attributes the claim to three unnamed sources, with no visible partisan framing. The anonymous sourcing leaves a mild tilt toward a justification narrative for the killing.",
-    "signals": [
-      {
-        "type": "Source selection",
-        "quote": "according to three sources with direct knowledge of the matter",
-        "why": "The central claim rests on unnamed sources, and no counter-view or official confirmation is visible in the excerpt."
-      }
-    ],
-    "confidence": "low",
-    "storyChoice": "neither",
-    "cluster": "08fec3293bff",
-    "coverage": 1
-  },
-  {
-    "outlet": "Fox",
-    "title": "Kentucky Democrat who campaigned on public safety lands behind bars weeks before taking office",
-    "link": "https://www.foxnews.com/politics/kentucky-democrat-who-campaigned-public-safety-lands-behind-bars-weeks-before-taking-office",
-    "summary": "Kentucky Democrat Kenya Wade says she was unaware of her October court date before her arrest on a traffic warrant in Louisville, weeks before taking office.",
-    "published": "2026-12-22T01:48:54+00:00",
-    "id": "2871855411f4",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 30,
-    "spin": 30,
-    "leanWhy": "The piece is mostly factual and cites court records and Wade's own statement. It leans right through a headline that contrasts \"public safety\" with \"behind bars,\" the prominent Libs of TikTok jab, and a long review of her past misconduct conviction, which goes well beyond the traffic warrant.",
-    "signals": [
-      {
-        "type": "Headline mismatch",
-        "quote": "Kentucky Democrat who campaigned on public safety lands behind bars weeks before taking office",
-        "why": "The headline stresses irony and her party label, and it leaves out that the arrest was for a fine-related traffic warrant that she paid right away."
-      },
-      {
-        "type": "Source selection",
-        "quote": "\"Democrats are really sending their best…\"",
-        "why": "The piece quotes a partisan conservative account's mocking jab and no response from the other side."
-      },
-      {
-        "type": "Framing",
-        "quote": "Friday's arrest was not Wade's first run-in with the law.",
-        "why": "It presents the arrest as part of a pattern and dwells on past misconduct details."
-      },
-      {
-        "type": "Loaded language",
-        "quote": "defending her latest run-in with the law",
-        "why": "The phrase \"latest run-in\" implies habitual lawbreaking."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "right",
-    "cluster": "2871855411f4",
     "coverage": 1
   }
 ]
