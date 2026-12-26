@@ -1,5 +1,252 @@
 [
   {
+    "outlet": "NPR",
+    "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+    "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+    "summary": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
+    "published": "2026-12-26T09:09:57+00:00",
+    "id": "ad45c658cd66",
+    "basis": "summary",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 8,
+    "leanWhy": "Only a headline and a short feed summary were available. They report a missile strike and its effect on Kyiv's water supply in plain terms, with no sourcing and little loaded language. The framing stresses civilian harm, but that follows from the reported event.",
+    "signals": [],
+    "confidence": "low",
+    "storyChoice": "neither",
+    "cluster": "ad45c658cd66",
+    "coverage": 3
+  },
+  {
+    "outlet": "The Guardian",
+    "title": "From AI crash to El Niño: five threats to the global economy in 2027",
+    "link": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+    "summary": "The world showed more resilience than expected in 2026, but a range of forces could upset its stability The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom.",
+    "published": "2026-12-26T08:00:16+00:00",
+    "id": "aa965b98ee39",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": -12,
+    "spin": 12,
+    "leanWhy": "This is mostly an analytical economic outlook that quotes economists and banks and gives both pessimistic and optimistic forecasts. A mild tilt appears in describing the Iran conflict as \"Donald Trump's war\" and the \"most significant negative factor,\" which puts the blame on the president.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "Donald Trump’s war on Iran was the most significant negative factor for the global economy in 2026",
+        "why": "It states flatly that the war was the biggest drag on the economy and ties it personally to Trump."
+      },
+      {
+        "type": "Framing",
+        "quote": "even if Trump is unable to extricate the US from the standoff with Iran",
+        "why": "It implies the US is stuck in the conflict because of Trump, without any sourcing for that."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "left",
+    "cluster": "aa965b98ee39",
+    "coverage": 1
+  },
+  {
+    "outlet": "Fox",
+    "title": "Previously deported illegal migrant wanted in fatal hit-and-run that killed father of four in Texas",
+    "link": "https://www.foxnews.com/us/previously-deported-illegal-migrant-wanted-fatal-hit-and-run-killed-father-four-texas",
+    "summary": "A deported migrant faces a warrant in the fatal Spring, Texas hit-and-run that killed a father of four, and his wife and daughter face charges.",
+    "published": "2026-12-26T07:30:24+00:00",
+    "id": "9bf9262b998f",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 25,
+    "spin": 22,
+    "leanWhy": "The piece is mostly a factual recap of a police news conference, but the headline and lead stress the suspect's immigration status (\"previously deported illegal migrant\"), which matches the right-coded frame of crime tied to illegal entry. Sourcing comes only from law enforcement, and the victim is presented sympathetically. The piece contains no broader context or opposing viewpoints.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "Previously deported illegal migrant wanted in fatal hit-and-run that killed father of four in Texas",
+        "why": "The headline leads with immigration status and the deportation history, which ties the crime to illegal entry."
+      },
+      {
+        "type": "Source selection",
+        "quote": "We've got a family of people that did that.",
+        "why": "The article gives the constable's charged rhetoric the last word and cites no other sources, such as defense or immigration-policy voices."
+      },
+      {
+        "type": "Framing",
+        "quote": "He accused Solis of evading justice",
+        "why": "The text adopts law enforcement's characterization of a suspect who has not been tried."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "right",
+    "cluster": "9bf9262b998f",
+    "coverage": 1
+  },
+  {
+    "outlet": "Washington Examiner",
+    "title": "Russia launches strikes on Kyiv shortly after Christmas ceasefire ends",
+    "link": "https://www.washingtonexaminer.com/news/4844800/russia-launches-strikes-on-kyiv-shortly-after-christmas-ceasefire-ends/",
+    "summary": "Russia ended its two-day Christmas ceasefire with Ukraine by bombarding the capital city of Kyiv with ballistic missiles early Saturday morning. The strikes came shortly after the ceasefire ended at 9:01 p.m. local time. Kyiv Mayor Vitali Klitschko announced on social media that his city was under attack.",
+    "published": "2026-12-26T06:07:58+00:00",
+    "id": "a7af40899127",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 10,
+    "leanWhy": "This is a short, factual report of strikes on Kyiv after a ceasefire ended. It relies on one Ukrainian official's statement, and the word \"bombarding\" is mildly vivid. The excerpt is brief and includes no Russian response or other context.",
+    "signals": [
+      {
+        "type": "Source selection",
+        "quote": "Kyiv Mayor Vitali Klitschko announced on social media that his city was under attack.",
+        "why": "The only source is a Ukrainian official, with no Russian or independent confirmation in the excerpt."
+      },
+      {
+        "type": "Loaded language",
+        "quote": "bombarding the capital city of Kyiv with ballistic missiles",
+        "why": "\"Bombarding\" is a somewhat vivid verb, though it fits the reported events."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "neither",
+    "cluster": "ad45c658cd66",
+    "coverage": 3
+  },
+  {
+    "outlet": "Fox",
+    "title": "Virginia doctor shot, beaten with hammer allegedly by ex-patient who left behind chilling manifesto: police",
+    "link": "https://www.foxnews.com/us/virginia-doctor-shot-beaten-hammer-allegedly-ex-patient-chilling-manifesto-police",
+    "summary": "Police say a Virginia doctor was shot and beaten with a small sledgehammer outside Reston Hospital before fighting back and tackling his alleged attacker.",
+    "published": "2026-12-26T02:59:16+00:00",
+    "id": "8c56fc9e6b45",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 12,
+    "leanWhy": "This is a straight crime report that relies on police statements and attributes claims to officials, using \"allegedly\" for the suspect's actions. The only mild tilt is the dramatic \"chilling manifesto\" headline and the Good Samaritan framing, which do not map onto a left or right frame.",
+    "signals": [
+      {
+        "type": "Loaded language",
+        "quote": "chilling manifesto",
+        "why": "The headline uses dramatic, sensational wording that goes beyond neutral description."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "neither",
+    "cluster": "8c56fc9e6b45",
+    "coverage": 2
+  },
+  {
+    "outlet": "Fox",
+    "title": "DOJ exposes Rep. Robert Garcia's Epstein files claim, says Democrat looked at records twice in 11 months",
+    "link": "https://www.foxnews.com/politics/doj-exposes-rep-robert-garcia-epstein-files-claim-democrat-looked-records-twice-11-months",
+    "summary": "The Department of Justice says Rep. Robert Garcia visited its Epstein files room twice, calling his records push \"performative political theatre.\"",
+    "published": "2026-12-26T02:42:18+00:00",
+    "id": "1a71cee9dc47",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 35,
+    "spin": 35,
+    "leanWhy": "The headline and framing adopt the DOJ's rebuttal (\"exposes,\" \"rebuked\"), and the piece mostly relays Woodward's arguments and quotes at length, including his Merry Christmas jab. Garcia's side gets a brief statement, and the piece doesn't test the DOJ's claims, such as the 2.5 million pages dispute.",
+    "signals": [
+      {
+        "type": "Loaded language",
+        "quote": "DOJ exposes Rep. Robert Garcia's Epstein files claim",
+        "why": "\"Exposes\" presents the DOJ's rebuttal as established fact, not as a contested claim."
+      },
+      {
+        "type": "Framing",
+        "quote": "rings hollow given his limited review of the records",
+        "why": "The piece centers a personal attack on Garcia's visit count over the substance of the withholding dispute."
+      },
+      {
+        "type": "Source selection",
+        "quote": "Woodward closed by wishing Garcia, his family and his staff a \"Merry Christmas\"",
+        "why": "It dwells on the DOJ official's pointed closing flourish, which adds color favorable to the administration's side."
+      },
+      {
+        "type": "Omission",
+        "quote": "Fox News Digital reached out to Garcia's office and the Department of Justice for comment.",
+        "why": "Garcia's response is limited to a short statement, and the article offers no independent check on the DOJ's claims."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "right",
+    "cluster": "1a71cee9dc47",
+    "coverage": 3
+  },
+  {
+    "outlet": "Washington Examiner",
+    "title": "US gas prices hit a record high for Christmas Day pricing",
+    "link": "https://www.washingtonexaminer.com/news/4844783/us-gas-prices-hit-a-record-high-for-christmas-day-pricing/",
+    "summary": "The national average price for regular gas this Christmas Day is $3.35 per gallon, according to AAA. This is approximately 24 cents per gallon less expensive than a month ago, when gas was $3.59 per gallon.",
+    "published": "2026-12-26T02:41:12+00:00",
+    "id": "a3c924f9f2d7",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 15,
+    "leanWhy": "The piece is mostly a factual recap of AAA price data. It stresses the \"record high\" in the headline, though it notes prices fell over the past month, and it attributes the cause to foreign conflicts without partisan blame.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "today’s gas prices represent a record high for Christmas Day pricing",
+        "why": "The headline and lead stress the record, even though the monthly trend is downward, which slightly emphasizes a cost-of-living negative."
+      },
+      {
+        "type": "Omission",
+        "quote": "The conflict between the U.S., Israel, and Iran, as well as the Russia-Ukraine war, are to blame for the record-high fuel costs.",
+        "why": "It states one flat causal claim with no sourcing or other factors such as policy, supply or demand."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "right",
+    "cluster": "a3c924f9f2d7",
+    "coverage": 1
+  },
+  {
+    "outlet": "Washington Examiner",
+    "title": "Joe Concha touts Trump accounts as entrepreneur pledges $1 million match",
+    "link": "https://www.washingtonexaminer.com/policy/finance-and-economy/4844760/joe-concha-touts-trump-accounts-entrepreneur-pledges-match/",
+    "summary": "Washington Examiner columnist Joe Concha praised the effectiveness of Trump accounts as one entrepreneur pledged to match Christmas deposits made on behalf of children. “The most lasting legacy of President Trump will be Trump accounts,” Concha said on Fox News’s Fox & Friends First on Friday.",
+    "published": "2026-12-26T02:18:36+00:00",
+    "id": "c4ab1b0a8c89",
+    "basis": "summary",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 40,
+    "spin": 40,
+    "leanWhy": "Based only on a headline and short feed summary: the piece promotes a Trump policy through a supportive pundit's praise (\"touts\", \"praised the effectiveness\") and includes no critics or counterpoints. The only quote is a sweeping claim about Trump's legacy, and the item appears to be a recap of a Fox segment.",
+    "signals": [
+      {
+        "type": "Source selection",
+        "quote": "“The most lasting legacy of President Trump will be Trump accounts,” Concha said",
+        "why": "The only voice quoted is a supportive commentator making a sweeping legacy claim, with no counterpoint."
+      },
+      {
+        "type": "Framing",
+        "quote": "praised the effectiveness of Trump accounts",
+        "why": "It presents the program's effectiveness as settled fact, relying on praise rather than evidence."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "right",
+    "cluster": "c4ab1b0a8c89",
+    "coverage": 1
+  },
+  {
     "outlet": "CBS News",
     "title": "Trump marks Christmas with holiday greetings and political grievances",
     "link": "https://www.cbsnews.com/video/trump-marks-christmas-with-holiday-greetings-and-political-grievances/",
@@ -28,7 +275,7 @@
     "confidence": "low",
     "storyChoice": "left",
     "cluster": "85a23b2fb898",
-    "coverage": 3
+    "coverage": 4
   },
   {
     "outlet": "NBC News",
@@ -53,8 +300,34 @@
     ],
     "confidence": "low",
     "storyChoice": "neither",
-    "cluster": "604d0a40a9b6",
-    "coverage": 2
+    "cluster": "ad45c658cd66",
+    "coverage": 3
+  },
+  {
+    "outlet": "CBS News",
+    "title": "Trinidad and Tobago recalls its diplomats from Cuba",
+    "link": "https://www.cbsnews.com/news/trinidad-tobago-recalls-diplomats-cuba/",
+    "summary": "Trinidad and Tobago's government said it would withdraw diplomatic personnel from Havana as concerns about a potential U.S. military intervention in Cuba grow.",
+    "published": "2026-12-25T23:17:09+00:00",
+    "id": "cd8830893a6d",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 8,
+    "leanWhy": "This is a straight news report that gives the US embassy, Cuban officials, Trump and the Trinidadian opposition their own statements, with no editorializing. A very slight tilt comes from the background that stresses the government's break with regional consensus and its description as a \"vocal supporter\" of Trump.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "has been a vocal supporter of the Trump administration",
+        "why": "Contextualizes the decision as alignment with Trump, a mildly framing detail, though factual."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "neither",
+    "cluster": "cd8830893a6d",
+    "coverage": 1
   },
   {
     "outlet": "NPR",
@@ -139,6 +412,26 @@
     "coverage": 2
   },
   {
+    "outlet": "Washington Examiner",
+    "title": "EU and NATO decry suspected Russian missile incursion into Finnish airspace",
+    "link": "https://www.washingtonexaminer.com/policy/foreign-policy/4844724/eu-nato-decry-suspected-russian-missile-incursion-finnish-airspace/",
+    "summary": "The European Union and North Atlantic Treaty Organization on Friday condemned what is suspected to be a Russian missile shot down in Finnish airspace this week, standing in solidarity with NATO member Finland and calling it a spillover event from Russia’s war in Ukraine.",
+    "published": "2026-12-25T20:42:52+00:00",
+    "id": "3f7bf8efe494",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 8,
+    "leanWhy": "The excerpt is a straightforward recap of the EU and NATO condemnations and President Stubb's announcement. It uses hedged language (\"suspected\", \"highly likely\") and attributes the claims to named officials. Only the opening paragraph is available, so no Russian response or wider context is visible.",
+    "signals": [],
+    "confidence": "medium",
+    "storyChoice": "neither",
+    "cluster": "3f7bf8efe494",
+    "coverage": 1
+  },
+  {
     "outlet": "The Guardian",
     "title": "New York governor extends moratorium on datacenters until end of 2027",
     "link": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
@@ -202,8 +495,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "e1e108e1fe82",
-    "coverage": 2
+    "cluster": "1a71cee9dc47",
+    "coverage": 3
   },
   {
     "outlet": "The Guardian",
@@ -239,7 +532,7 @@
     "confidence": "medium",
     "storyChoice": "left",
     "cluster": "53dba965ef70",
-    "coverage": 2
+    "coverage": 1
   },
   {
     "outlet": "Fox",
@@ -293,6 +586,42 @@
     "coverage": 3
   },
   {
+    "outlet": "NBC News",
+    "title": "Trump posts Christmas message focused on crime, immigration and midterm elections",
+    "link": "https://www.nbcnews.com/politics/donald-trump/president-posts-christmas-message-focused-crime-immigration-midterms-rcna616410",
+    "summary": "In a lengthy post pinned atop his Truth Social account, Trump maintained Republicans would not have suffered such heavy midterm losses if he had been on the ballot.",
+    "published": "2026-12-25T18:31:56+00:00",
+    "id": "9b7befa21a56",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": -27,
+    "spin": 25,
+    "leanWhy": "The piece is mostly straight reporting with direct Trump quotes, but it calls the post a \"screed\" and adds context that undercuts his claims: exit polls showing voters objected to his crackdown, and his own admission that policies were \"too tough\". The immigration framing leans toward the left-coded view, and no Trump allies or supporters are quoted to balance it.",
+    "signals": [
+      {
+        "type": "Loaded language",
+        "quote": "lengthy social media screed",
+        "why": "\"Screed\" is a pejorative label for a holiday message and sets a negative tone."
+      },
+      {
+        "type": "Framing",
+        "quote": "Yet, in Friday’s social media missive, Trump claimed that Republicans would have fared far better",
+        "why": "Setting his earlier admission against the later claim frames him as contradicting himself."
+      },
+      {
+        "type": "Source selection",
+        "quote": "NBC News exit polling found that a majority of voters objected to Trump’s immigration crackdown.",
+        "why": "Adds context unfavorable to Trump's immigration stance, with no counterview from supporters."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "left",
+    "cluster": "85a23b2fb898",
+    "coverage": 4
+  },
+  {
     "outlet": "Washington Examiner",
     "title": "Trump calls for crackdown on ‘sickos’ and ‘barbarians’ in Christmas message",
     "link": "https://www.washingtonexaminer.com/politics/4844706/trump-crackdown-on-sickos-barbarians-in-christmas-message/",
@@ -331,7 +660,7 @@
     "confidence": "medium",
     "storyChoice": "left",
     "cluster": "85a23b2fb898",
-    "coverage": 3
+    "coverage": 4
   },
   {
     "outlet": "Daily Caller",
@@ -365,6 +694,37 @@
     "coverage": 1
   },
   {
+    "outlet": "Daily Caller",
+    "title": "The Economy Of Salvation",
+    "link": "https://dailycaller.com/2026/12/25/opinion-the-economy-of-salvation-ej-antoni",
+    "summary": "‘Many Americans are struggling to get through this Christmas season’",
+    "published": "2026-12-25T17:49:06+00:00",
+    "id": "725216ea0db9",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": true,
+    "lean": 22,
+    "spin": 25,
+    "leanWhy": "This is a Christian devotional essay that uses economic metaphors for redemption. It mildly leans right through its religious framing and its attribution of hardship to \"inflation and the dramatically higher cost of living\". The excerpt makes no direct partisan argument.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "Many Americans are struggling to get through this Christmas season because of inflation and the dramatically higher cost of living.",
+        "why": "It states economic hardship as settled fact, a framing that tends to be used against the party in power, and it offers no sourcing."
+      },
+      {
+        "type": "Framing",
+        "quote": "Anything less is to devalue human life and indirectly reject God's gift.",
+        "why": "It moves from theology to a moral claim about the value of human life, a theme that echoes religious-conservative framing."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "right",
+    "cluster": "06ef7390555a",
+    "coverage": 1
+  },
+  {
     "outlet": "NBC News",
     "title": "Virginia doctor shot in hospital parking lot by self-described ex-patient, police say",
     "link": "https://www.nbcnews.com/news/us-news/virginia-doctor-shot-hospital-parking-lot-self-described-ex-patient-rcna616403",
@@ -387,8 +747,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "666e19705def",
-    "coverage": 1
+    "cluster": "8c56fc9e6b45",
+    "coverage": 2
   },
   {
     "outlet": "Daily Caller",
@@ -501,7 +861,7 @@
     "confidence": "medium",
     "storyChoice": "right",
     "cluster": "85a23b2fb898",
-    "coverage": 3
+    "coverage": 4
   },
   {
     "outlet": "Daily Caller",
@@ -706,7 +1066,7 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "9a125b63bd6e",
+    "cluster": "1d8533601ca6",
     "coverage": 5
   },
   {
@@ -818,6 +1178,42 @@
     "coverage": 1
   },
   {
+    "outlet": "Daily Caller",
+    "title": "One Year After Trump’s Christmas Strikes, What Has Actually Changed For Nigeria’s Christians?",
+    "link": "https://dailycaller.com/2026/12/25/nigeria-christian-persecution-continues-one-year-later-donald-trump-strike-christmas-sean-nelson-judd-saul-scott-morgan",
+    "summary": "‘U.S. involvement has not deterred killings against Christians’",
+    "published": "2026-12-25T14:20:00+00:00",
+    "id": "715e5f6fd74e",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 25,
+    "leanWhy": "The piece critically assesses the results of Trump's Nigeria strikes, citing CNN's report of a strike on an empty field and sources who say the strikes accomplished little. It also uses a religious-persecution frame and sources aligned with Christian advocacy, and it excuses Trump and Rubio by blaming subordinates, which is a mild right-coded tilt. The criticism of the policy's results keeps the overall lean close to neutral.",
+    "signals": [
+      {
+        "type": "Source selection",
+        "quote": "those supporting survivors and raising awareness of the persecution told the Daily Caller",
+        "why": "Sources are drawn from Christian advocacy groups, which sets a persecution frame with no independent or Nigerian government voice."
+      },
+      {
+        "type": "Framing",
+        "quote": "leaders like Trump and Secretary of State Marco Rubio may genuinely care about the plight of Nigeria’s Christians, those under them, perhaps intentionally, are “dragging their feet",
+        "why": "Shifts blame for the policy's shortcomings onto unnamed subordinates and spares the leaders."
+      },
+      {
+        "type": "Framing",
+        "quote": "unprecedented strides against a problem ignored by both the American and Nigerian governments and media for the last 15 years",
+        "why": "The ADF counsel's praise for the administration is presented with little challenge."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "neither",
+    "cluster": "715e5f6fd74e",
+    "coverage": 1
+  },
+  {
     "outlet": "NBC News",
     "title": "‘Why would it be Russia?’: Trump questions cause of deadly Serbia blasts",
     "link": "https://www.nbcnews.com/world/europe/-russia-trump-questions-cause-deadly-serbia-blasts-rcna616391",
@@ -896,8 +1292,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "e1e108e1fe82",
-    "coverage": 2
+    "cluster": "1a71cee9dc47",
+    "coverage": 3
   },
   {
     "outlet": "Fox",
@@ -988,6 +1384,42 @@
     "coverage": 1
   },
   {
+    "outlet": "Fox",
+    "title": "Trump’s weed push dealt blow in legal fight led by his former impeachment lawyer",
+    "link": "https://www.foxnews.com/politics/trumps-weed-push-dealt-blow-legal-fight-led-his-former-impeachment-lawyer",
+    "summary": "President Donald Trump's marijuana rescheduling push suffered a setback after a DEA judge found the government failed its case, lawyer Patrick Philbin says.",
+    "published": "2026-12-25T11:00:16+00:00",
+    "id": "4f31dcdb8835",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 22,
+    "spin": 30,
+    "leanWhy": "The piece leans on Philbin, an anti-legalization advocate, as its main voice. It frames the judge's recommendation as a \"blow\" and \"significant legal victory\" for him, and it includes a White House response and context on the policy. The lean is mild and favors the anti-rescheduling, conservative-prohibitionist side more than it favors either party.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "has secured a significant legal victory in the battle over changes in marijuana policy",
+        "why": "This casts the anti-rescheduling lawyer's side as the winner and adopts a combative frame."
+      },
+      {
+        "type": "Source selection",
+        "quote": "Philbin said, \"That's really a mystery to me.\"",
+        "why": "The one substantive analysis comes from an advocate opposed to legalization, and no pro-rescheduling voice is quoted."
+      },
+      {
+        "type": "Headline mismatch",
+        "quote": "Trump’s weed push dealt blow in legal fight",
+        "why": "The headline presents a non-binding recommendation as a blow, and the excerpt itself says the administration can still proceed."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "neither",
+    "cluster": "4f31dcdb8835",
+    "coverage": 1
+  },
+  {
     "outlet": "NPR",
     "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
     "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
@@ -1003,7 +1435,7 @@
     "signals": [],
     "leanWhy": "Not enough text was available to judge slant fairly.",
     "confidence": "low",
-    "cluster": "9a125b63bd6e",
+    "cluster": "1d8533601ca6",
     "coverage": 5
   },
   {
@@ -1145,6 +1577,42 @@
     "confidence": "high",
     "storyChoice": "left",
     "cluster": "b92541857663",
+    "coverage": 1
+  },
+  {
+    "outlet": "Daily Caller",
+    "title": "Tulsa’s Brent Moss, Who Overstayed Visa, Released Following ICE Detention",
+    "link": "https://dailycaller.com/2026/12/25/tulsa-brent-moss-overstayed-visa-released-ice-detention-immigration",
+    "summary": "He was traveling for the holidays to see his family",
+    "published": "2026-12-25T06:14:26+00:00",
+    "id": "b3deda00ecb8",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": -20,
+    "spin": 20,
+    "leanWhy": "The piece is mostly a factual recap, but it relies almost entirely on the player's attorney, and it ends on her long quote that he and his wife were \"doing everything right.\" No ICE or DHS response appears in the excerpt, so the sympathetic, humanitarian framing dominates.",
+    "signals": [
+      {
+        "type": "Source selection",
+        "quote": "They were doing everything right, and it was just a matter of it being filed and the normal processing delays.",
+        "why": "The attorney's account gets the last word and no ICE or government response is included."
+      },
+      {
+        "type": "Framing",
+        "quote": "He was traveling for the holidays to see his family.",
+        "why": "The sympathetic framing of a family trip is stressed in the summary and again in the text, which humanizes the detainee."
+      },
+      {
+        "type": "Framing",
+        "quote": "ICE took him out of line and detained him",
+        "why": "The description of the arrest is vivid and cast from the detainee's side, with no agency explanation of the basis for it beyond 'without status'."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "left",
+    "cluster": "b3deda00ecb8",
     "coverage": 1
   },
   {
@@ -1433,7 +1901,7 @@
     "signals": [],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "9a125b63bd6e",
+    "cluster": "1d8533601ca6",
     "coverage": 5
   },
   {
@@ -1464,7 +1932,7 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "9a125b63bd6e",
+    "cluster": "1d8533601ca6",
     "coverage": 5
   },
   {
@@ -1551,7 +2019,7 @@
     "signals": [],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "9a125b63bd6e",
+    "cluster": "1d8533601ca6",
     "coverage": 5
   },
   {
@@ -1605,6 +2073,42 @@
     "coverage": 1
   },
   {
+    "outlet": "CBS News",
+    "title": "U.S. military to provide planes to support Trump's deportation efforts",
+    "link": "https://www.cbsnews.com/news/pentagon-memos-us-military-planes-national-guard-deportation/",
+    "summary": "The Defense Department has approved 800 flight hours for the immigration enforcement efforts through September of 2027, a Pentagon memo said.",
+    "published": "2026-12-24T23:13:00+00:00",
+    "id": "921ec0a2c45f",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": -18,
+    "spin": 15,
+    "leanWhy": "This is mostly factual wire-style reporting on a memo, with specifics on flights, costs and restrictions. It includes critical context from Democratic lawmakers about cost and readiness and cites an advocacy group's data. The excerpt has no administration or DHS response, so the critical framing is slightly more prominent.",
+    "signals": [
+      {
+        "type": "Source selection",
+        "quote": "\"The diversion of DoD resources is adversely impacting military readiness and servicemembers' quality of life",
+        "why": "A long quote from Democratic lawmakers gives critics' framing space, with no administration rebuttal in the excerpt."
+      },
+      {
+        "type": "Framing",
+        "quote": "The documents reveal a far closer relationship between the U.S. military and officials charged with safeguarding the American homeland than what was previously known.",
+        "why": "This sentence stresses the expanding military role in a way that implies a concern."
+      },
+      {
+        "type": "Source selection",
+        "quote": "a project from the Human Rights First advocacy group",
+        "why": "The excerpt relies on an advocacy group's data to describe the scope of flights."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "left",
+    "cluster": "921ec0a2c45f",
+    "coverage": 2
+  },
+  {
     "outlet": "The Guardian",
     "title": "Hegseth reportedly approves Pentagon support for ICE deportation flights",
     "link": "https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights",
@@ -1642,8 +2146,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "8bc74a5dce24",
-    "coverage": 1
+    "cluster": "921ec0a2c45f",
+    "coverage": 2
   },
   {
     "outlet": "Washington Examiner",
@@ -1751,7 +2255,7 @@
     "confidence": "medium",
     "storyChoice": "right",
     "cluster": "592875a91998",
-    "coverage": 2
+    "coverage": 1
   },
   {
     "outlet": "Washington Examiner",
@@ -1826,6 +2330,37 @@
     "coverage": 1
   },
   {
+    "outlet": "The Guardian",
+    "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+    "link": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
+    "summary": "Altman says US would benefit from ‘clear direction from the federal government’ as AI development intensifies OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing in a social media post that the technology can now outperform humans in some…",
+    "published": "2026-12-24T18:55:21+00:00",
+    "id": "f67754088dd2",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 12,
+    "leanWhy": "The piece mostly relays Altman's own proposal and quotes with attribution, and it adds context on competition with China and on other companies' positions. It draws no conclusions of its own, though it gives Altman's framing of urgency a lot of room and includes no critics of the regulation push. AI regulation is partly a cross-cutting, anti-Big Tech theme, so I set the lean to neither.",
+    "signals": [
+      {
+        "type": "Source selection",
+        "quote": "“This is an urgent moment for AI,” Altman wrote on Wednesday.",
+        "why": "The story relies almost entirely on Altman's own statements and includes no outside critics or skeptics of his proposal."
+      },
+      {
+        "type": "Framing",
+        "quote": "comes at a fraught moment for the industry",
+        "why": "The piece sets the story in a mood of urgency that matches Altman's own framing."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "neither",
+    "cluster": "f67754088dd2",
+    "coverage": 1
+  },
+  {
     "outlet": "NBC News",
     "title": "Trump tells NBC News he won't veto chip export controls bill",
     "link": "https://www.nbcnews.com/now/video/trump-tells-nbc-news-he-won-t-veto-chip-export-controls-bill-275849797917",
@@ -1842,7 +2377,7 @@
     "signals": [],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "9a125b63bd6e",
+    "cluster": "1d8533601ca6",
     "coverage": 5
   },
   {
@@ -1899,7 +2434,7 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "9a125b63bd6e",
+    "cluster": "1d8533601ca6",
     "coverage": 5
   },
   {
@@ -2110,8 +2645,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "604d0a40a9b6",
-    "coverage": 2
+    "cluster": "62df4be05f58",
+    "coverage": 1
   },
   {
     "outlet": "NBC News",
@@ -2136,8 +2671,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "9a125b63bd6e",
-    "coverage": 5
+    "cluster": "c973c7cb948f",
+    "coverage": 1
   },
   {
     "outlet": "Fox",
@@ -2177,8 +2712,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "right",
-    "cluster": "592875a91998",
-    "coverage": 2
+    "cluster": "e39f463e8e0c",
+    "coverage": 1
   },
   {
     "outlet": "NBC News",
@@ -2402,6 +2937,47 @@
     "coverage": 1
   },
   {
+    "outlet": "Daily Caller",
+    "title": "Trump Torpedoes Newsom’s Port Rules Days Before Tanker Crackdown Was Set To Expand",
+    "link": "https://dailycaller.com/2026/12/24/trump-signs-california-port-rules-tankers-tugboats-gavin-newsom-vince-fong-james-gallagher",
+    "summary": "‘Just in time for Christmas’",
+    "published": "2026-12-24T16:06:33+00:00",
+    "id": "4527977e48dc",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 28,
+    "spin": 25,
+    "leanWhy": "The piece is mostly factual reporting with both sides quoted, but the headline verbs (\"Torpedoes\", \"Crackdown\") and the cost-savings framing from Republican and industry sources lead the story. Health and environmental benefits get only brief, agency-sourced mentions, and the summary quote \"Just in time for Christmas\" repeats a Republican sponsor's celebratory line.",
+    "signals": [
+      {
+        "type": "Loaded language",
+        "quote": "Trump Torpedoes Newsom’s Port Rules",
+        "why": "The dramatic verb and the personalized 'Newsom's' framing make the story a political combat narrative."
+      },
+      {
+        "type": "Source selection",
+        "quote": "“Just in time for Christmas, we’re delivering a major victory for American consumers,”",
+        "why": "A Republican sponsor's celebratory line is the lead quote and is repeated in the summary."
+      },
+      {
+        "type": "Framing",
+        "quote": "The two resolutions together are expected to cut about $4.8 billion in compliance costs, his office said.",
+        "why": "The cost figure comes from the sponsor's office and is given without any counter-estimate of health or environmental costs."
+      },
+      {
+        "type": "Framing",
+        "quote": "wiped out federal approval of California’s tougher port pollution rules",
+        "why": "The phrasing stresses the rollback's force, while the health rationale is limited to a brief CARB website quote."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "right",
+    "cluster": "4527977e48dc",
+    "coverage": 1
+  },
+  {
     "outlet": "Fox",
     "title": "GOP push to keep Sharia law out of government programs moves to statehouses",
     "link": "https://www.foxnews.com/politics/gop-push-keep-sharia-law-out-government-programs-moves-statehouses",
@@ -2501,8 +3077,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "53dba965ef70",
-    "coverage": 2
+    "cluster": "905e8167e3da",
+    "coverage": 1
   },
   {
     "outlet": "Fox",
@@ -4522,8 +5098,8 @@
     "signals": [],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "01f79a3fa0be",
-    "coverage": 1
+    "cluster": "38fe825ce7c3",
+    "coverage": 4
   },
   {
     "outlet": "Fox",
@@ -6095,8 +6671,8 @@
     "signals": [],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "0e1f0d5d640e",
-    "coverage": 1
+    "cluster": "38fe825ce7c3",
+    "coverage": 4
   },
   {
     "outlet": "Axios",
@@ -6616,8 +7192,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "right",
-    "cluster": "44ed954ae7c9",
-    "coverage": 1
+    "cluster": "38fe825ce7c3",
+    "coverage": 4
   },
   {
     "outlet": "Washington Examiner",
@@ -6940,8 +7516,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "aedc81728bb5",
-    "coverage": 1
+    "cluster": "38fe825ce7c3",
+    "coverage": 4
   },
   {
     "outlet": "Axios",
@@ -6960,8 +7536,8 @@
     "signals": [],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "23e06344b860",
-    "coverage": 2
+    "cluster": "38fe825ce7c3",
+    "coverage": 4
   },
   {
     "outlet": "NBC News",
@@ -8970,546 +9546,6 @@
     "confidence": "low",
     "storyChoice": "left",
     "cluster": "0195248d1e9d",
-    "coverage": 1
-  },
-  {
-    "outlet": "NPR",
-    "title": "Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation",
-    "link": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
-    "summary": "Democrats, who are just days away from taking control of Congress, are calling the transaction illegal and vowing to block it.",
-    "published": "2026-12-22T15:48:40+00:00",
-    "id": "672574182d95",
-    "basis": "summary",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": -25,
-    "spin": 25,
-    "leanWhy": "Only a headline and a short feed summary were available. The headline and summary use \"slam\" and give Democrats' and watchdogs' view that the deal is illegal, with no response from Trump or the Red Cross, so the framing leans left.",
-    "signals": [
-      {
-        "type": "Loaded language",
-        "quote": "Watchdogs, Democrats slam Trump's plan",
-        "why": "\"Slam\" is a sensational verb, and the headline presents only the critics' reaction."
-      },
-      {
-        "type": "Framing",
-        "quote": "are calling the transaction illegal and vowing to block it",
-        "why": "The summary states the critics' legal claim and their vow to block the deal, and it includes no counterpoint or response."
-      },
-      {
-        "type": "Source selection",
-        "quote": "Democrats, who are just days away from taking control of Congress",
-        "why": "The summary stresses the Democrats' incoming power, which makes their threat sound credible."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "left",
-    "cluster": "0195248d1e9d",
-    "coverage": 1
-  },
-  {
-    "outlet": "Daily Caller",
-    "title": "100 Lawmakers Didn’t Bother Showing Up For Work On Likely Last Day Of Current Congress",
-    "link": "https://dailycaller.com/2026/12/22/house-members-absent-final-voting-session-119-congress",
-    "summary": "100 lawmakers were recorded as absent",
-    "published": "2026-12-22T15:38:48+00:00",
-    "id": "f6dbb64d25e5",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": -15,
-    "spin": 25,
-    "leanWhy": "The headline's mocking \"Didn't Bother Showing Up For Work\" frames absences as laziness, and the piece dwells on Republican attendance problems and the failure of the NDAA. The body is mostly factual, but it gives little context on why members were absent, and it quotes only Johnson, a Republican.",
-    "signals": [
-      {
-        "type": "Loaded language",
-        "quote": "Didn’t Bother Showing Up For Work",
-        "why": "The headline uses a mocking, accusatory tone that implies the absentees were slacking, with no evidence yet of the reasons."
-      },
-      {
-        "type": "Framing",
-        "quote": "House Republicans faced attendance issues following the midterm elections in November.",
-        "why": "The piece centers the story on Republican absences even though the 100 non-voters are not broken down by party."
-      },
-      {
-        "type": "Source selection",
-        "quote": "we need every Republican to be here to faithfully complete our full two-year term",
-        "why": "Only Johnson's rebuke of his own caucus is quoted, which reinforces the Republican-dysfunction frame, and no absent member or Democrat is heard."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "left",
-    "cluster": "f6dbb64d25e5",
-    "coverage": 1
-  },
-  {
-    "outlet": "CBS News",
-    "title": "Eisenkot to pivot from Iran regime change in meeting with Trump, official says",
-    "link": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/",
-    "summary": "Eisenkot will also ask Trump not to end U.S. military assistance to Israel, and extend it by five more years, an official from Eisenkot's office said.",
-    "published": "2026-12-22T15:30:39+00:00",
-    "id": "23e06344b860",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 8,
-    "leanWhy": "This is mostly straight diplomatic reporting that relies on named officials from both the Israeli and White House sides. One small tilt is the description of Netanyahu's Iran effort as \"failed\", which is stated in the outlet's own voice without attribution.",
-    "signals": [
-      {
-        "type": "Loaded language",
-        "quote": "launched a failed military effort to achieve that goal together with the U.S. earlier this year",
-        "why": "The outlet's own voice labels the earlier operation a failure with no attribution or supporting detail."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "neither",
-    "cluster": "23e06344b860",
-    "coverage": 2
-  },
-  {
-    "outlet": "Daily Caller",
-    "title": "ROOKE: Trump’s Epstein Veto Exposed A Major Inner-Circle Failure",
-    "link": "https://dailycaller.com/2026/12/22/rooke-trump-epstein-veto-advisers-reading-the-room-public-voters-transparency",
-    "summary": "‘on this particular issue he has fumbled the ball over and over again’",
-    "published": "2026-12-22T15:07:59+00:00",
-    "id": "5c4ca2af5ac5",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": true,
-    "lean": -30,
-    "spin": 40,
-    "leanWhy": "This is a column that criticizes Trump's handling of the Epstein bill veto as a political blunder and a failure of his advisers. It leans critical of Trump, but it comes from a pro-base angle and also praises his political instincts, so the tilt is moderate.",
-    "signals": [
-      {
-        "type": "Loaded language",
-        "quote": "Trump finds himself in dangerous territory",
-        "why": "Dramatic framing stresses the political damage to Trump."
-      },
-      {
-        "type": "Loaded language",
-        "quote": "he has fumbled the ball over and over again",
-        "why": "The column states a harsh judgment of repeated failure as fact."
-      },
-      {
-        "type": "Framing",
-        "quote": "the predictable endpoint of this whole saga",
-        "why": "It presents the veto's failure as inevitable, which pushes a conclusion past the reported facts."
-      },
-      {
-        "type": "Source selection",
-        "quote": "an administration official speaking anonymously blamed Trump’s inner circle",
-        "why": "The central thesis of an adviser failure rests on a single anonymous source relayed through CNN."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "left",
-    "cluster": "5c4ca2af5ac5",
-    "coverage": 1
-  },
-  {
-    "outlet": "NPR",
-    "title": "As famine looms, the people of the world's youngest nation are losing hope",
-    "link": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
-    "summary": "Facing drought, conflict and aid cuts, the people of South Sudan need food. They need healthcare. It is becoming impossible to find these essential elements of life.",
-    "published": "2026-12-22T14:43:21+00:00",
-    "id": "d3c3d9a588c7",
-    "basis": "summary",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": -12,
-    "spin": 15,
-    "leanWhy": "Only a headline and a short feed summary were available. The summary lists \"aid cuts\" among the causes of the crisis, which fits a foreign-aid and humanitarian frame that the left tends to favor. The emotional tone (\"losing hope\", \"essential elements of life\") adds a little slant. Because the text is so thin, confidence is low.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "Facing drought, conflict and aid cuts",
-        "why": "Naming aid cuts as a cause of the crisis implies a policy responsibility, which fits a humanitarian, pro-foreign-aid frame."
-      },
-      {
-        "type": "Loaded language",
-        "quote": "the people of the world's youngest nation are losing hope",
-        "why": "The emotive framing stresses despair and invites sympathy rather than just reporting the facts."
-      }
-    ],
-    "confidence": "low",
-    "storyChoice": "left",
-    "cluster": "d3c3d9a588c7",
-    "coverage": 1
-  },
-  {
-    "outlet": "BBC",
-    "title": "China and EU criticise US move to restrict AI chip exports",
-    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-    "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-    "published": "2026-12-22T14:38:28+00:00",
-    "id": "e054ac6af104",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 8,
-    "leanWhy": "This is a straight news report. It quotes China and the EU, notes the bipartisan votes, and mentions Trump's stance and Lutnick's grilling without taking a side. The slight tilt is the mild emphasis on the Trump administration's ties to the scandal and on the risk to trade relations.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "But it risks inflaming trade tensions with allies",
-        "why": "This puts the emphasis on the downside for allies, which is a mild editorial framing of a bipartisan bill."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "neither",
-    "cluster": "e054ac6af104",
-    "coverage": 1
-  },
-  {
-    "outlet": "BBC",
-    "title": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
-    "link": "https://www.bbc.co.uk/news/articles/ckddd7d41nljo?at_medium=RSS&at_campaign=rss",
-    "summary": "Military action, which some believe may happen soon, could lead to a costly occupation, the incoming chairman of the Senate Armed Services Committee tells the BBC.",
-    "published": "2026-12-22T14:06:08+00:00",
-    "id": "057dfc9c81fa",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": -22,
-    "spin": 20,
-    "leanWhy": "The piece is built around one Democratic senator's warnings, and the headline uses his \"invitation to disaster\" quote. It gives no Trump administration or Republican response beyond Trump's earlier remarks and a Southern Command statement about training. The reporting is otherwise factual and attributed, and it includes Trump's own words and Díaz-Canel's.",
-    "signals": [
-      {
-        "type": "Source selection",
-        "quote": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
-        "why": "The headline gives the opposition senator's alarm top billing, with no administration voice alongside it."
-      },
-      {
-        "type": "Framing",
-        "quote": "could lead to a prolonged occupation that would come at a steep cost to American taxpayers",
-        "why": "The lede adopts the cost-and-quagmire frame from Reed's warnings and presents it as the central issue."
-      },
-      {
-        "type": "Omission",
-        "quote": "Democrats will have control of both chambers of Congress on 3 January, and they have pledged to block policies backed by Trump",
-        "why": "The text stresses the Democratic power to block, but it offers no Republican or White House reply to Reed's claims."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "left",
-    "cluster": "057dfc9c81fa",
-    "coverage": 1
-  },
-  {
-    "outlet": "NBC News",
-    "title": "Meningitis cases quadruple in Gaza amid intense flooding and storms",
-    "link": "https://www.nbcnews.com/health/health-news/meningitis-cases-quadruple-gaza-flooding-storms-rcna615825",
-    "summary": "Meningitis cases in Gaza quadrupled in 2026 compared to the previous year. Since mid-October, at least 570 cases of suspected meningitis have been reported, according to the World Health Organization.",
-    "published": "2026-12-22T14:00:41+00:00",
-    "id": "ad88fcc3afef",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 10,
-    "leanWhy": "This is mostly a factual health report that relies on WHO, OCHA and Gaza doctors, and it notes the discrepancy in death counts. The sourcing comes only from humanitarian and Palestinian medical voices, with no Israeli or other perspective on supply restrictions in the excerpt, which gives a faint left-coded humanitarian tilt.",
-    "signals": [
-      {
-        "type": "Source selection",
-        "quote": "The WHO didn’t respond to multiple requests for comment.",
-        "why": "This is neutral transparency, but the sourcing is limited to humanitarian and Gaza medical voices, with no Israeli or other official response on supplies."
-      },
-      {
-        "type": "Framing",
-        "quote": "“We are at a breaking point,” Van de Weerdt said at the briefing.",
-        "why": "The piece gives a prominent humanitarian alarm quote, which emphasizes crisis severity."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "left",
-    "cluster": "ad88fcc3afef",
-    "coverage": 1
-  },
-  {
-    "outlet": "NPR",
-    "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
-    "link": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
-    "summary": "Current and former officials at Commerce's Bureau of Industry and Security describe an export control process mired in dysfunction, hampered by micromanaging and indecision by its chief.",
-    "published": "2026-12-22T13:30:00+00:00",
-    "id": "b50ca4aa2a23",
-    "basis": "summary",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 20,
-    "leanWhy": "Only a headline and feed summary were available. The framing stresses dysfunction and a chief's micromanaging, based on unnamed current and former officials, which reflects badly on the Trump-era Commerce leadership. That is a mild tilt, and it is mostly institutional critique rather than ideological framing.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "mired in dysfunction, hampered by micromanaging and indecision by its chief",
-        "why": "The summary puts the blame on one leader's personal failings, based on anonymous-style official accounts, and gives no counterview."
-      }
-    ],
-    "confidence": "low",
-    "storyChoice": "left",
-    "cluster": "b50ca4aa2a23",
-    "coverage": 1
-  },
-  {
-    "outlet": "NPR",
-    "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
-    "link": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
-    "summary": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls.",
-    "published": "2026-12-22T13:19:50+00:00",
-    "id": "61a1d3b75f5c",
-    "basis": "summary",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 8,
-    "leanWhy": "Only a headline and a short feed summary were available. The headline reports China's warning and the summary cites analysts on possible delays, and neither shows partisan framing.",
-    "signals": [],
-    "confidence": "low",
-    "storyChoice": "neither",
-    "cluster": "61a1d3b75f5c",
-    "coverage": 1
-  },
-  {
-    "outlet": "NPR",
-    "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
-    "link": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
-    "summary": "The year-end party meeting follows an active year of North Korean military demonstrations including tests of intermediate-range missiles designed to overwhelm missile defenses in South Korea and Japan.",
-    "published": "2026-12-22T13:13:23+00:00",
-    "id": "34a7eb4b578d",
-    "basis": "summary",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 5,
-    "leanWhy": "Only a headline and feed summary were available. Both state facts about Kim's remarks and North Korea's missile tests in neutral, wire-style language, and neither shows an ideological tilt.",
-    "signals": [],
-    "confidence": "medium",
-    "storyChoice": "neither",
-    "cluster": "34a7eb4b578d",
-    "coverage": 1
-  },
-  {
-    "outlet": "Fox",
-    "title": "Former US ambassador who spied for Cuba for decades to lose American citizenship",
-    "link": "https://www.foxnews.com/us/former-us-ambassador-who-spied-cuba-decades-lose-american-citizenship",
-    "summary": "Former U.S. Ambassador Victor Manuel Rocha agreed to denaturalization, now claiming he began spying for Cuba in 1979, not 1973 as he first testified.",
-    "published": "2026-12-22T13:05:43+00:00",
-    "id": "5c1d0a1c47f8",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 8,
-    "leanWhy": "This is mostly a straight factual account of the court filing, the sentence and the denaturalization suit. It has slight emphasis on the judge's view that the plea was too light and on Rocha's Cuban ties, but it also notes his past as a Trump supporter, so the tilt is minimal.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "actually expressed to prosecutors that she thought the plea agreement was too light on him",
-        "why": "The word 'actually' and the focus on leniency add mild emphasis to the severity frame."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "neither",
-    "cluster": "5c1d0a1c47f8",
-    "coverage": 1
-  },
-  {
-    "outlet": "Fox",
-    "title": "Suspected illegal aliens storm wealthy beach town amid wave of smuggling busts off coast",
-    "link": "https://www.foxnews.com/us/suspected-illegal-aliens-storm-wealthy-beach-town-amid-wave-smuggling-busts-coast",
-    "summary": "Eyewitness video shows a suspected smuggling panga speeding through surfers before slamming sideways onto the sand at Cardiff-by-the-Sea, California.",
-    "published": "2026-12-22T13:00:15+00:00",
-    "id": "420836b1a66d",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 40,
-    "spin": 40,
-    "leanWhy": "The headline's \"storm\" and \"illegal aliens\" framing, plus heavy reliance on CBP statements that stress criminal records and praise Trump administration enforcement, match the right-coded border-security and crime frame. The piece is mostly factual about the incident, but it includes no immigrant, advocate or critical voices, and the headline's \"wave\" language overstates a single landing.",
-    "signals": [
-      {
-        "type": "Loaded language",
-        "quote": "Suspected illegal aliens storm wealthy beach town",
-        "why": "\"Storm\" and the wealthy-town contrast give an invasion-style framing to a single boat landing."
-      },
-      {
-        "type": "Source selection",
-        "quote": "Under President Trump and Secretary Mullin, if you break the law, you will face the consequences",
-        "why": "The article repeats a government spokesperson's political messaging without any counterpoint."
-      },
-      {
-        "type": "Framing",
-        "quote": "Three of the six arrested have criminal records, including charges for driving under the influence",
-        "why": "It emphasizes a long list of criminal charges, which ties the arrivals to crime, and it does not say who among the arrested had which records."
-      },
-      {
-        "type": "Framing",
-        "quote": "The landing comes amid a surge of maritime smuggling attempts",
-        "why": "It broadens one incident into a trend narrative using agency-supplied figures and footage."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "right",
-    "cluster": "420836b1a66d",
-    "coverage": 1
-  },
-  {
-    "outlet": "NPR",
-    "title": "119th Congress comes to a close. And, Trump aims to expand federal childcare program",
-    "link": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents",
-    "summary": "The 119th Congress, in many ways, fell short of Republicans' expectations. And, Trump wants to include stay-at-home parents of working spouses in a program meant for low-income working families.",
-    "published": "2026-12-22T12:16:06+00:00",
-    "id": "24b96db97ca8",
-    "basis": "summary",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 10,
-    "leanWhy": "Only a headline and short feed summary are available. The wording is mostly neutral, though \"fell short of Republicans' expectations\" frames the Congress through its failures for the GOP, and the childcare item is described plainly.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "fell short of Republicans' expectations",
-        "why": "Judges the Congress by Republican expectations and stresses shortfall, a mildly negative frame for the governing party."
-      }
-    ],
-    "confidence": "low",
-    "storyChoice": "neither",
-    "cluster": "24b96db97ca8",
-    "coverage": 1
-  },
-  {
-    "outlet": "Axios",
-    "title": "Vance under siege after tough Turning Point",
-    "link": "https://www.axios.com/2026/12/22/vance-2028-turning-point-republican-critics",
-    "summary": "JD Vance's rough day at what could have been a coronation for 2028 all but buried the idea that he's the prohibitive GOP frontrunner. Why it matters: The vice president is losing ground in 2028 polls and facing mounting criticism on social media. Hardcore critics are drowning out hardcore supporters.",
-    "published": "2026-12-22T10:44:39+00:00",
-    "id": "6cc26b7fd686",
-    "basis": "summary",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": -15,
-    "spin": 35,
-    "leanWhy": "Only a headline and short feed summary were available. The framing (\"under siege,\" \"rough day,\" \"all but buried,\" \"drowning out\") dwells on Vance's troubles and uses dramatic language that goes beyond the cited facts, which are slipping polls and social media criticism.",
-    "signals": [
-      {
-        "type": "Loaded language",
-        "quote": "Vance under siege after tough Turning Point",
-        "why": "Dramatic 'under siege' wording amplifies the setback."
-      },
-      {
-        "type": "Framing",
-        "quote": "all but buried the idea that he's the prohibitive GOP frontrunner",
-        "why": "Asserts a sweeping conclusion from a single event."
-      },
-      {
-        "type": "Framing",
-        "quote": "Hardcore critics are drowning out hardcore supporters.",
-        "why": "Characterizes online sentiment in a sweeping way that implies momentum against him."
-      }
-    ],
-    "confidence": "low",
-    "storyChoice": "left",
-    "cluster": "6cc26b7fd686",
-    "coverage": 1
-  },
-  {
-    "outlet": "Axios",
-    "title": "The unfinished business on health care costs",
-    "link": "https://www.axios.com/2026/12/22/health-care-costs-unfinished-business-congress",
-    "summary": "Congress punted on some big health care items in its post-election session that had bipartisan support and addressed rising costs and the affordability crisis. Why it matters: While the next Congress will almost certainly split over coverage expansions and federal health spending, Democrats and Republicans could still…",
-    "published": "2026-12-22T10:30:05+00:00",
-    "id": "72103d98f505",
-    "basis": "summary",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 8,
-    "leanWhy": "Only a headline and feed summary were available. The summary stresses bipartisan support and says both parties could still find common ground, with no visible tilt toward either side.",
-    "signals": [],
-    "confidence": "low",
-    "storyChoice": "neither",
-    "cluster": "72103d98f505",
-    "coverage": 1
-  },
-  {
-    "outlet": "Axios",
-    "title": "Scoop: GOP mobilizes to save Electoral College",
-    "link": "https://www.axios.com/2026/12/22/national-popular-vote-compact-electoral-college",
-    "summary": "A nationwide effort to end-run the current Electoral College system looks closer than ever to succeeding, prompting a new conservative push to stop it next year. Why it matters: If the effort succeeds, the next U.S. president could be elected by a national popular vote instead of the Electoral College.",
-    "published": "2026-12-22T10:20:07+00:00",
-    "id": "cb5df998d502",
-    "basis": "summary",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 10,
-    "leanWhy": "Only a headline and short feed summary were available. The Axios-style scoop describes a conservative effort to stop the national popular vote compact in neutral terms, with a slight \"save\" framing in the headline.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "GOP mobilizes to save Electoral College",
-        "why": "\"Save\" casts the Electoral College as under threat, which mildly adopts the defenders' framing."
-      }
-    ],
-    "confidence": "low",
-    "storyChoice": "neither",
-    "cluster": "cb5df998d502",
-    "coverage": 1
-  },
-  {
-    "outlet": "The Guardian",
-    "title": "Human rights experts urge Oman to call off deportation of Guantánamo Yemenis",
-    "link": "https://www.theguardian.com/world/2026/dec/22/human-rights-experts-oman-deportation-guantanamo-yemenis",
-    "summary": "UN panel says moving the 11 men to Yemen despite the dire security conditions would put their lives at grave risk A UN panel of human rights experts has called on Oman to halt the proposed deportation of 11 former Guantánamo prisoners to Yemen, saying it would put their lives at “grave risk”.",
-    "published": "2026-12-22T06:00:55+00:00",
-    "id": "acd9ea1bac58",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": -30,
-    "spin": 25,
-    "leanWhy": "The piece relies on the UN panel and an advocacy-group coordinator, and it frames the men's detention as abduction, bounty sales and \"without charge\". These are human-rights and humanitarian framings on the left side of the map. No US government, Omani government or security-perspective voice appears in the excerpt.",
-    "signals": [
-      {
-        "type": "Source selection",
-        "quote": "Mansoor Adayfi, another Yemeni former Guantánamo detainee living in Serbia",
-        "why": "The main named voice is a former detainee who works for an advocacy group, and no official or opposing view is quoted."
-      },
-      {
-        "type": "Framing",
-        "quote": "some of the Yemenis were abducted in Pakistan and sold to the US military for a bounty",
-        "why": "The text states the men's victimhood narrative as fact and gives no detail on the US's reasons for detaining them."
-      },
-      {
-        "type": "Omission",
-        "quote": "The former prisoners spent more than two decades in Guantánamo without charge.",
-        "why": "The text stresses the lack of charges and does not give the US government's rationale for the detention."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "left",
-    "cluster": "acd9ea1bac58",
     "coverage": 1
   }
 ]
