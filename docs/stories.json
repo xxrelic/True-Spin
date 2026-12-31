@@ -1,5 +1,731 @@
 [
   {
+    "outlet": "Washington Examiner",
+    "title": "Iran is ‘more ready than ever’ for war as Trump weighs new strikes, foreign affairs minister says",
+    "link": "https://www.washingtonexaminer.com/news/world/4848689/iran-ready-for-war-trump-new-strikes/",
+    "summary": "Iran warned the United States that it’s prepared to continue fighting as President Donald Trump considers ordering renewed military strikes. “We are ready for war, more ready than ever, with a strong will and with capabilities that will amaze you again,” Iranian Foreign Affairs Minister Abbas Araghchi said in a…",
+    "published": "2026-12-31T14:21:58+00:00",
+    "id": "903dcbf0b91f",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 12,
+    "leanWhy": "The excerpt is short and mostly relays an Iranian official's quoted statement about the war, with a brief factual setup. It gives only one side's voice so far, and it mentions the school strike in passing, which is a slight tilt but not strong framing.",
+    "signals": [
+      {
+        "type": "Source selection",
+        "quote": "“We are ready for war, more ready than ever, with a strong will and with capabilities that will amaze you again,”",
+        "why": "The excerpt relies on the Iranian minister's defiant quote, and no US response appears in this opening."
+      }
+    ],
+    "confidence": "low",
+    "storyChoice": "neither",
+    "cluster": "903dcbf0b91f",
+    "coverage": 1
+  },
+  {
+    "outlet": "CBS News",
+    "title": "CIA concluded Cuba's drones weren't capable of reaching the U.S., officials tell CBS News",
+    "link": "https://www.cbsnews.com/video/cia-concluded-cubas-drones-werent-capable-of-reaching-the-us-officials-tell-cbs-news/",
+    "summary": "The CIA assessed Cuba's drone capabilities and determined they were not a threat to the U.S., two officials told CBS News, disputing President Trump's claim that they were a direct threat. Ed O'Keefe reports.",
+    "published": "2026-12-31T14:15:06+00:00",
+    "id": "c9f50ae9b1d6",
+    "basis": "summary",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": -20,
+    "spin": 20,
+    "leanWhy": "Only a headline and feed summary were available. The framing leads with anonymous intelligence officials contradicting Trump's threat claim, and no administration response appears in the summary, which tilts it mildly left.",
+    "signals": [
+      {
+        "type": "Source selection",
+        "quote": "two officials told CBS News",
+        "why": "The claim rests on two unnamed officials, and the summary includes no White House or administration response."
+      },
+      {
+        "type": "Framing",
+        "quote": "disputing President Trump's claim that they were a direct threat",
+        "why": "It casts the story as a rebuttal of the president, which emphasizes his claim being undercut."
+      }
+    ],
+    "confidence": "low",
+    "storyChoice": "left",
+    "cluster": "c9f50ae9b1d6",
+    "coverage": 1
+  },
+  {
+    "outlet": "Fox",
+    "title": "Cuban dissident's disappearance raises red flags as repression surges after US strikes",
+    "link": "https://www.foxnews.com/politics/cuban-dissident-disappearance-raises-red-flags-repression-surges-us-strikes",
+    "summary": "Manuel Cuesta Morúa was taken by Cuban state security hours after Donald Trump's strike on Havana, and his family says they still don't know where he is.",
+    "published": "2026-12-31T14:02:51+00:00",
+    "id": "a8d4a9703723",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 15,
+    "leanWhy": "The piece is mostly attributed reporting from human rights groups and a UN letter. It includes the dissident's own skepticism about the strike and the administration's stated rationale, so it doesn't push a clear partisan line. The headline's causal link (\"after US strikes\") and the reliance on two advocacy groups tilt it slightly toward critics of the strike.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "raises red flags as repression surges after US strikes",
+        "why": "The headline ties the surge in repression causally to the US strike, a framing that the excerpt's sourcing, mostly two advocacy groups, supports only partly."
+      },
+      {
+        "type": "Source selection",
+        "quote": "according to information provided to Fox News Digital by Cubalex and Justicia 11J",
+        "why": "The casualty and repression figures come from two allied rights groups, with no independent or Cuban government account."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "left",
+    "cluster": "a8d4a9703723",
+    "coverage": 1
+  },
+  {
+    "outlet": "The Guardian",
+    "title": "Follow the money | Betsy Reed",
+    "link": "https://www.theguardian.com/commentisfree/2026/dec/31/trump-money-journalism",
+    "summary": "You can follow the money – to our reporters, editors, audio and video teams and all the brilliant professionals who bring the Guardian to life On the hunt for a good story, journalists always say: follow the money. If you follow the money, you’ll find Trump flying around in a $400m luxury jet from Qatar.",
+    "published": "2026-12-31T14:00:53+00:00",
+    "id": "5e58e5119ab3",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": true,
+    "lean": -70,
+    "spin": 65,
+    "leanWhy": "This is a fundraising appeal from the Guardian's editor that makes a one-sided case about Trump's \"corruption\" and \"pro-Trump billionaires\" hurting media. It frames the Guardian's own coverage as \"fearless\" and \"truthful\" and presents anti-Trump claims as settled fact, with no counter-view.",
+    "signals": [
+      {
+        "type": "Loaded language",
+        "quote": "unflinching coverage of Trump's corruption",
+        "why": "Asserts corruption as established fact and praises the outlet's own coverage as fearless."
+      },
+      {
+        "type": "Framing",
+        "quote": "you'll see Trump granting pardons to wealthy criminals who contribute to pro-Trump political committees",
+        "why": "Presents a causal link between donations and pardons as plain fact, without sourcing or response."
+      },
+      {
+        "type": "Framing",
+        "quote": "diminished newsrooms and a shift in editorial priorities away from stories that may cast the administration in an unflattering light",
+        "why": "Imputes political motives to owners of other outlets without evidence in the text."
+      },
+      {
+        "type": "Source selection",
+        "quote": "RFK Jr's deceptive Senate testimony about anti-vaccine activism",
+        "why": "Describes the outlet's own investigation with a loaded characterization and no opposing view."
+      }
+    ],
+    "confidence": "high",
+    "storyChoice": "left",
+    "cluster": "5e58e5119ab3",
+    "coverage": 1
+  },
+  {
+    "outlet": "The Guardian",
+    "title": "There is no justification for Trump’s attack on Cuba | Kenneth Roth",
+    "link": "https://www.theguardian.com/commentisfree/2026/dec/31/justification-trump-cuba",
+    "summary": "Trump will now negotiate with the Cuban government under the barrel of a gun, the way he did with Venezuela’s after the seizure of Maduro Donald Trump has now attacked another country – Cuba.",
+    "published": "2026-12-31T14:00:53+00:00",
+    "id": "40d092acec99",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": true,
+    "lean": -75,
+    "spin": 62,
+    "leanWhy": "This is an opinion column by a human-rights and international-law advocate. It argues the strike on Cuba was illegal aggression, and it relies on Trump's own statements and Cuba's denial. It gives no real hearing to the administration's security case. The framing matches the left-coded stress on international institutions and law and opposition to unilateral force.",
+    "signals": [
+      {
+        "type": "Loaded language",
+        "quote": "this criminal act of aggression",
+        "why": "It states a legal and moral conclusion as fact in forceful terms."
+      },
+      {
+        "type": "Loaded language",
+        "quote": "under the barrel of a gun",
+        "why": "It uses a coercive metaphor to describe the administration's diplomacy."
+      },
+      {
+        "type": "Framing",
+        "quote": "none of his strained justifications",
+        "why": "It dismisses every justification the administration gave as strained before assessing them."
+      },
+      {
+        "type": "Source selection",
+        "quote": "Cuba has neither acquired nor developed offensive weapons to attack US territory",
+        "why": "It quotes the Cuban president's denial, and the excerpt shows no administration or independent voice supporting the US case."
+      }
+    ],
+    "confidence": "high",
+    "storyChoice": "left",
+    "cluster": "40d092acec99",
+    "coverage": 1
+  },
+  {
+    "outlet": "Washington Examiner",
+    "title": "The border has an asterisk, and it rides in a car trunk",
+    "link": "https://www.washingtonexaminer.com/op-eds/4848256/abolish-ice-human-smuggling/",
+    "summary": "Picture a Dodge Challenger on a car hauler, looking like somebody’s new toy. Federal prosecutors say three people were in its trunk on Aug. 17 in the Texas heat. Somewhere, Dom Toretto is rethinking his line of work. On Dec.",
+    "published": "2026-12-31T14:00:00+00:00",
+    "id": "dc08b68f9b70",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": true,
+    "lean": 22,
+    "spin": 25,
+    "leanWhy": "The piece reads as a columnist-style item that uses a flippant, pop-culture tone and a thesis headline (\"The border has an asterisk\") to frame a smuggling indictment as evidence of border insecurity, which fits a right-coded border-security and rule-of-law frame. It does attribute claims to prosecutors and notes the defendants are presumed innocent, which tempers the slant. The excerpt only covers the opening of the piece.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "The border has an asterisk, and it rides in a car trunk",
+        "why": "The thesis-style headline generalizes from one indictment to a claim about the border as a whole."
+      },
+      {
+        "type": "Loaded language",
+        "quote": "Somewhere, Dom Toretto is rethinking his line of work.",
+        "why": "The movie joke makes light of a case involving people hidden in a trunk and gives it a glib tone."
+      },
+      {
+        "type": "Source selection",
+        "quote": "Prosecutors allege more than 20 completed or attempted runs, with scout vehicles and passes through the Border Patrol checkpoint",
+        "why": "The account relies only on prosecutors' allegations and stresses how well organized the operation was, which supports a lax-enforcement frame."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "right",
+    "cluster": "dc08b68f9b70",
+    "coverage": 1
+  },
+  {
+    "outlet": "Washington Examiner",
+    "title": "Ritchie Torres bucks Trump’s communism crackdown amid Cuba operation",
+    "link": "https://www.washingtonexaminer.com/news/white-house/4848694/ritchie-torres-bucks-trump-communism-crackdown-cuba/",
+    "summary": "Rep. Ritchie Torres (D-NY) objected to the White House’s possible invocation of a 70-year-old law stripping the Communist Party of legal standing and protections in the United States.",
+    "published": "2026-12-31T13:54:49+00:00",
+    "id": "583d8a2f1603",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 12,
+    "leanWhy": "The excerpt is a short, mostly factual account that attributes the White House consideration to Axios and Torres's objection to him. The headline's \"bucks Trump's communism crackdown\" frames a considered option as an actual \"crackdown\", which is a mild tilt toward the administration's framing. The excerpt is short, so little sourcing is visible.",
+    "signals": [
+      {
+        "type": "Headline mismatch",
+        "quote": "Ritchie Torres bucks Trump’s communism crackdown",
+        "why": "It presents a law the White House is only 'considering' as an existing 'crackdown', and casts a Democrat as defying it."
+      },
+      {
+        "type": "Framing",
+        "quote": "after the Democratic Socialists of America lauded Cuba’s communist government",
+        "why": "It ties the DSA's praise of Cuba to the possible legal action, which supports the administration's rationale. The excerpt gives no other context."
+      }
+    ],
+    "confidence": "low",
+    "storyChoice": "right",
+    "cluster": "583d8a2f1603",
+    "coverage": 1
+  },
+  {
+    "outlet": "The Guardian",
+    "title": "Palestinian-American goes on hunger strike in Israeli detention",
+    "link": "https://www.theguardian.com/world/2026/dec/31/palestinian-american-goes-on-hunger-strike-in-israeli-detention",
+    "summary": "Hatem al-Mohtasib being held without charge in West Bank prison after visiting family in East Jerusalem A Palestinian-American citizen held without charge by Israeli authorities after visiting family in East Jerusalem is on hunger strike in protest at his detention and “very bad conditions” in prison, his lawyer has…",
+    "published": "2026-12-31T13:24:24+00:00",
+    "id": "22d5f729cd93",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": -30,
+    "spin": 30,
+    "leanWhy": "The piece is mostly sourced to the detainee's lawyer, wife, family and Democratic lawmakers, and the headline and framing center his hardship and the lack of charges. Israel's position appears in a short embassy statement, and it is followed straight away by the lawyer's rebuttal.",
+    "signals": [
+      {
+        "type": "Source selection",
+        "quote": "more than 20 incoming and incumbent House and Senate Democrats",
+        "why": "Sympathetic voices (family, lawyer, Democratic lawmakers) dominate, while Israeli authorities get one brief statement."
+      },
+      {
+        "type": "Framing",
+        "quote": "witnesses have described severe overcrowding, insufficient food, disease and abuse",
+        "why": "Prison conditions are given as unattributed-by-name witness claims, which reinforces the sympathetic frame."
+      },
+      {
+        "type": "Framing",
+        "quote": "Had it not been for a 15-second phone call at the Allenby crossing",
+        "why": "This emotive detail stresses secrecy and the family's distress."
+      },
+      {
+        "type": "Framing",
+        "quote": "Other US citizens have been detained by Israeli authorities without charge.",
+        "why": "The closing line widens the story into a pattern, with no Israeli response to it."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "left",
+    "cluster": "22d5f729cd93",
+    "coverage": 2
+  },
+  {
+    "outlet": "Daily Caller",
+    "title": "EU Has Spent Over $200 Million Propping Up Cuban Regime: REPORT",
+    "link": "https://dailycaller.com/2026/12/31/european-union-over-200-million-dollars-grants-cuba-despite-us-sanctions",
+    "summary": "‘Monstrous gap in how Brussels treats the government’",
+    "published": "2026-12-31T13:23:31+00:00",
+    "id": "94165c4d9b4b",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 35,
+    "spin": 35,
+    "leanWhy": "The piece relays a Telegraph investigation and leans on a think tank president's sharp criticism of EU spending on Cuba. The headline's \"Propping Up Cuban Regime\" and the quotes about Brussels' double standard dominate. No EU or Cuban-side response or defense of the programs appears in the excerpt.",
+    "signals": [
+      {
+        "type": "Loaded language",
+        "quote": "EU Has Spent Over $200 Million Propping Up Cuban Regime",
+        "why": "The headline adopts the critic's \"propping up\" framing as fact rather than attributing it."
+      },
+      {
+        "type": "Source selection",
+        "quote": "our research exposes a monstrous gap in how Brussels treats the government",
+        "why": "The only named voice is the president of the think tank that produced the research, with no EU response or independent view."
+      },
+      {
+        "type": "Framing",
+        "quote": "despite U.S. sanctions and an American pressure campaign culminating in airstrikes Monday",
+        "why": "It frames EU funding as defiance of the US campaign, which implies wrongdoing."
+      },
+      {
+        "type": "Loaded language",
+        "quote": "The communist-run island nation’s government also directly received",
+        "why": "The ideological descriptor and the term \"handouts\" give the funding a pejorative tone."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "right",
+    "cluster": "94165c4d9b4b",
+    "coverage": 1
+  },
+  {
+    "outlet": "The Guardian",
+    "title": "Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash",
+    "link": "https://www.theguardian.com/us-news/2027/jan/01/nick-minchin-911-attacks-pentagon-crash-comments-ntwnfb",
+    "summary": "Former Liberal minister says he is not a conspiracy theorist, but promotes false claim no wreckage was found and says suggestion it was an inside job is an ‘interesting question’ The former Howard government minister Nick Minchin has cast doubt on whether a hijacked plane hit the Pentagon in the 9/11 terrorist…",
+    "published": "2026-12-31T13:05:51+00:00",
+    "id": "eaf4a3ffbf4f",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": -22,
+    "spin": 25,
+    "leanWhy": "The piece reports a conservative former Liberal minister's conspiracy remarks and fact-checks them with FBI images and an AP check, which is standard practice. The headline and summary label his claim \"false\" and stress the \"inside job\" angle, which gives the story a mildly critical tilt toward a right-side figure, and Minchin's own explanation gets little space.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "promotes false claim no wreckage was found",
+        "why": "The summary uses the verb 'promotes' and a verdict of 'false' in the framing, which is sharper than neutral attribution."
+      },
+      {
+        "type": "Headline mismatch",
+        "quote": "casts doubt on 9/11 attacks",
+        "why": "The headline stretches his remarks about the Pentagon crash into doubt about the 9/11 attacks as a whole."
+      },
+      {
+        "type": "Source selection",
+        "quote": "Howard included a moving recollection of the day in his 2010 memoir",
+        "why": "Ending on Howard's recollection sets Minchin's remarks against his party colleague's firsthand account, so the last word goes to the rebuttal."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "left",
+    "cluster": "eaf4a3ffbf4f",
+    "coverage": 1
+  },
+  {
+    "outlet": "NBC News",
+    "title": "Trump shocks markets with new copper tariffs, causing prices to surge",
+    "link": "https://www.nbcnews.com/business/markets/trump-copper-tariffs-oil-iran-markets-rcna617217",
+    "summary": "Copper prices surged as President Donald Trump rolled out new tariffs, while oil jumped after reports said the president was considering more strikes on Iran.",
+    "published": "2026-12-31T13:00:58+00:00",
+    "id": "f544b6661dff",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": -15,
+    "spin": 15,
+    "leanWhy": "The piece is mostly market reporting with attributed sources and some balancing nuance (an ING strategist says a 15% tariff won't necessarily mean a 15% price rise). The headline's \"shocks markets\" and the emphasis on Trump's unpredictability and the costs to builders and tech give a mild critical tilt. No supporters of the tariffs are quoted.",
+    "signals": [
+      {
+        "type": "Loaded language",
+        "quote": "Trump shocks markets with new copper tariffs, causing prices to surge",
+        "why": "The headline puts the market disruption on Trump with dramatic wording, while the body shows a more mixed picture."
+      },
+      {
+        "type": "Framing",
+        "quote": "underscored the risks to markets posed by the president's unpredictability",
+        "why": "This is an interpretive line that frames Trump's conduct as a market risk, with no counterview."
+      },
+      {
+        "type": "Source selection",
+        "quote": "I'm sure the homebuilders, already stressed, are not happy either",
+        "why": "The quoted analysts stress the downsides of the tariffs, and no tariff proponent is cited."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "left",
+    "cluster": "f544b6661dff",
+    "coverage": 1
+  },
+  {
+    "outlet": "Fox",
+    "title": "‘Desperate for normal’: Obama spotlights rising Dem stars amid calls to dial down drama for 2028",
+    "link": "https://www.foxnews.com/politics/desperate-normal-obama-spotlights-rising-dem-stars-amid-calls-dial-down-drama-2028",
+    "summary": "Barack Obama's Democracy Forum gathered top 2028 Democratic prospects in Chicago as Josh Shapiro, JB Pritzker and James Talarico echoed bipartisan tones.",
+    "published": "2026-12-31T13:00:03+00:00",
+    "id": "de7de9ab7e2f",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 20,
+    "spin": 25,
+    "leanWhy": "The piece mostly reports speakers' quotes, but it adds a skeptical frame: the rhetoric is \"at times at odds with the records of those speaking it\" and was shown \"at least during the publicly streamed sessions.\" The headline's \"desperate\" and the strategy framing suggest the moderate tone is calculated, which is a mild tilt against Democrats. The excerpt gives no Democratic response to that framing.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "though at times at odds with the records of those speaking it",
+        "why": "It casts the moderate rhetoric as insincere without giving examples in the excerpt."
+      },
+      {
+        "type": "Framing",
+        "quote": "at least during the publicly streamed sessions",
+        "why": "It implies that private remarks differ from the public message."
+      },
+      {
+        "type": "Loaded language",
+        "quote": "‘Desperate for normal’",
+        "why": "The headline's dramatic phrasing frames the Democratic message as a strategic response to need."
+      },
+      {
+        "type": "Framing",
+        "quote": "Liberal dignitaries from across the country descended on Chicago",
+        "why": "The word 'descended' gives the gathering a faintly mocking tone."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "neither",
+    "cluster": "de7de9ab7e2f",
+    "coverage": 1
+  },
+  {
+    "outlet": "NBC News",
+    "title": "Trump Reportedly Weighing New Strikes Against Iran",
+    "link": "https://www.today.com/video/trump-reportedly-weighing-new-strikes-against-iran-276136005819",
+    "summary": "The New York Times reports that top Trump administration met Wednesday at Mar-a-Lago to discuss a range of national security issues and that President Donald Trump is seriously weighing a return to major military strikes in Iran, citing U.S. and Israeli officials.",
+    "published": "2026-12-31T12:43:36+00:00",
+    "id": "78daf56ce783",
+    "basis": "summary",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 10,
+    "leanWhy": "Only a headline and short feed summary are available. They relay a New York Times report attributed to U.S. and Israeli officials in a neutral tone, with no loaded wording.",
+    "signals": [],
+    "confidence": "medium",
+    "storyChoice": "neither",
+    "cluster": "78daf56ce783",
+    "coverage": 2
+  },
+  {
+    "outlet": "NBC News",
+    "title": "Growing Concern for Stranded Americans in Cuba After US Strike",
+    "link": "https://www.today.com/video/growing-concern-for-stranded-americans-in-cuba-after-us-strike-276134981882",
+    "summary": "Americans stranded in Cuba are now being warned by The State Department to shelter in place after the U.S. strikes on the island on Monday. This comes as President Donald Trump warns the U.S. remains ready to respond if Cuba retaliates. NBC’s Gabe Gutierrez reports for TODAY.",
+    "published": "2026-12-31T12:40:01+00:00",
+    "id": "70723c1e8bd9",
+    "basis": "summary",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 10,
+    "leanWhy": "Only a headline and short feed summary were available. The framing centers on the human consequences for stranded Americans, with Trump's warning reported as attributed fact, so any tilt is slight.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "Growing Concern for Stranded Americans in Cuba After US Strike",
+        "why": "The headline stresses the fallout and risk to civilians from the US action rather than its rationale, a mild emphasis."
+      }
+    ],
+    "confidence": "low",
+    "storyChoice": "left",
+    "cluster": "70723c1e8bd9",
+    "coverage": 1
+  },
+  {
+    "outlet": "NPR",
+    "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
+    "link": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
+    "summary": "A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years.",
+    "published": "2026-12-31T12:23:21+00:00",
+    "id": "0de8aaff0fbe",
+    "basis": "summary",
+    "political": true,
+    "scorable": false,
+    "opinion": false,
+    "lean": null,
+    "spin": null,
+    "signals": [],
+    "leanWhy": "Not enough text was available to judge slant fairly.",
+    "confidence": "low",
+    "cluster": "0de8aaff0fbe",
+    "coverage": 1
+  },
+  {
+    "outlet": "Fox",
+    "title": "Bessent says US grounded flights to leave IRGC-linked travelers stranded after vacation and more top headlines",
+    "link": "https://www.foxnews.com/us/bessent-says-us-grounded-flights-leave-irgc-linked-travelers-stranded-after-vacation-more-top-headlines",
+    "summary": "Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox.",
+    "published": "2026-12-31T12:04:02+00:00",
+    "id": "abb5f4316c8f",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 60,
+    "spin": 55,
+    "leanWhy": "This is a newsletter digest of teasers. Its capitalized taglines and word choices consistently use right-coded framing, such as \"FAR-LEFT FLOP,\" \"RULES FOR THEE,\" \"WAND VS WOKE\" and \"GAME OVER,\" and it frames Democrats and progressives negatively. The only sources are headlines, so the other side gets no space.",
+    "signals": [
+      {
+        "type": "Loaded language",
+        "quote": "FAR-LEFT FLOP — Chicago mayor sparks outrage from Jewish leaders with budget briefing remarks.",
+        "why": "The label \"far-left\" and the word \"flop\" are used to editorialize against a Democratic official."
+      },
+      {
+        "type": "Framing",
+        "quote": "RULES FOR THEE — State Dems move to exempt themselves from new voter-approved public records law.",
+        "why": "The tagline sets up a hypocrisy frame against Democrats."
+      },
+      {
+        "type": "Framing",
+        "quote": "RINSE AND REPEAT — Carville urges Democrats to impeach Trump now and keep trying until it sticks.",
+        "why": "The wording mocks Democratic impeachment efforts."
+      },
+      {
+        "type": "Loaded language",
+        "quote": "WAND VS WOKE",
+        "why": "It casts a entertainment dispute as a fight against \"woke\" culture."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "right",
+    "cluster": "abb5f4316c8f",
+    "coverage": 1
+  },
+  {
+    "outlet": "CBS News",
+    "title": "Trump bans U.S. money transfers to Somalia with executive order",
+    "link": "https://www.cbsnews.com/news/trump-executive-order-bans-us-money-transfers-to-somalia/",
+    "summary": "President Trump on Wednesday issued an executive order banning money transfers from the United States to Somalia, a move he signaled​ earlier this week.",
+    "published": "2026-12-31T11:53:45+00:00",
+    "id": "b88e087a1ddf",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": -28,
+    "spin": 25,
+    "leanWhy": "The piece reports the order and quotes its national security rationale. But the only outside voice is a CAIR-MN critic, who gets extended space and the closing emphasis, and no supporter or administration official is quoted beyond the order text. The context the piece adds (no evidence of terror ties in the fraud cases, remittances described as helping families, a blocked deportation policy) mostly favors critics.",
+    "signals": [
+      {
+        "type": "Source selection",
+        "quote": "\"This latest attack is shocking and extremely painful,\" Hussein said",
+        "why": "The only outside reaction comes from a critic, and his charge of racism is not answered by any supporter or administration voice."
+      },
+      {
+        "type": "Framing",
+        "quote": "Prosecutors said last winter there was no evidence that recent major fraud schemes in Minnesota were tied to terror groups.",
+        "why": "This context undercuts the order's terrorism rationale right after it is stated, with no counterweight."
+      },
+      {
+        "type": "Framing",
+        "quote": "which people send to help loved ones pay for food, medicine and schooling",
+        "why": "The humanitarian description of remittances sets the human cost as the frame."
+      },
+      {
+        "type": "Source selection",
+        "quote": "CAIR-MN is calling on the new members of Congress, many of whom they supported in the last election",
+        "why": "The piece spends space on the advocacy group's political goals and gives it a platform without any counter-view."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "left",
+    "cluster": "b88e087a1ddf",
+    "coverage": 2
+  },
+  {
+    "outlet": "Fox",
+    "title": "Most iconic New Year's staple actually got cheaper this year as other prices continue to surge",
+    "link": "https://www.foxnews.com/politics/most-iconic-new-years-staple-actually-got-cheaper-year-other-prices-continue-surge",
+    "summary": "At-home alcohol prices fell 0.7% over the year through November as CPI data show spirits and wine cost less while beer and grocery prices keep rising.",
+    "published": "2026-12-31T11:00:29+00:00",
+    "id": "a2c5ce94516e",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 12,
+    "spin": 15,
+    "leanWhy": "This is mostly a data-driven consumer price story. It has a mild tilt toward an affordability-squeeze and tariff-cost frame: the headline says prices \"continue to surge,\" and the only quoted source is an industry voice criticizing tariffs. The excerpt also gives some balancing context, such as falling energy prices and the dip in overall prices in November.",
+    "signals": [
+      {
+        "type": "Loaded language",
+        "quote": "as other prices continue to surge",
+        "why": "'Surge' is stronger than the cited figures, which show grocery prices up 3.1% and overall CPI up 3.7%."
+      },
+      {
+        "type": "Source selection",
+        "quote": "tariffs on imported spirits continue to create challenges across the U.S. hospitality industry",
+        "why": "The sole quoted source is an industry lobbyist criticizing tariffs, and no one responds or offers another view."
+      },
+      {
+        "type": "Framing",
+        "quote": "With the price of nearly all consumables and goods rising in the U.S.",
+        "why": "This sweeping opening claim sets an affordability-squeeze frame that the data only partly supports, since the excerpt itself notes spirits and wine got cheaper and energy fell."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "right",
+    "cluster": "a2c5ce94516e",
+    "coverage": 1
+  },
+  {
+    "outlet": "CBS News",
+    "title": "Trump's golf course, Lincoln Memorial makeover face NYE hearing",
+    "link": "https://www.cbsnews.com/news/trump-ncpc-lincoln-memorial-dc-golf-course-hearing-new-years-eve/",
+    "summary": "Four of President Trump's D.C. construction projects, including the Lincoln Memorial promenade and the East Potomac golf course, could be greenlit in a New Year's Eve special meeting.",
+    "published": "2026-12-31T11:00:17+00:00",
+    "id": "3bcc9abdfcfc",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": -15,
+    "spin": 15,
+    "leanWhy": "The piece is mostly straight reporting with attributed quotes from both the city and the DOJ. It tilts slightly toward critics by describing the board as \"filled with Trump allies\", by giving the city's \"ram through\" and \"rushed\" language prominent space, and by calling the plan \"controversial\".",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "The board — which is filled with Trump allies —",
+        "why": "An unattributed characterization that casts the vote as a foregone conclusion."
+      },
+      {
+        "type": "Loaded language",
+        "quote": "a controversial plan to build a new \"championship\"-style golf course",
+        "why": "The word 'controversial' and the scare quotes around 'championship' add a skeptical tone without attribution."
+      },
+      {
+        "type": "Source selection",
+        "quote": "\"prepared to act if these projects are actually approved through a rushed and illegal New Years Eve vote.\"",
+        "why": "The city attorney general gets the closing word in the section on the legal dispute."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "left",
+    "cluster": "3bcc9abdfcfc",
+    "coverage": 2
+  },
+  {
+    "outlet": "Daily Caller",
+    "title": "DUKE: America Has Become A Nation Of Killjoys",
+    "link": "https://dailycaller.com/2026/12/31/duke-young-people-socializing-partying-fun-zoning-laws-bars-neighborhood-nuisance",
+    "summary": "God forbid we have a little fun",
+    "published": "2026-12-31T11:00:00+00:00",
+    "id": "7c94dd66e943",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": true,
+    "lean": 20,
+    "spin": 30,
+    "leanWhy": "This is a first-person opinion newsletter with a thesis headline. It mocks neighbors and institutions that restrict youth gatherings and takes a mildly anti-nanny-state, anti-\"elite\" tone, and the political angle is faint in the visible excerpt. The excerpt is paywalled, so the broader argument is unseen.",
+    "signals": [
+      {
+        "type": "Loaded language",
+        "quote": "America Has Become A Nation Of Killjoys",
+        "why": "A sweeping thesis headline generalizes from a personal anecdote to a national trend."
+      },
+      {
+        "type": "Framing",
+        "quote": "who were apparently furious at the fact that while they managed to prevent the city from building a metro stop",
+        "why": "Sarcastic caricature of the neighbors dismisses their complaints without presenting their side."
+      },
+      {
+        "type": "Framing",
+        "quote": "some of the same people who discouraged young people from gathering in large groups are the ones panicking",
+        "why": "This hints at a critique of pandemic-era restrictions, a right-coded frame, but the excerpt does not develop it."
+      }
+    ],
+    "confidence": "low",
+    "storyChoice": "right",
+    "cluster": "7c94dd66e943",
+    "coverage": 1
+  },
+  {
+    "outlet": "Axios",
+    "title": "America's historic homicide decline could change the fortunes of a generation",
+    "link": "https://www.axios.com/2026/12/31/americas-historic-crime-decline-hope-2026",
+    "summary": "Data: FBI ; Note: The 2021 estimate isn't comparable to estimates from other years because of reporting limitations; Chart: Russell Contreras/Axios One of the most hopeful revelations of 2026: Young Americans are coming of age amid the lowest rates of killing or being killed in homicides in nearly half a century, an…",
+    "published": "2026-12-31T10:40:05+00:00",
+    "id": "e3dabaaa21d1",
+    "basis": "summary",
+    "political": true,
+    "scorable": false,
+    "opinion": false,
+    "lean": null,
+    "spin": null,
+    "signals": [],
+    "leanWhy": "Not enough text was available to judge slant fairly.",
+    "confidence": "low",
+    "cluster": "e3dabaaa21d1",
+    "coverage": 1
+  },
+  {
+    "outlet": "Axios",
+    "title": "Democrats and Republicans are looking to 2027 with surprisingly similar hope",
+    "link": "https://www.axios.com/2026/12/31/american-optimism-2027-polling",
+    "summary": "Data: AP-NORC ; Chart: Avery Lotz/Axios For the first time since promising COVID vaccine results emerged in 2020, most U.S. adults think they'll have a better new year than this one, per recent AP-NORC polling .",
+    "published": "2026-12-31T10:30:05+00:00",
+    "id": "de5b37f15638",
+    "basis": "summary",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 5,
+    "leanWhy": "Only a headline and a short feed summary were available. They describe poll results showing optimism shared across parties, with no evident slant in framing or sourcing.",
+    "signals": [],
+    "confidence": "medium",
+    "storyChoice": "neither",
+    "cluster": "de5b37f15638",
+    "coverage": 1
+  },
+  {
     "outlet": "CBS News",
     "title": "Rubio spoke with Raúl Castro's grandson after U.S. strikes",
     "link": "https://www.cbsnews.com/news/rubio-raul-guillermo-rodriguez-castro-call/",
@@ -16,8 +742,8 @@
     "signals": [],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "b8798c825d24",
-    "coverage": 2
+    "cluster": "2940243b4c78",
+    "coverage": 1
   },
   {
     "outlet": "NBC News",
@@ -57,8 +783,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "453cb6bb55f0",
-    "coverage": 1
+    "cluster": "b88e087a1ddf",
+    "coverage": 2
   },
   {
     "outlet": "Fox",
@@ -149,8 +875,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "0a53eab6c605",
-    "coverage": 2
+    "cluster": "c9f50ae9b1d6",
+    "coverage": 1
   },
   {
     "outlet": "Axios",
@@ -169,8 +895,8 @@
     "signals": [],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "a6e9ade8117b",
-    "coverage": 1
+    "cluster": "78daf56ce783",
+    "coverage": 2
   },
   {
     "outlet": "NBC News",
@@ -195,7 +921,7 @@
     ],
     "confidence": "low",
     "storyChoice": "neither",
-    "cluster": "4018bb4b240d",
+    "cluster": "70723c1e8bd9",
     "coverage": 1
   },
   {
@@ -412,8 +1138,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "904033a06cca",
-    "coverage": 3
+    "cluster": "3bcc9abdfcfc",
+    "coverage": 2
   },
   {
     "outlet": "Fox",
@@ -710,8 +1436,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "904033a06cca",
-    "coverage": 3
+    "cluster": "3bcc9abdfcfc",
+    "coverage": 2
   },
   {
     "outlet": "CBS News",
@@ -736,7 +1462,7 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "0a53eab6c605",
+    "cluster": "da2ab9d8c4e8",
     "coverage": 2
   },
   {
@@ -793,6 +1519,37 @@
     "confidence": "high",
     "storyChoice": "neither",
     "cluster": "f3a01da8eb55",
+    "coverage": 1
+  },
+  {
+    "outlet": "Daily Caller",
+    "title": "Elon Musk’s SpaceX Secretly Trained Grok On Rival Anthropic’s AI, Report Finds",
+    "link": "https://dailycaller.com/2026/12/30/elon-musk-spacex-grok-trained-anthropic-claude-ai",
+    "summary": "‘Utter garbage publication’",
+    "published": "2026-12-30T22:07:10+00:00",
+    "id": "e0680c1c393d",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 0,
+    "spin": 15,
+    "leanWhy": "The piece mostly relays Musk's rebuttal and the NYT's reporting with attribution, and notes that SpaceX and the NYT were asked for comment. The framing leans slightly toward Musk's side by building the story around his attack on the NYT and by giving his quotes heavy space, but it also states the NYT's allegations clearly.",
+    "signals": [
+      {
+        "type": "Framing",
+        "quote": "Elon Musk fired back at the New York Times over a report",
+        "why": "The story is framed as Musk's counterattack, so his rebuttal gets more space than the NYT's reporting."
+      },
+      {
+        "type": "Source selection",
+        "quote": "SpaceX referred the Daily Caller News Foundation to Musk’s tweet when reached for comment.",
+        "why": "Musk's X posts are the main source, and the NYT's side is mostly summarized secondhand."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "neither",
+    "cluster": "e0680c1c393d",
     "coverage": 1
   },
   {
@@ -973,7 +1730,7 @@
     "confidence": "low",
     "storyChoice": "left",
     "cluster": "adbc4862eb70",
-    "coverage": 2
+    "coverage": 1
   },
   {
     "outlet": "Daily Caller",
@@ -1094,8 +1851,8 @@
     "signals": [],
     "leanWhy": "Not enough text was available to judge slant fairly.",
     "confidence": "low",
-    "cluster": "a6e9ade8117b",
-    "coverage": 1
+    "cluster": "78daf56ce783",
+    "coverage": 2
   },
   {
     "outlet": "BBC",
@@ -1228,8 +1985,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "18b2a79f4ffb",
-    "coverage": 1
+    "cluster": "22d5f729cd93",
+    "coverage": 2
   },
   {
     "outlet": "NBC News",
@@ -1423,8 +2180,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "ee400bd771ee",
-    "coverage": 3
+    "cluster": "247154065778",
+    "coverage": 1
   },
   {
     "outlet": "The Guardian",
@@ -1546,6 +2303,42 @@
     "coverage": 2
   },
   {
+    "outlet": "BBC",
+    "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+    "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+    "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+    "published": "2026-12-30T16:12:12+00:00",
+    "id": "f278e57432b7",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": -12,
+    "spin": 12,
+    "leanWhy": "The piece is mostly straight reporting, with the US justification and Cuban rebuttals both quoted. It gives more space to international criticism (Guterres, Germany, Russia, China) and notes that Trump gave no evidence. That tilts it slightly toward the left-coded view that stresses international law and alliances.",
+    "signals": [
+      {
+        "type": "",
+        "quote": "Without providing evidence, he suggested that Iran could have supplied some of the weaponry",
+        "why": "The excerpt ends on the lack of evidence behind Trump's claim, which casts doubt on the US case."
+      },
+      {
+        "type": "",
+        "quote": "Germany joined the ranks of those who have questioned the justification",
+        "why": "It stresses the weight of international criticism of the US action."
+      },
+      {
+        "type": "",
+        "quote": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+        "why": "The linked prompt implies the US claim needs outside checking, and the excerpt does not show what analysts say."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "left",
+    "cluster": "f278e57432b7",
+    "coverage": 1
+  },
+  {
     "outlet": "Axios",
     "title": "Trump and Putin discuss final steps of fragile holiday truce",
     "link": "https://www.axios.com/2026/12/30/trump-putin-prisoner-exchange-ceasefire",
@@ -1660,8 +2453,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "right",
-    "cluster": "43eb04c1bc98",
-    "coverage": 5
+    "cluster": "a88d26c545c5",
+    "coverage": 2
   },
   {
     "outlet": "Washington Examiner",
@@ -1722,8 +2515,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "ee400bd771ee",
-    "coverage": 3
+    "cluster": "fbd20952d3d0",
+    "coverage": 1
   },
   {
     "outlet": "Washington Examiner",
@@ -1814,8 +2607,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "43eb04c1bc98",
-    "coverage": 5
+    "cluster": "f07704abd6b3",
+    "coverage": 1
   },
   {
     "outlet": "Fox",
@@ -1850,8 +2643,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "right",
-    "cluster": "43eb04c1bc98",
-    "coverage": 5
+    "cluster": "b47d7898307b",
+    "coverage": 1
   },
   {
     "outlet": "The Guardian",
@@ -1923,7 +2716,7 @@
     "confidence": "medium",
     "storyChoice": "left",
     "cluster": "ee400bd771ee",
-    "coverage": 3
+    "coverage": 1
   },
   {
     "outlet": "NPR",
@@ -1948,8 +2741,8 @@
     ],
     "confidence": "low",
     "storyChoice": "left",
-    "cluster": "0a53eab6c605",
-    "coverage": 2
+    "cluster": "3b27a671c038",
+    "coverage": 1
   },
   {
     "outlet": "NBC News",
@@ -1974,8 +2767,8 @@
     ],
     "confidence": "low",
     "storyChoice": "left",
-    "cluster": "43eb04c1bc98",
-    "coverage": 5
+    "cluster": "3d2c54d12319",
+    "coverage": 1
   },
   {
     "outlet": "NBC News",
@@ -2011,7 +2804,7 @@
     "confidence": "low",
     "storyChoice": "left",
     "cluster": "43eb04c1bc98",
-    "coverage": 5
+    "coverage": 1
   },
   {
     "outlet": "Fox",
@@ -2103,8 +2896,8 @@
     ],
     "confidence": "low",
     "storyChoice": "left",
-    "cluster": "adbc4862eb70",
-    "coverage": 2
+    "cluster": "b329662e395a",
+    "coverage": 1
   },
   {
     "outlet": "The Guardian",
@@ -2165,8 +2958,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "neither",
-    "cluster": "43eb04c1bc98",
-    "coverage": 5
+    "cluster": "64417142ee0c",
+    "coverage": 1
   },
   {
     "outlet": "Fox",
@@ -2360,8 +3153,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "904033a06cca",
-    "coverage": 3
+    "cluster": "5f5369c142a0",
+    "coverage": 1
   },
   {
     "outlet": "BBC",
@@ -2402,7 +3195,43 @@
     "confidence": "medium",
     "storyChoice": "left",
     "cluster": "b8798c825d24",
-    "coverage": 2
+    "coverage": 1
+  },
+  {
+    "outlet": "BBC",
+    "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+    "link": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
+    "summary": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.",
+    "published": "2026-12-30T06:10:02+00:00",
+    "id": "afca501f7d36",
+    "basis": "article",
+    "political": true,
+    "scorable": true,
+    "opinion": false,
+    "lean": 15,
+    "spin": 15,
+    "leanWhy": "The piece is a short interview recap that gives a single voice, an exiled Castro critic who backs US strikes, and leads with her supportive quotes. The only counterweight is one closing line about UN criticism, so the framing tilts mildly toward the pro-intervention view.",
+    "signals": [
+      {
+        "type": "Source selection",
+        "quote": "has long criticised Cuba's government",
+        "why": "The excerpt relies on one pro-strike voice and gives no Cuban government or opposing voices beyond a brief mention of UN criticism."
+      },
+      {
+        "type": "Framing",
+        "quote": "a gut-wrenching feeling of hope",
+        "why": "The emotive quote leads the story and frames the strikes as hopeful, with little counter-framing."
+      },
+      {
+        "type": "Framing",
+        "quote": "democracy at all costs",
+        "why": "The headline uses a striking quote that foregrounds the pro-intervention rationale."
+      }
+    ],
+    "confidence": "medium",
+    "storyChoice": "right",
+    "cluster": "afca501f7d36",
+    "coverage": 1
   },
   {
     "outlet": "Fox",
@@ -7106,7 +7935,7 @@
     "confidence": "low",
     "storyChoice": "left",
     "cluster": "a88d26c545c5",
-    "coverage": 1
+    "coverage": 2
   },
   {
     "outlet": "NPR",
@@ -7851,7 +8680,7 @@
     "confidence": "low",
     "storyChoice": "neither",
     "cluster": "da2ab9d8c4e8",
-    "coverage": 1
+    "coverage": 2
   },
   {
     "outlet": "The Guardian",
@@ -8165,8 +8994,8 @@
     ],
     "confidence": "low",
     "storyChoice": "left",
-    "cluster": "652bf59412a6",
-    "coverage": 3
+    "cluster": "8d610148c4d9",
+    "coverage": 2
   },
   {
     "outlet": "NBC News",
@@ -8196,8 +9025,8 @@
     ],
     "confidence": "low",
     "storyChoice": "left",
-    "cluster": "652bf59412a6",
-    "coverage": 3
+    "cluster": "8d610148c4d9",
+    "coverage": 2
   },
   {
     "outlet": "Daily Caller",
@@ -8487,8 +9316,8 @@
     ],
     "confidence": "medium",
     "storyChoice": "left",
-    "cluster": "199e64a6b1f3",
-    "coverage": 3
+    "cluster": "992a64bfd092",
+    "coverage": 1
   },
   {
     "outlet": "Fox",
@@ -8524,749 +9353,6 @@
     "confidence": "medium",
     "storyChoice": "right",
     "cluster": "d903214019c8",
-    "coverage": 1
-  },
-  {
-    "outlet": "NPR",
-    "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
-    "link": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
-    "summary": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have limited Cuban oil imports.",
-    "published": "2026-12-27T21:12:10+00:00",
-    "id": "652bf59412a6",
-    "basis": "summary",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": -15,
-    "spin": 15,
-    "leanWhy": "Only a headline and feed summary were available. The headline leads with lawmakers warning Trump and says the US \"flexes its muscle,\" and the summary stresses sanctions and energy restrictions hurting Cuba. That emphasis tilts slightly toward a critical, anti-escalation framing.",
-    "signals": [
-      {
-        "type": "Loaded language",
-        "quote": "US flexes its muscle",
-        "why": "The idiom casts the military exercises as a show of aggression rather than neutrally describing them."
-      },
-      {
-        "type": "Framing",
-        "quote": "Lawmakers warn Trump not to attack Cuba",
-        "why": "The headline centers opposition to military action, and the summary doesn't say who the lawmakers are or give the administration's rationale."
-      }
-    ],
-    "confidence": "low",
-    "storyChoice": "left",
-    "cluster": "652bf59412a6",
-    "coverage": 3
-  },
-  {
-    "outlet": "Washington Examiner",
-    "title": "Russian strikes kill 12 in Ukraine as drones spill over European borders",
-    "link": "https://www.washingtonexaminer.com/news/world/4845132/russia-strikes-deaths-ukraine-drones-europe/",
-    "summary": "Twelve people in Ukraine were killed in Russian strikes following the end of a brief Christmas ceasefire between the two countries, officials said Sunday. After the Dec.",
-    "published": "2026-12-27T21:05:36+00:00",
-    "id": "cb3beff353e0",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 5,
-    "leanWhy": "This is a short, factual wire-style report of casualties by region, attributed to Ukrainian authorities. The excerpt has no loaded language, and the headline matches the content, though the excerpt gives no Russian perspective and covers only the opening of the story.",
-    "signals": [],
-    "confidence": "medium",
-    "storyChoice": "neither",
-    "cluster": "cb3beff353e0",
-    "coverage": 1
-  },
-  {
-    "outlet": "Axios",
-    "title": "Trump wants to stop Americans from sending money to Somalia",
-    "link": "https://www.axios.com/2026/12/27/trump-somalia-remittances-ban-terrorism",
-    "summary": "President Trump announced plans Sunday to ban money transfers from the U.S. to Somalia, escalating his administration's campaign against the Somali American community .",
-    "published": "2026-12-27T20:35:09+00:00",
-    "id": "f0ce6299f791",
-    "basis": "summary",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": -30,
-    "spin": 35,
-    "leanWhy": "Only a headline and feed summary were available. The summary describes the policy as \"escalating his administration's campaign against the Somali American community\", which adopts a critic's framing in the outlet's own voice and gives no rationale from the administration.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "escalating his administration's campaign against the Somali American community",
-        "why": "It states in the outlet's own voice that there is a 'campaign' against a community, which is a critic's characterization rather than neutral description."
-      },
-      {
-        "type": "Omission",
-        "quote": "Trump wants to stop Americans from sending money to Somalia",
-        "why": "The headline frames the policy as a broad restriction on Americans and gives no stated justification, such as security or fraud concerns."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "left",
-    "cluster": "f0ce6299f791",
-    "coverage": 1
-  },
-  {
-    "outlet": "Daily Caller",
-    "title": "GOP Rep Beth Van Duyne Calls Out ‘Abusive’ Visa Program For Undercutting American Workers",
-    "link": "https://dailycaller.com/2026/12/27/beth-van-duyne-calls-out-abusive-h-1b-visa-program-undercutting-american-workers-fox-news-sunday-cheryl-casone",
-    "summary": "‘They’ve abused the system that has undercut American wages’",
-    "published": "2026-12-27T20:01:15+00:00",
-    "id": "d17e5d2755ce",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 30,
-    "spin": 30,
-    "leanWhy": "The piece is built almost entirely on Van Duyne's own claims. It has no opposing voice, such as Big Tech, business groups or Democrats, and it adopts her \"abused\" and \"undercut\" framing in the headline and summary. The \"RELATED\" link about \"Corporatocracy's Demand For Cheap Illegal Migrant Labor\" adds a right-coded immigration frame. The anti-corporate wage theme does cross party lines, which tempers the lean.",
-    "signals": [
-      {
-        "type": "Source selection",
-        "quote": "“Well, they’ve abused the system. That has undercut American wages, and they’ve been able to fire American workers bringing in foreign workers making a fraction of the cost,”",
-        "why": "Only the Republican sponsor is quoted at length, and her claims go unchallenged and uncontextualized."
-      },
-      {
-        "type": "Framing",
-        "quote": "Calls Out ‘Abusive’ Visa Program For Undercutting American Workers",
-        "why": "The headline adopts the lawmaker's framing as the story's premise, and 'calls out' implies her charge is right."
-      },
-      {
-        "type": "Loaded language",
-        "quote": "Is DHS Caving To Corporatocracy’s Demand For Cheap Illegal Migrant Labor?",
-        "why": "The linked headline uses loaded wording and conflates H-1B visa holders with illegal migrant labor."
-      },
-      {
-        "type": "Omission",
-        "quote": "Van Duyne’s office did not immediately respond to the Daily Caller News Foundation’s request for comment.",
-        "why": "The outlet sought comment from the lawmaker's own office, and the excerpt shows no outreach to critics or companies."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "right",
-    "cluster": "d17e5d2755ce",
-    "coverage": 1
-  },
-  {
-    "outlet": "Axios",
-    "title": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"",
-    "link": "https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks",
-    "summary": "Vice President Vance and Treasury Secretary Scott Bessent sent a written message to Iran earlier this month proposing direct talks \"within days\" in order \"to avoid escalation,\" according to a copy of the message obtained by Axios and a source briefed on its contents.",
-    "published": "2026-12-27T19:37:11+00:00",
-    "id": "a83084638d7a",
-    "basis": "summary",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 5,
-    "leanWhy": "Only the headline and a short feed summary were available. It is a scoop-style report that attributes its contents to a copy of the message and a briefed source, and it shows no evident framing tilt.",
-    "signals": [],
-    "confidence": "medium",
-    "storyChoice": "neither",
-    "cluster": "a83084638d7a",
-    "coverage": 1
-  },
-  {
-    "outlet": "The Guardian",
-    "title": "Minnesota man arrested in suspected road-rage shooting that killed 19-year-old",
-    "link": "https://www.theguardian.com/us-news/2026/dec/27/minnesota-road-rage-arrest-fatal-shooting",
-    "summary": "Richard Earl Leary faces second-degree murder charge while mother is accused of illicitly helping him avoid police Minnesota police arrested a 32-year-old man on Saturday accused of fatally shooting a 19-year-old man during a road rage confrontation days before Christmas – along with the suspect’s mother, who is…",
-    "published": "2026-12-27T19:29:13+00:00",
-    "id": "c893e818cef9",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 10,
-    "leanWhy": "This is a mostly straightforward crime report that relies on police statements, jail records and the victim's family. The one framing choice is a statistic from the gun-control group Everytown, which puts the case in a gun-violence frame. The piece offers no counterweight on self-defense or the Second Amendment, but the tilt is slight.",
-    "signals": [
-      {
-        "type": "Source selection",
-        "quote": "a trend in which someone is wounded or killed in a road-rage shooting once about every 18 hours nationwide, according to research from Everytown for Gun Safety",
-        "why": "The piece uses a gun-control advocacy group's statistic to widen a local killing into a national gun-violence trend."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "left",
-    "cluster": "c893e818cef9",
-    "coverage": 1
-  },
-  {
-    "outlet": "Washington Examiner",
-    "title": "Trump moves to ban US money transfers to Somalia via executive order",
-    "link": "https://www.washingtonexaminer.com/news/white-house/4845073/trump-ban-us-money-transfers-somalia-executive-order/",
-    "summary": "President Donald Trump on Sunday announced he would stop Somalis in the United States from sending back money to people in their home country, arguing that “scammers” have taken advantage of the system.",
-    "published": "2026-12-27T19:20:06+00:00",
-    "id": "04d648d28926",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 12,
-    "leanWhy": "The excerpt is a short, mostly attributed recap of Trump's announcement, with claims tied to \"Trump said\" and \"arguing\". It includes no outside context, such as legal feasibility or the response of Somali communities. That leaves Trump's framing mostly unchallenged, though the language isn't loaded.",
-    "signals": [
-      {
-        "type": "Omission",
-        "quote": "Trump said hundreds of thousands of Somalis have “looted” billions of dollars in welfare funds",
-        "why": "The sweeping claim is relayed with attribution but no fact-check or counterpoint in the excerpt."
-      },
-      {
-        "type": "Framing",
-        "quote": "Trump moves to ban US money transfers to Somalia via executive order",
-        "why": "The headline states a ban as a done action, though the text says he announced he would soon sign an order."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "right",
-    "cluster": "199e64a6b1f3",
-    "coverage": 3
-  },
-  {
-    "outlet": "Washington Examiner",
-    "title": "The New Right wants Americans to make shoes by hand",
-    "link": "https://www.washingtonexaminer.com/in_focus/4844351/new-right-shoes-by-hand/",
-    "summary": "The last couple of years have been bewildering to traditional conservatives. Figures such as Milton Friedman, Margaret Thatcher, and Ronald Reagan, who supported free trade, low taxes, and limited government, have become punching bags for many on the Right. This includes Vice President J.D.",
-    "published": "2026-12-27T19:00:00+00:00",
-    "id": "70fed9596441",
-    "basis": "summary",
-    "political": true,
-    "scorable": true,
-    "opinion": true,
-    "lean": 35,
-    "spin": 50,
-    "leanWhy": "Only the headline and a short summary were available. The headline mocks New Right economic nationalism with a hyperbolic image, and the summary treats Reagan, Friedman and Thatcher free-market conservatism as the standard. That is a traditional-conservative or libertarian critique, so it leans right in the intra-right sense, and it is probably commentary.",
-    "signals": [
-      {
-        "type": "Loaded language",
-        "quote": "The New Right wants Americans to make shoes by hand",
-        "why": "Hyperbolic, mocking caricature of the New Right's industrial and trade policy."
-      },
-      {
-        "type": "Framing",
-        "quote": "have become punching bags for many on the Right",
-        "why": "Presents the free-market tradition as unfairly abandoned, and sympathizes with traditional conservatives' bewilderment."
-      }
-    ],
-    "confidence": "low",
-    "storyChoice": "neither",
-    "cluster": "70fed9596441",
-    "coverage": 1
-  },
-  {
-    "outlet": "Axios",
-    "title": "Exclusive: White House warns chip bill makes Chinese attack on Taiwan \"inevitable\"",
-    "link": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion",
-    "summary": "The White House is warning Republican members of Congress that legislation restricting chip exports makes a Chinese attack on Taiwan \"inevitable,\" multiple people familiar with the message tell Axios.",
-    "published": "2026-12-27T18:51:36+00:00",
-    "id": "c8e4fbd59fc8",
-    "basis": "summary",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 15,
-    "leanWhy": "Only a headline and a short summary were available. The piece relays the White House's warning, sourced to unnamed people, and the headline puts the administration's alarming quote up front without any counterview. This is a mild tilt toward the administration's framing, with no clear left or right lean.",
-    "signals": [
-      {
-        "type": "Source selection",
-        "quote": "multiple people familiar with the message tell Axios",
-        "why": "The claim rests on anonymous sources and shows only the administration's side of the dispute."
-      },
-      {
-        "type": "Framing",
-        "quote": "makes a Chinese attack on Taiwan \"inevitable,\"",
-        "why": "The headline leads with the White House's alarming quote and gives no counterargument from the bill's backers."
-      }
-    ],
-    "confidence": "low",
-    "storyChoice": "neither",
-    "cluster": "c8e4fbd59fc8",
-    "coverage": 1
-  },
-  {
-    "outlet": "The Guardian",
-    "title": "Colorado authorities arrest 75-year-old man over 1970 murder of teen girl",
-    "link": "https://www.theguardian.com/us-news/2026/dec/27/colorado-arrest-murder-cold-case",
-    "summary": "William Lewis charged with murder of Marilee Burt, 15, after his DNA swab matched evidence recovered from her body Colorado authorities investigating the 1970 killing and sexual assault of a teen cheerleader jailed a 75-year-old man as the suspect in the case two days before Christmas, according to authorities.",
-    "published": "2026-12-27T18:46:12+00:00",
-    "id": "3d8cea63db93",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 5,
-    "leanWhy": "This is a straight crime report that attributes its claims to the affidavit, the sheriff's office and the CBI, and it uses hedges such as \"purportedly\". It has no clear ideological framing. The mild law-enforcement-success angle is standard for this kind of story.",
-    "signals": [],
-    "confidence": "medium",
-    "storyChoice": "neither",
-    "cluster": "3d8cea63db93",
-    "coverage": 1
-  },
-  {
-    "outlet": "Fox",
-    "title": "DOJ says Trump critics are trying to 'judge-shop' to block capital construction projects",
-    "link": "https://www.foxnews.com/politics/doj-says-trump-critics-trying-judge-shop-block-capital-construction-projects",
-    "summary": "The Justice Department accuses DC Attorney General Brian Schwalb of judge-shopping in a lawsuit targeting Trump's Lincoln Memorial promenade.",
-    "published": "2026-12-27T18:38:14+00:00",
-    "id": "ec1eca5f8965",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 28,
-    "spin": 25,
-    "leanWhy": "The headline adopts the DOJ's \"judge-shop\" accusation and labels the plaintiffs \"Trump critics\". The excerpt leads with the DOJ's framing and gives Trump's and the administration's justifications for the project at length, while Schwalb's legal argument gets only one line. Some neutral facts are included, such as Judge Reyes's skepticism and Schwalb's quote.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "DOJ says Trump critics are trying to 'judge-shop' to block capital construction projects",
-        "why": "The headline presents the administration's accusation as the main frame and casts the lawsuit as a move by political critics."
-      },
-      {
-        "type": "Source selection",
-        "quote": "\"It is my Great Honor, together with the Department of the Interior, to get this long awaited Project completed!\"",
-        "why": "The excerpt gives Trump's promotional social media post space, while the plaintiffs' legal arguments get far less."
-      },
-      {
-        "type": "Framing",
-        "quote": "The administration has described it as completing an earlier plan authorized by Congress in 1925",
-        "why": "The excerpt closes on the administration's historical justification, so that side gets the last word."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "right",
-    "cluster": "ec1eca5f8965",
-    "coverage": 1
-  },
-  {
-    "outlet": "Fox",
-    "title": "The nation’s debt tab now costs more than defending the country — and it’s still growing",
-    "link": "https://www.foxnews.com/politics/nations-debt-tab-costs-more-than-defending-country-still-growing",
-    "summary": "Washington spent $1.05 trillion on net interest in fiscal 2026, outpacing national defense, as the $40.8 trillion debt reshapes the federal budget.",
-    "published": "2026-12-27T18:30:55+00:00",
-    "id": "d573a569a18e",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 22,
-    "spin": 25,
-    "leanWhy": "The piece is mostly factual and cites Treasury figures. It relies on a single think-tank source who uses alarmed deficit-hawk framing (\"terrifying\"), and no other perspective appears in the excerpt. The line that the bill will \"confront\" Democrats taking Congress adds a mild partisan angle.",
-    "signals": [
-      {
-        "type": "Source selection",
-        "quote": "\"We spend more on our interest payments on the debt than we do for national defense, and that is terrifying,\" Winegarden said.",
-        "why": "The only outside voice is a single think-tank fellow with an alarmist framing, and no counterview or alternative explanation is offered."
-      },
-      {
-        "type": "Framing",
-        "quote": "The mounting bill will confront lawmakers in January, when Democrats take control of both the House and Senate",
-        "why": "It ties the debt problem to the incoming Democratic majority and says nothing about which policies or administrations added to the debt."
-      },
-      {
-        "type": "Loaded language",
-        "quote": "the government keeps borrowing too much",
-        "why": "The quoted source passes a normative judgment about borrowing, and the article doesn't balance it."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "right",
-    "cluster": "d573a569a18e",
-    "coverage": 1
-  },
-  {
-    "outlet": "Daily Caller",
-    "title": "Caribbean Nation Seizes Thousands Of Gallons Of Diesel Headed To Cuba As Trump Steps Up International Pressure",
-    "link": "https://dailycaller.com/2026/12/27/dominican-republic-seize-large-diesel-shipment-with-american-help-military-invasion-rumors",
-    "summary": "‘Cuba does not seek confrontation with the U.S.’",
-    "published": "2026-12-27T18:15:15+00:00",
-    "id": "e0808f305ef3",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 12,
-    "leanWhy": "The piece is mostly a factual recap built on official statements (the Dominican ministry, the US Southern Command, Trump, Díaz-Canel and Cuba's energy minister) and press reports. Mild tilt comes from the \"Communist-run island\" label and the way it stacks up US military moves, but it doesn't argue for or against the policy.",
-    "signals": [
-      {
-        "type": "Loaded language",
-        "quote": "Communist-run island",
-        "why": "This descriptor is mildly coded and sets a frame that is unfriendly to the Cuban government."
-      },
-      {
-        "type": "Framing",
-        "quote": "has sparked speculation of a possible military intervention",
-        "why": "Leading with intervention speculation, built on a cruise-ship sighting and rumors, adds drama beyond the diesel seizure itself."
-      },
-      {
-        "type": "Source selection",
-        "quote": "Rubio Openly Urges Cuban Dissidents To Pursue ‘Discreet Partnership With The CIA’",
-        "why": "The related-story link promotes a hawkish administration storyline inside a news report."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "neither",
-    "cluster": "e0808f305ef3",
-    "coverage": 1
-  },
-  {
-    "outlet": "Daily Caller",
-    "title": "‘We Probably Got What We Deserved’: Sen Joni Ernst Credits Republicans’ Failure To Fulfill Economic Promises For Flipping Iowa Blue",
-    "link": "https://dailycaller.com/2026/12/27/joni-ernst-credits-republican-2026-midterm-elections-losses-flip-iowa-broken-economic-promises-cnn-state-union-dana-bash",
-    "summary": "‘I hope we learned a lesson’",
-    "published": "2026-12-27T18:03:35+00:00",
-    "id": "fae88789df9e",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": -25,
-    "spin": 25,
-    "leanWhy": "The piece mostly relays Ernst's own words, but the headline stresses a Republican admission of failure. The added context (Iran war costs, Trump's reported remark, exit poll numbers) reinforces a narrative critical of Trump and Republicans, and no Republican rebuttal appears.",
-    "signals": [
-      {
-        "type": "Headline framing",
-        "quote": "Credits Republicans’ Failure To Fulfill Economic Promises For Flipping Iowa Blue",
-        "why": "The headline turns Ernst's more nuanced comments into a blunt verdict of Republican failure and causation."
-      },
-      {
-        "type": "Source selection",
-        "quote": "Trump previously told reporters in May that he doesn’t “think about Americans’ financial situation” when dealing with Iran.",
-        "why": "This added context is unflattering to Trump, and it's included without any response or fuller context."
-      },
-      {
-        "type": "Framing",
-        "quote": "The Iran war, which began in February, cost American households $2,000 on average by October",
-        "why": "The excerpt adds one-sided economic cost data that backs the critique and offers no counterpoint."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "left",
-    "cluster": "fae88789df9e",
-    "coverage": 1
-  },
-  {
-    "outlet": "Washington Examiner",
-    "title": "Why the ‘aunt’ subpoenaed in the Ilhan Omar investigation may not actually be her aunt",
-    "link": "https://www.washingtonexaminer.com/policy/immigration/4845056/aunt-subpoena-ilhan-omar-investigation/",
-    "summary": "When the lawyer for a woman subpoenaed in the DOJ investigation of Rep. Ilhan Omar (D-MN) said she might be the congresswoman’s aunt, he exposed a cultural nuance that rarely translates neatly to legal paperwork.",
-    "published": "2026-12-27T18:03:05+00:00",
-    "id": "f2dbea8f99a3",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 12,
-    "leanWhy": "The excerpt is an explanatory piece on a cultural usage of \"aunt\" tied to a DOJ subpoena. It leans slightly toward context that may soften suspicion around Omar's family ties, but it makes no accusations and keeps attribution to the lawyer and the New York Times. The excerpt is short, so confidence is limited.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "he exposed a cultural nuance that rarely translates neatly to legal paperwork",
-        "why": "It frames the discrepancy as a cultural misunderstanding, which mildly favors a benign reading of the family tie."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "left",
-    "cluster": "f2dbea8f99a3",
-    "coverage": 1
-  },
-  {
-    "outlet": "Fox",
-    "title": "Trump announces plans to ban money transfers from ‘scammers’ in US to Somalia",
-    "link": "https://www.foxnews.com/politics/trump-announces-plans-ban-money-transfers-from-scammers-us-somalia",
-    "summary": "President Donald Trump says an executive order will ban remittances from the United States to Somalia, claiming the money transfers fund criminals and terrorists.",
-    "published": "2026-12-27T17:53:39+00:00",
-    "id": "199e64a6b1f3",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 15,
-    "leanWhy": "The piece mostly reports Trump's announcement with attribution (\"he claims\") and includes economic counterpoints from Oxfam, the World Bank and CAIR-MN. The tilt is slight: it spends much of its space on the fraud and terror-finance background and on Republican-led and administration probes, and it gives Trump's strong rhetoric in full.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "Trump's announcement follows a Fox News Digital investigation examining how sprawling $1 billion welfare-fraud schemes in Minnesota",
-        "why": "It presents the outlet's own investigation as the context and sets up the fraud and terror-finance frame ahead of the counterpoints."
-      },
-      {
-        "type": "Source selection",
-        "quote": "Analysts have also warned that in south-central Somalia, al-Shabaab can exploit those networks",
-        "why": "It cites unnamed analysts for the terror-finance risk, which reinforces the administration's rationale."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "right",
-    "cluster": "199e64a6b1f3",
-    "coverage": 3
-  },
-  {
-    "outlet": "The Guardian",
-    "title": "Gunshots at one of the biggest US malls prompts large police response",
-    "link": "https://www.theguardian.com/us-news/2026/dec/27/gunshots-american-dream-mall-police",
-    "summary": "No injuries were reported after shots were fired at the American Dream Mall in New Jersey on Saturday Visitors to one of the US ’s largest and most unusual malls got a scare when shots fired over the weekend prompted a large police response that by Sunday morning had not resulted in arrests.",
-    "published": "2026-12-27T17:14:56+00:00",
-    "id": "642715aea04e",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 5,
-    "leanWhy": "This is a straight factual account of a shots-fired incident. It relies on state police and mall statements and has no policy framing on guns or crime. Its only color is some descriptive language about the mall's attractions.",
-    "signals": [],
-    "confidence": "high",
-    "storyChoice": "neither",
-    "cluster": "642715aea04e",
-    "coverage": 1
-  },
-  {
-    "outlet": "Washington Examiner",
-    "title": "Playing hooky: The lawmakers with the worst attendance records this Congress",
-    "link": "https://www.washingtonexaminer.com/news/senate/4839777/lawmakers-worst-attendance-records-this-congress/",
-    "summary": "They’re representing their constituents — just not always in person. Some members of Congress heavily embraced the remote-work lifestyle in the current session that is in its final working days, missing upward of 100 roll call votes, or more than one-third, over the past two years.",
-    "published": "2026-12-27T17:00:00+00:00",
-    "id": "2a4f515adc8c",
-    "basis": "summary",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 15,
-    "leanWhy": "Only the headline and feed summary were available. The tone is wry (\"Playing hooky\", \"remote-work lifestyle\"), but it targets members of Congress generally, with no party named, so no side is clearly favored.",
-    "signals": [
-      {
-        "type": "Loaded language",
-        "quote": "Playing hooky",
-        "why": "The colloquial, mildly mocking phrase implies truancy before any context on why members missed votes."
-      }
-    ],
-    "confidence": "low",
-    "storyChoice": "neither",
-    "cluster": "2a4f515adc8c",
-    "coverage": 1
-  },
-  {
-    "outlet": "Washington Examiner",
-    "title": "Israel kills Hezbollah chief of staff in targeted strike, citing ‘immediate threat’",
-    "link": "https://www.washingtonexaminer.com/news/world/4845038/israel-hezbollah-chief-of-staff-abu-issa-killed/",
-    "summary": "An Israeli strike on Saturday killed one of Hezbollah’s senior leaders, marking a significant setback for the terrorist organization. Israel’s foreign ministry announced on Sunday it eliminated Hezbollah’s chief of staff, Bilal Abu Issa, in a “precise and targeted strike in Mount Lebanon” the previous day.",
-    "published": "2026-12-27T16:57:28+00:00",
-    "id": "1b966b660a95",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 22,
-    "spin": 20,
-    "leanWhy": "The piece relies only on Israeli sources (foreign ministry, military official) and adopts Israel's framing with phrases like \"significant setback for the terrorist organization\" and \"eliminated\". No Lebanese or Hezbollah response or independent verification appears in the excerpt, though it is short.",
-    "signals": [
-      {
-        "type": "Loaded language",
-        "quote": "marking a significant setback for the terrorist organization",
-        "why": "The outlet's own voice labels Hezbollah a terrorist organization and frames the killing as a win."
-      },
-      {
-        "type": "Source selection",
-        "quote": "An Israeli military official said Jerusalem notified the U.S. of the attack in advance",
-        "why": "Only Israeli officials are quoted, so Israel's account of coordination and justification goes unchallenged."
-      },
-      {
-        "type": "Framing",
-        "quote": "citing ‘immediate threat’",
-        "why": "The headline presents Israel's justification without any outside context or counterpoint."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "right",
-    "cluster": "1b966b660a95",
-    "coverage": 1
-  },
-  {
-    "outlet": "The Guardian",
-    "title": "Michigan governor says she would like meet the men who plotted to kidnap her",
-    "link": "https://www.theguardian.com/us-news/2026/dec/27/gretchen-whitmer-michigan-governor-kidnap-plot",
-    "summary": "‘I want to understand what’s going on,’ Gretchen Whitmer said in an interview when talking about 2020 kidnap plot Gretchen Whitmer, Michigan’s outgoing governor, said she would like meet the men who plotted to kidnap her in 2020 – but the Democrat has been advised not to do so until the appeals process of the…",
-    "published": "2026-12-27T16:55:38+00:00",
-    "id": "bc2b273191e2",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": -12,
-    "spin": 8,
-    "leanWhy": "The piece is mostly a straight recap of Whitmer's CNN interview, with accurate case context. It leans slightly left because it labels the defendants \"rightwing militia members\" and gives Whitmer's framing of \"toxic rhetoric\" and \"dangerous\" acquittals without any response from the other side.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "the rightwing militia members convicted at trial",
-        "why": "The ideological label for the defendants is used without attribution, which casts the plot as a right-wing matter."
-      },
-      {
-        "type": "Source selection",
-        "quote": "because of the toxic rhetoric.”",
-        "why": "Whitmer's explanation for political violence is quoted without any counterpoint or other voices."
-      },
-      {
-        "type": "Framing",
-        "quote": "a presidential field that looks, at the present moment, overwhelmingly white and male",
-        "why": "The aside adds a editorial-sounding observation about the Democratic field that isn't tied to the story."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "left",
-    "cluster": "bc2b273191e2",
-    "coverage": 1
-  },
-  {
-    "outlet": "Fox",
-    "title": "ASRA NOMANI: Wife of Islamic scholar says he 'tried to murder me' in chilling court docs",
-    "link": "https://www.foxnews.com/us/asra-nomani-wife-islamic-scholar-tried-murder-fears-massive-murder-suicide",
-    "summary": "Islamic scholar Javad Tauseef Hashmi was arrested for attempted murder after his wife alleged he forced pills down her throat, Fox News Digital reports.",
-    "published": "2026-12-27T16:43:50+00:00",
-    "id": "9a9deb82ef3e",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": true,
-    "lean": 35,
-    "spin": 35,
-    "leanWhy": "The piece carries a columnist byline (Asra Nomani) and leans heavily on the wife's sworn allegations. It also dwells on the man's Islamic scholarship, his past \"trolling\" of critics of Islamic extremism, and Muslim organizations distancing themselves from him. That frames a criminal allegation partly through a religious and ideological lens. The excerpt does attribute the claims to court filings and notes the case is only under review.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "self-styled Islamic scholar known for combative social media posts",
-        "why": "The opening description casts the accused in a pejorative light tied to his religious and online identity."
-      },
-      {
-        "type": "Source selection",
-        "quote": "after years of anonymously trolling Muslim reformers and critics of Islamic extremism",
-        "why": "This background on his ideological activity goes beyond the criminal allegation and ties the case to a culture-war storyline."
-      },
-      {
-        "type": "Framing",
-        "quote": "scrubbed his profile from its website",
-        "why": "The detail implies institutional distancing, which suggests guilt before the case is reviewed."
-      },
-      {
-        "type": "Loaded language",
-        "quote": "chilling court docs",
-        "why": "The headline uses sensational wording and gives the allegations top billing."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "right",
-    "cluster": "9a9deb82ef3e",
-    "coverage": 1
-  },
-  {
-    "outlet": "Daily Caller",
-    "title": "Blue State Gov Issues Blanket Pardon To 10,000 Drug Offenders",
-    "link": "https://dailycaller.com/2026/12/27/hawaii-governor-josh-green-blanket-pardon-10000-drug-convictions",
-    "summary": "‘The opportunity for a second chance’",
-    "published": "2026-12-27T16:30:39+00:00",
-    "id": "cfb2645cda42",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 15,
-    "spin": 15,
-    "leanWhy": "The piece is mostly factual and details the pardon's limits, but the headline's \"Blue State Gov\" and \"Blanket Pardon\" framing, plus the emphasis on practical shortcomings (no written confirmation, convictions left standing), gives a mild skeptical, right-coded tilt. Green's rationale is quoted, and the excerpt has no opposing voices.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "Blue State Gov Issues Blanket Pardon To 10,000 Drug Offenders",
-        "why": "Partisan labeling and the words 'blanket' and 'drug offenders' cast the action as a partisan, sweeping leniency measure."
-      },
-      {
-        "type": "Framing",
-        "quote": "Recipients receive no written confirmation of the pardon.",
-        "why": "It stresses administrative shortcomings, which implies the policy is half-baked."
-      },
-      {
-        "type": "Source selection",
-        "quote": "The release presents the condition as a public health matter requiring treatment and access to recovery services.",
-        "why": "The article attributes the public-health frame to the government's release and keeps it at a distance, with no supporting voices."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "right",
-    "cluster": "cfb2645cda42",
-    "coverage": 1
-  },
-  {
-    "outlet": "Fox",
-    "title": "Christmas uproar exposes clash between Maldives' religious rules and tourism economy",
-    "link": "https://www.foxnews.com/politics/christmas-uproar-exposes-clash-maldives-religious-rules-tourism-economy",
-    "summary": "The Maldives' Christmas directive sparked global backlash, exposing tensions between Islam's role in law and a tourism industry worth 21% of GDP.",
-    "published": "2026-12-27T16:17:29+00:00",
-    "id": "f5d58fc71b31",
-    "basis": "article",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 12,
-    "leanWhy": "The piece is an explanatory news report on religious restrictions and tourism in the Maldives. It relies on World Bank and U.S. State Department data and historical context. It has only a mild framing of \"collision\" between religion and economy, with no partisan tilt.",
-    "signals": [
-      {
-        "type": "Framing",
-        "quote": "But beyond the secluded resorts lies an island nation where Islam is deeply embedded in the law",
-        "why": "The contrast between paradise marketing and religious restriction gently frames the religious rules as a problem for tourism."
-      }
-    ],
-    "confidence": "medium",
-    "storyChoice": "neither",
-    "cluster": "f5d58fc71b31",
-    "coverage": 1
-  },
-  {
-    "outlet": "CBS News",
-    "title": "12/27: Face The Nation",
-    "link": "https://www.cbsnews.com/video/122726-face-the-nation/",
-    "summary": "This week on \"Face the Nation with Margaret Brennan,\" it's the last broadcast of 2026, so our CBS News correspondents will discuss the major news stories of the year and give their predictions for 2027. Plus, our national security contributors discuss the real threats amid the AI race.",
-    "published": "2026-12-27T15:30:00+00:00",
-    "id": "8da214be5cc4",
-    "basis": "summary",
-    "political": true,
-    "scorable": false,
-    "opinion": false,
-    "lean": null,
-    "spin": null,
-    "signals": [],
-    "leanWhy": "Not enough text was available to judge slant fairly.",
-    "confidence": "low",
-    "cluster": "8da214be5cc4",
-    "coverage": 1
-  },
-  {
-    "outlet": "NPR",
-    "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
-    "link": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
-    "summary": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months.",
-    "published": "2026-12-27T14:56:47+00:00",
-    "id": "6fdd90b808cf",
-    "basis": "summary",
-    "political": true,
-    "scorable": true,
-    "opinion": false,
-    "lean": 0,
-    "spin": 8,
-    "leanWhy": "Only a headline and a short feed summary were available. Both state the event in plain terms, with no loaded words and no sourcing to judge. \"Major attack\" is a mild emphasis but not a clear tilt.",
-    "signals": [],
-    "confidence": "low",
-    "storyChoice": "neither",
-    "cluster": "6fdd90b808cf",
     "coverage": 1
   }
 ]
